@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 42,
-  "lastPageFingerprint": "66c5fdd4f7720171d6216d426ed95c305032c4d613cd0f0e4dbc06d4b569e04d",
+  "lastProcessedPage": 43,
+  "lastPageFingerprint": "a17b9517460fdd0639b6e8ebf150ae655bb3b6356d660520c43d55495e3589b1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2009,6 +2009,55 @@
         "Semi Qualified Chartered Accountant"
       ],
       "fingerprint": "66c5fdd4f7720171d6216d426ed95c305032c4d613cd0f0e4dbc06d4b569e04d"
+    },
+    {
+      "pageNumber": 43,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161026004437",
+        "160326017971",
+        "160326011539",
+        "151126003605",
+        "151126002989",
+        "151126002547",
+        "151126002535",
+        "151126002481",
+        "151126002468",
+        "141126015466",
+        "141126014304",
+        "141126014170",
+        "141126014068",
+        "141126013209",
+        "141126012838",
+        "141126012708",
+        "141126012648",
+        "141126012520",
+        "141126012254",
+        "141126012150"
+      ],
+      "jobTitles": [
+        "Freshers Hiring For International Process (Hyderabad)",
+        "Retail Pharmacist",
+        "International Voice Process",
+        "Java Full Stack Developer (React) | 0-1 Years",
+        "Bengali/ Marathi /Oriya/ Hindi/Tamil, Assamese Voice process",
+        "Chat Support Executive",
+        "Technical Support Specialist",
+        "Chat Support Executive || International BPO",
+        "Non Voice Customer Service Executive",
+        "HR Executive Fresher- Female Only (WFH)",
+        "International Voice Process || Exp Upto 4.2LPA || Freshers 3LPA || Cab",
+        "International voice support || Upto 20K - 25K || Freshers || CAB ||",
+        "HR Recruiter | Day Shift | Freshers Hiring | Hyderabad | Upto 20k |",
+        "Chat Support Associate",
+        "Customer Care Professional",
+        "Warehouse Assistant",
+        "Hiring For International Voice Process | Foundever | Hyd",
+        "Lab Technician",
+        "International voice support || Up To 3.7 LPA || Freshers || CAB",
+        "International Voice & Non voice || Up To 6.5 LPA || Cab Available"
+      ],
+      "fingerprint": "a17b9517460fdd0639b6e8ebf150ae655bb3b6356d660520c43d55495e3589b1"
     }
   ],
   "processedJobIds": [
@@ -2849,11 +2898,31 @@
     "161126002655",
     "161126002118",
     "161126001424",
-    "161126001422"
+    "161126001422",
+    "161026004437",
+    "160326017971",
+    "160326011539",
+    "151126003605",
+    "151126002989",
+    "151126002547",
+    "151126002535",
+    "151126002481",
+    "151126002468",
+    "141126015466",
+    "141126014304",
+    "141126014170",
+    "141126014068",
+    "141126013209",
+    "141126012838",
+    "141126012708",
+    "141126012648",
+    "141126012520",
+    "141126012254",
+    "141126012150"
   ],
-  "totalUniqueJobs": 838,
-  "lastSuccessfulAt": "2026-11-29T09:48:31.298Z",
+  "totalUniqueJobs": 858,
+  "lastSuccessfulAt": "2026-11-29T09:48:43.531Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-42?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
