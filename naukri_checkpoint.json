@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 40,
-  "lastPageFingerprint": "1264a48b12b706eb47cd5a47fcf830db57742da8f8b06513efdf23f3f84e3af7",
+  "lastProcessedPage": 41,
+  "lastPageFingerprint": "c4c26d29d13e04516915e3a0e7ba594fe2949a51ab276757ca540b71a867526f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1914,6 +1914,53 @@
         "Medical Coding Executive"
       ],
       "fingerprint": "1264a48b12b706eb47cd5a47fcf830db57742da8f8b06513efdf23f3f84e3af7"
+    },
+    {
+      "pageNumber": 41,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-41?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "171126009376",
+        "170626011752",
+        "170325011275",
+        "161126915721",
+        "161126501098",
+        "161126500307",
+        "161126025484",
+        "161126024370",
+        "161126023110",
+        "161126023012",
+        "161126023005",
+        "161126022857",
+        "161126022553",
+        "161126022082",
+        "161126021005",
+        "161126020462",
+        "161126018991",
+        "161126018807",
+        "161126017997",
+        "161126014372"
+      ],
+      "jobTitles": [
+        "Wanted Bsc Microbiology, Msc Microbiology, Microbiologist Grad",
+        "Hiring Fresher and Experience For Domestic Voice process",
+        "Business Development Executive - Immediate Hiring",
+        "BE/B.tech Mechanical Fresher ( Maintenance )",
+        "Business Analyst",
+        "Field Sales Executive",
+        "US IT/Non-IT Recruiter",
+        "International Voice Process-Hindi-Hyderabad",
+        "Sales Development Executive (SDE)",
+        "Customer Service Executive",
+        "Purchase Associate",
+        "Fresher Hiring - Mapping",
+        "Loan Officer",
+        "International Non-voice process// HR Recruiter.",
+        "International Voice Process || Freshers || C1 English || Up To 5 LPA",
+        "Hiring || Promoter || GSM Road Hyderabad",
+        "Contact Center Executive",
+        "Sales & Marketing Executive"
+      ],
+      "fingerprint": "c4c26d29d13e04516915e3a0e7ba594fe2949a51ab276757ca540b71a867526f"
     }
   ],
   "processedJobIds": [
@@ -2714,11 +2761,31 @@
     "171126012605",
     "171126012521",
     "171126012234",
-    "171126009980"
+    "171126009980",
+    "171126009376",
+    "170626011752",
+    "170325011275",
+    "161126915721",
+    "161126501098",
+    "161126500307",
+    "161126025484",
+    "161126024370",
+    "161126023110",
+    "161126023012",
+    "161126023005",
+    "161126022857",
+    "161126022553",
+    "161126022082",
+    "161126021005",
+    "161126020462",
+    "161126018991",
+    "161126018807",
+    "161126017997",
+    "161126014372"
   ],
-  "totalUniqueJobs": 798,
-  "lastSuccessfulAt": "2026-11-29T09:48:07.257Z",
+  "totalUniqueJobs": 818,
+  "lastSuccessfulAt": "2026-11-29T09:48:19.135Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-40?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-41?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
