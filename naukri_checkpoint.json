@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 45,
-  "lastPageFingerprint": "8562191a97951f135e194cd5ffe2015a080487abf64d2675916c823439a7b40b",
+  "lastProcessedPage": 46,
+  "lastPageFingerprint": "d5bee3da306fedda6b987ed666a6fbaf52ecf6e5b0d6da0aa89724a49666b57f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2155,6 +2155,55 @@
         "International Blended Process (Hyderabad)"
       ],
       "fingerprint": "8562191a97951f135e194cd5ffe2015a080487abf64d2675916c823439a7b40b"
+    },
+    {
+      "pageNumber": 46,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "011026034866",
+        "010926019967",
+        "241126023995",
+        "231026028614",
+        "211126009041",
+        "211026021172",
+        "201126017605",
+        "201026009694",
+        "191126035405",
+        "191126025784",
+        "191126021797",
+        "191126020954",
+        "191126018006",
+        "191126015546",
+        "181126500951",
+        "181126024515",
+        "181126018528",
+        "181126013609",
+        "171126024254",
+        "161126024713"
+      ],
+      "jobTitles": [
+        "International Non-Voice (Hyderabad)",
+        "Walk-in || Urgent Hiring For Customer Care Executive (Inbound Voice)",
+        "Telesales Executives -Freshers & Experienced",
+        "Network Engineer L3",
+        "International Email & Chat Support || Freshers & Exp || HYD || 4.5 LPA",
+        "Automobile Service Advisor",
+        "Walk In Drive",
+        "Executive / Sr. Executive Talent Acquisition (HR)-Freshers Can apply",
+        "Collection Associate",
+        "Hiring: Chef",
+        "Client Success & Operations Executive (Female Candidates)",
+        "Customer Support Executive",
+        "GSOC Operator",
+        "Recruiting -Freshers & Experienced - Automotive Plant",
+        "IT Change Control Analyst",
+        "Sales Executive",
+        "Physical Education Teacher",
+        "Domestic voice process, Hindi, Malayalam,kannada",
+        "Robotics Teacher",
+        "Walk-in || Process Associate"
+      ],
+      "fingerprint": "d5bee3da306fedda6b987ed666a6fbaf52ecf6e5b0d6da0aa89724a49666b57f"
     }
   ],
   "processedJobIds": [
@@ -3055,11 +3104,31 @@
     "020926010961",
     "020926010864",
     "020226007235",
-    "011026038539"
+    "011026038539",
+    "011026034866",
+    "010926019967",
+    "241126023995",
+    "231026028614",
+    "211126009041",
+    "211026021172",
+    "201126017605",
+    "201026009694",
+    "191126035405",
+    "191126025784",
+    "191126021797",
+    "191126020954",
+    "191126018006",
+    "191126015546",
+    "181126500951",
+    "181126024515",
+    "181126018528",
+    "181126013609",
+    "171126024254",
+    "161126024713"
   ],
-  "totalUniqueJobs": 898,
-  "lastSuccessfulAt": "2026-11-29T09:49:07.675Z",
+  "totalUniqueJobs": 918,
+  "lastSuccessfulAt": "2026-11-29T09:49:20.279Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
