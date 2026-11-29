@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 64,
-  "lastPageFingerprint": "a0c9af64f05570897dfda388258b4a5b2059dd89cef4e22c52d9fa6a1a1ad327",
+  "lastProcessedPage": 65,
+  "lastPageFingerprint": "4897bcc459c242d4c5b9ec75849daf099e8099d4b8fca42e2de21eed5e088974",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3075,6 +3075,54 @@
         "International Voice Process // customer support associate"
       ],
       "fingerprint": "a0c9af64f05570897dfda388258b4a5b2059dd89cef4e22c52d9fa6a1a1ad327"
+    },
+    {
+      "pageNumber": 65,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-65?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "101126011329",
+        "101126011122",
+        "101126009497",
+        "101126009094",
+        "101126008927",
+        "101126008350",
+        "101126007826",
+        "101126007691",
+        "101126007524",
+        "101126007232",
+        "101126006947",
+        "101126006464",
+        "101126004798",
+        "101126003993",
+        "101126003871",
+        "100826006386",
+        "100726509820",
+        "091126007900",
+        "091126007007",
+        "091126006969"
+      ],
+      "jobTitles": [
+        "Sales Manager",
+        "International Non-Voice Process || Freshers || 18K + Shift Allowance",
+        "NRCM : Freshers Hiring",
+        "Industrial Designer Intern",
+        "Hiring For international voice process ||max upto 6.5 lpa ||Hyderabad|",
+        "Customer support (PE / SPE) - Non Voice",
+        "Hyd Freshers Alert || Openings For AR Callers || Up To 20k take Home",
+        "Tele Caller",
+        "International Voice Process | Foundever",
+        "International voice process || EXP-UPTO 6.5LPA || Freshers-UPTO 5 LPA",
+        "International Voice Process | Freshers Hiring | Cab Available | Hyd ||",
+        "International voice process || upto 6.5 lpa || freshers & experience",
+        "Hiring  Executive (Business Development)",
+        "Vacancy For Bsc Chemistry/Msc Chemistry, Physical  Chemistry Grad",
+        "Bengali/ Marathi /Oriya/ Hindi/Tamil Voice process, sal 24k take Home",
+        "Urgent hiring -Domestic voice process -Multiple languages",
+        "Recruitment Intern",
+        "Us Taxation Associate",
+        "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)"
+      ],
+      "fingerprint": "4897bcc459c242d4c5b9ec75849daf099e8099d4b8fca42e2de21eed5e088974"
     }
   ],
   "processedJobIds": [
@@ -4354,11 +4402,31 @@
     "101126013201",
     "101126012730",
     "101126012524",
-    "101126012251"
+    "101126012251",
+    "101126011329",
+    "101126011122",
+    "101126009497",
+    "101126009094",
+    "101126008927",
+    "101126008350",
+    "101126007826",
+    "101126007691",
+    "101126007524",
+    "101126007232",
+    "101126006947",
+    "101126006464",
+    "101126004798",
+    "101126003993",
+    "101126003871",
+    "100826006386",
+    "100726509820",
+    "091126007900",
+    "091126007007",
+    "091126006969"
   ],
-  "totalUniqueJobs": 1277,
-  "lastSuccessfulAt": "2026-11-29T09:55:18.224Z",
+  "totalUniqueJobs": 1297,
+  "lastSuccessfulAt": "2026-11-29T09:55:31.089Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-64?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-65?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
