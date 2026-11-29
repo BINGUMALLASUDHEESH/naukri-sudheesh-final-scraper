@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 83,
-  "lastPageFingerprint": "f24833a0bfa242af3575a13d535e3c3339405777454edf27d663e8fb226516fa",
+  "lastProcessedPage": 84,
+  "lastPageFingerprint": "c3d64e2b6185084993fcc794789e57039b2ec07f5b5172a9b41a2ea6775e46e1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3999,6 +3999,55 @@
         "International BPO Customer Support -US Voice Process"
       ],
       "fingerprint": "f24833a0bfa242af3575a13d535e3c3339405777454edf27d663e8fb226516fa"
+    },
+    {
+      "pageNumber": 84,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-84?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "170325001259",
+        "161026504771",
+        "161024503260",
+        "160926502903",
+        "160725502683",
+        "160724501059",
+        "160424501479",
+        "160226505124",
+        "151026505015",
+        "151025502249",
+        "150925502876",
+        "150726501244",
+        "150726501238",
+        "150423002647",
+        "140926011173",
+        "140526503849",
+        "140225502062",
+        "140126502177",
+        "131126503658",
+        "131126015583"
+      ],
+      "jobTitles": [
+        "Technical Support / Service Desk Specialist || -CALL -- Tanukska",
+        "HR and Accounting Officer",
+        "Junior Creative Intern",
+        "Accounts & Implementation Consultant",
+        "Apprentice",
+        "MBA Freshers ( Presales / Sales )",
+        "Operations Executive",
+        "Branch Manager",
+        "Associate Consultant - SAP FICO",
+        "HR Recruiter Fresher",
+        "business-development-executive-freshers",
+        "Oracle Fusion SCM Trainee Consultant - Freshers",
+        "Oracle Fusion HCM Trainee Consultant - Freshers",
+        "International BPO - US Process - US Voice Process",
+        "You have Got the Voice. We have Got the Opportunity || Sutherland",
+        "Process Executive (Voice)",
+        "Advertising, Sales & Marketing Specialist",
+        "MBA Professional",
+        "Chef de Partie - Indian/ Asain",
+        "Store Assistant"
+      ],
+      "fingerprint": "c3d64e2b6185084993fcc794789e57039b2ec07f5b5172a9b41a2ea6775e46e1"
     }
   ],
   "processedJobIds": [
@@ -5658,11 +5707,31 @@
     "170926502420",
     "170724502004",
     "170625007965",
-    "170625007960"
+    "170625007960",
+    "170325001259",
+    "161026504771",
+    "161024503260",
+    "160926502903",
+    "160725502683",
+    "160724501059",
+    "160424501479",
+    "160226505124",
+    "151026505015",
+    "151025502249",
+    "150925502876",
+    "150726501244",
+    "150726501238",
+    "150423002647",
+    "140926011173",
+    "140526503849",
+    "140225502062",
+    "140126502177",
+    "131126503658",
+    "131126015583"
   ],
-  "totalUniqueJobs": 1657,
-  "lastSuccessfulAt": "2026-11-29T09:59:17.355Z",
+  "totalUniqueJobs": 1677,
+  "lastSuccessfulAt": "2026-11-29T09:59:29.970Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-83?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-84?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
