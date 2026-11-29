@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 30,
-  "lastPageFingerprint": "302b5e6247c3bc5b44f86ce649b6995d3b3ef81af01fd315ffa4f81d6ddc9a9b",
+  "lastProcessedPage": 31,
+  "lastPageFingerprint": "e92e3513cd031ec885f71fbb3acb7bbda667b5316d8970f675362ab08c368b08",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1433,6 +1433,51 @@
         "CAE\\/FEA Engineer Trainee"
       ],
       "fingerprint": "302b5e6247c3bc5b44f86ce649b6995d3b3ef81af01fd315ffa4f81d6ddc9a9b"
+    },
+    {
+      "pageNumber": 31,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-31?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "211126016588",
+        "211126016293",
+        "211126016279",
+        "211126015953",
+        "211126015296",
+        "211126015148",
+        "211126014217",
+        "211126014171",
+        "211126013678",
+        "211126012618",
+        "211126012431",
+        "211126012344",
+        "211126011918",
+        "211126011764",
+        "211126011762",
+        "211126011691",
+        "211126011610",
+        "211126011113",
+        "211126009268",
+        "211126008814"
+      ],
+      "jobTitles": [
+        "Hiring For International Semi-voice Process Executive",
+        "Loan Officer",
+        "International Voice Process Executive",
+        "Hiring For  International Voice Process Customer Support  Hyderabad||",
+        "Software Developer",
+        "Hiring For international customer support voice||Hyd||Cab facility||",
+        "Data Analyst",
+        "HRT/Support Teacher",
+        "Sales Executive (Senior/ Junior/ Fresher)",
+        "Chat Process / Email Process / Non voice / Freshers / BPO / Semi voice",
+        "Human Resource Recruiter",
+        "It Recruiter",
+        "Openings For AR Calling ll Freshers ll HR Recruiters",
+        "International Non Voice Process || Experienced UPTO 4.5 LPA || Cab",
+        "Walk-in || Desktop Support Engineer",
+        "Content Moderator Gujarati / Tamil / Bengali/ upto 3.4lpa"
+      ],
+      "fingerprint": "e92e3513cd031ec885f71fbb3acb7bbda667b5316d8970f675362ab08c368b08"
     }
   ],
   "processedJobIds": [
@@ -2033,11 +2078,31 @@
     "221026017259",
     "211126504495",
     "211126504434",
-    "211126502350"
+    "211126502350",
+    "211126016588",
+    "211126016293",
+    "211126016279",
+    "211126015953",
+    "211126015296",
+    "211126015148",
+    "211126014217",
+    "211126014171",
+    "211126013678",
+    "211126012618",
+    "211126012431",
+    "211126012344",
+    "211126011918",
+    "211126011764",
+    "211126011762",
+    "211126011691",
+    "211126011610",
+    "211126011113",
+    "211126009268",
+    "211126008814"
   ],
-  "totalUniqueJobs": 598,
-  "lastSuccessfulAt": "2026-11-29T09:46:05.694Z",
+  "totalUniqueJobs": 618,
+  "lastSuccessfulAt": "2026-11-29T09:46:17.576Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-30?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-31?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
