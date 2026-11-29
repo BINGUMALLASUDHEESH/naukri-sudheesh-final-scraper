@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 37,
-  "lastPageFingerprint": "59e7025482b47cd88a31c329c0ac67feb1195fb4c5115a2a59c1b10a36c41f95",
+  "lastProcessedPage": 38,
+  "lastPageFingerprint": "ee9d64873af3d164d2b9f2e80f1ee3417e48941c27af195ba27c02e69ac4cb21",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1767,6 +1767,55 @@
         "Loan Officer"
       ],
       "fingerprint": "59e7025482b47cd88a31c329c0ac67feb1195fb4c5115a2a59c1b10a36c41f95"
+    },
+    {
+      "pageNumber": 38,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "181126023667",
+        "181126023157",
+        "181126023099",
+        "181126022613",
+        "181126021057",
+        "181126019016",
+        "181126017714",
+        "181126017250",
+        "181126016667",
+        "181126016334",
+        "181126016094",
+        "181126014031",
+        "181126013658",
+        "181126012257",
+        "181126012070",
+        "180926023585",
+        "180326017936",
+        "171126925855",
+        "171126914265",
+        "171126913922"
+      ],
+      "jobTitles": [
+        "Hiring  Content Review (Non-Voice Process)||Tamil+Gujarati||Hyderabad",
+        "Content Review & Moderation Associate |  Non-Voice Process",
+        "International VOICE Process || Freshers _5LPA || Experience _6.5 LPA",
+        "International voice process || Fresher || Up To 5 LPA || CAB || HYD",
+        "International VOICE Process//Freshers 3.7 LPA//Experience 6.5 LPA",
+        "Walk-in || Assistant Manager",
+        "International VOICE Process // Freshers -5LPA// Experience - 6.5LPA //",
+        "BPO Jobs ( Tech / Voice / Non Voice ) _ Any Degree _ Freshers",
+        "International voice process || Freshers-5LPA || Expereince-6.5 LPA ||",
+        "Talent Acquisition Associate",
+        "Sales Trainee",
+        "International Voice Process || Fresher 5LPA || Exp || One Way Cab ||",
+        "Non Voice / Voice Process Executive / BPO / Semi voice",
+        "Human Resource Recruiter",
+        "Field Sales Executive",
+        "Optometrist",
+        "HR Recruiter",
+        "ERP Sales Executive",
+        "Senior Analyst - Forensics - National - ASU - Forensics - Discovery",
+        "Senior Analyst - Forensics - National - ASU - Forensics"
+      ],
+      "fingerprint": "ee9d64873af3d164d2b9f2e80f1ee3417e48941c27af195ba27c02e69ac4cb21"
     }
   ],
   "processedJobIds": [
@@ -2507,11 +2556,31 @@
     "181126025406",
     "181126024798",
     "181126024757",
-    "181126024561"
+    "181126024561",
+    "181126023667",
+    "181126023157",
+    "181126023099",
+    "181126022613",
+    "181126021057",
+    "181126019016",
+    "181126017714",
+    "181126017250",
+    "181126016667",
+    "181126016334",
+    "181126016094",
+    "181126014031",
+    "181126013658",
+    "181126012257",
+    "181126012070",
+    "180926023585",
+    "180326017936",
+    "171126925855",
+    "171126914265",
+    "171126913922"
   ],
-  "totalUniqueJobs": 738,
-  "lastSuccessfulAt": "2026-11-29T09:47:31.639Z",
+  "totalUniqueJobs": 758,
+  "lastSuccessfulAt": "2026-11-29T09:47:43.772Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-37?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
