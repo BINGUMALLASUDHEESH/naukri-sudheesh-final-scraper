@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 59,
-  "lastPageFingerprint": "fae105340b193cf7d12b565bb2c2ebbb37b6f754be136d3ce6ae1c106b0ece3a",
+  "lastProcessedPage": 60,
+  "lastPageFingerprint": "caf6ee05b61798893dbbee09cba2afc5ec02657f8cba658d039278bd39c1d436",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2838,6 +2838,55 @@
         "Administration Executive"
       ],
       "fingerprint": "fae105340b193cf7d12b565bb2c2ebbb37b6f754be136d3ce6ae1c106b0ece3a"
+    },
+    {
+      "pageNumber": 60,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-60?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "131126013294",
+        "131126013074",
+        "131126010923",
+        "131126010203",
+        "131126009545",
+        "131126000277",
+        "131126000053",
+        "131026500467",
+        "131026500466",
+        "131026049427",
+        "131026042799",
+        "131026016664",
+        "131026010559",
+        "131025003793",
+        "130726504177",
+        "121126920197",
+        "121126913448",
+        "121126913446",
+        "121126913136",
+        "121126035427"
+      ],
+      "jobTitles": [
+        "HR Recruiter || Female Candidates || Up To 20k Take Home || DAY SHIFT",
+        "Management Trainee",
+        "International Non Voice Process||UPTO 3.5 LPA||One way cab||",
+        "Vacancy For Lab technician, Radiology technician, MLT, Bsc MLT, DMLT",
+        "International voice||Up To 6.5Lpa|| Cab",
+        "Recruiter Professional",
+        "Amazon Voice Process",
+        "Brand & Media Executive",
+        "Community & Partnerships Executive",
+        "Fresher hiring - Concurrent Auditor | Contractual with no bond",
+        "Customer Support Executive - Tamil Voice",
+        "Sales Executive- Fresher",
+        "Training Faculty - Aragen Academy",
+        "Fresher",
+        "Business Development Executive",
+        "Sales Engineer",
+        "Bench Sales Trainee - MBA Graduates (Fresher/Intern)",
+        "Bench Sales Recruiter (Freshers/Juniors Welcome)",
+        "Trained Business Analyst ( Freshers )",
+        "Mega Hiring For Freshers and experienced - Voice and Chat"
+      ],
+      "fingerprint": "caf6ee05b61798893dbbee09cba2afc5ec02657f8cba658d039278bd39c1d436"
     }
   ],
   "processedJobIds": [
@@ -4018,11 +4067,31 @@
     "131126026340",
     "131126021460",
     "131126016447",
-    "131126013591"
+    "131126013591",
+    "131126013294",
+    "131126013074",
+    "131126010923",
+    "131126010203",
+    "131126009545",
+    "131126000277",
+    "131126000053",
+    "131026500467",
+    "131026500466",
+    "131026049427",
+    "131026042799",
+    "131026016664",
+    "131026010559",
+    "131025003793",
+    "130726504177",
+    "121126920197",
+    "121126913448",
+    "121126913446",
+    "121126913136",
+    "121126035427"
   ],
-  "totalUniqueJobs": 1178,
-  "lastSuccessfulAt": "2026-11-29T09:54:15.473Z",
+  "totalUniqueJobs": 1198,
+  "lastSuccessfulAt": "2026-11-29T09:54:27.469Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-59?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-60?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
