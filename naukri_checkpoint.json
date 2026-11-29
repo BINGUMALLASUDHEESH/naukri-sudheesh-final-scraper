@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 71,
-  "lastPageFingerprint": "b4342a6a2daf1fe04fc1ee90559ae649f42917de9e482b00b78024bf153b0e58",
+  "lastProcessedPage": 72,
+  "lastPageFingerprint": "cc89a8125cc45dc21d1bc80bd6e212a4425b81847643a799726dacc7f0e128c8",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3416,6 +3416,54 @@
         "BULK Hiring- HINDI,Telugu, English - Telemarketing / Telesales"
       ],
       "fingerprint": "b4342a6a2daf1fe04fc1ee90559ae649f42917de9e482b00b78024bf153b0e58"
+    },
+    {
+      "pageNumber": 72,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-72?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "041126022453",
+        "041126022241",
+        "041126021797",
+        "041126021575",
+        "041126017441",
+        "041126016671",
+        "041126016484",
+        "041126014081",
+        "041126012705",
+        "041126012056",
+        "041126011709",
+        "041126009538",
+        "041126008510",
+        "041025013702",
+        "040926017971",
+        "040826000170",
+        "040826000156",
+        "031126501743",
+        "031126029182",
+        "031126026491"
+      ],
+      "jobTitles": [
+        "Walk-in || ITI & Diploma Electrical Engineers",
+        "International voice process || UPTO 3.7 LPA || Freshers || cab",
+        "Hiring For HR Recruiter / Talent Acquisition Executive||only females",
+        "Software developer fresher",
+        "Freshers || Sales || Health Agency",
+        "PE Fresher",
+        "BPO (Chat Process) /Non-Voice/ Blended Process|| Indian MNC",
+        "Mechanical Engineering Graduates (GET)",
+        "Business Analyst_Fresher_2026",
+        "International Voice Process || Freshers upto 3.5 || Exp upto 6.5 LPA",
+        "International Voice & Non Voice process || Upto 6.5 LPA ||",
+        "Medical Representative",
+        "Hiring Freshers For Customer Support Role- English + Hindi- BPO",
+        "Urgent opening -Tamil voice -Walkin interview -Hyderabad-Salary 20k",
+        "Digital Marketing Intern_fill Out the form",
+        "Digital Marketing Intern",
+        "Associate Data Scientist",
+        "SAP Ariba Consultant (Fresher-Junior / 0 To 2 Years)",
+        "Hiring Alert - 3D Interior Designer & Visualizer"
+      ],
+      "fingerprint": "cc89a8125cc45dc21d1bc80bd6e212a4425b81847643a799726dacc7f0e128c8"
     }
   ],
   "processedJobIds": [
@@ -4835,11 +4883,31 @@
     "041126025691",
     "041126025478",
     "041126025161",
-    "041126023674"
+    "041126023674",
+    "041126022453",
+    "041126022241",
+    "041126021797",
+    "041126021575",
+    "041126017441",
+    "041126016671",
+    "041126016484",
+    "041126014081",
+    "041126012705",
+    "041126012056",
+    "041126011709",
+    "041126009538",
+    "041126008510",
+    "041025013702",
+    "040926017971",
+    "040826000170",
+    "040826000156",
+    "031126501743",
+    "031126029182",
+    "031126026491"
   ],
-  "totalUniqueJobs": 1417,
-  "lastSuccessfulAt": "2026-11-29T09:56:46.436Z",
+  "totalUniqueJobs": 1437,
+  "lastSuccessfulAt": "2026-11-29T09:56:58.692Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-71?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-72?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
