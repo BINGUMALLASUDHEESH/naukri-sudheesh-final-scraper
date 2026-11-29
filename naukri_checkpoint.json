@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 56,
-  "lastPageFingerprint": "cae22b1983367cb6b09733eac0f989dcd4ab6a7aefac2c32f8209519d9f326cb",
+  "lastProcessedPage": 57,
+  "lastPageFingerprint": "bae4a48da3ba77278e395bc3eb53db13c1c4bc3580943d011ccb5e30ce2e5a9b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2691,6 +2691,55 @@
         "METAL FABRICATION HELPER"
       ],
       "fingerprint": "cae22b1983367cb6b09733eac0f989dcd4ab6a7aefac2c32f8209519d9f326cb"
+    },
+    {
+      "pageNumber": 57,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-57?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161026501878",
+        "161026014562",
+        "160926504000",
+        "160924000775",
+        "160726504145",
+        "160626016670",
+        "160326022987",
+        "151026503667",
+        "151026502263",
+        "151026501921",
+        "151026501611",
+        "151026501593",
+        "151026033176",
+        "151026028277",
+        "151026016110",
+        "151026012002",
+        "151026011391",
+        "150525503320",
+        "150125006253",
+        "141126013972"
+      ],
+      "jobTitles": [
+        "Social Media Intern (Freshers)",
+        "Senior Business Development Executive",
+        "Project Management Trainee - Business Analysis & Product Support",
+        "Hiring For Domestic BPO -Customer Service- Freshers- Hindi Required",
+        "AI Associate Trainee",
+        "Urgent opening- Spot selection -Hindi voice - Pocharam -2 Way cab",
+        "Business Development Executive Freshers Welcome",
+        "SEO Professional",
+        "Internship in Hyderabad For Freshers",
+        "Web Designing Internship",
+        "HR Operations Intern",
+        "Telecaller - Inside Sales",
+        "Non Voice Customer Service Executive",
+        "Apprentice - Purchase",
+        "Sales Consultant",
+        "Annotator - QA - Fresher",
+        "Management Trainee",
+        "Digital Marketing / SEO Fresher Role Overview",
+        "Hiring Freshers - Customer support - Domestic BPO- English + Hindi",
+        "Internship Trainee"
+      ],
+      "fingerprint": "bae4a48da3ba77278e395bc3eb53db13c1c4bc3580943d011ccb5e30ce2e5a9b"
     }
   ],
   "processedJobIds": [
@@ -3811,11 +3860,31 @@
     "161126004698",
     "161126002211",
     "161126001169",
-    "161026504594"
+    "161026504594",
+    "161026501878",
+    "161026014562",
+    "160926504000",
+    "160924000775",
+    "160726504145",
+    "160626016670",
+    "160326022987",
+    "151026503667",
+    "151026502263",
+    "151026501921",
+    "151026501611",
+    "151026501593",
+    "151026033176",
+    "151026028277",
+    "151026016110",
+    "151026012002",
+    "151026011391",
+    "150525503320",
+    "150125006253",
+    "141126013972"
   ],
-  "totalUniqueJobs": 1118,
-  "lastSuccessfulAt": "2026-11-29T09:51:24.594Z",
+  "totalUniqueJobs": 1138,
+  "lastSuccessfulAt": "2026-11-29T09:53:50.069Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-56?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-57?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
