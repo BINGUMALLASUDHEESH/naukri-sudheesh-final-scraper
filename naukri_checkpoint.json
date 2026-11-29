@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 48,
-  "lastPageFingerprint": "3552a7deb93a7ffeb5232c5aa987ef7bac239557bbdc27ed9c76e0445ed4a26e",
+  "lastProcessedPage": 49,
+  "lastPageFingerprint": "4d68c981a469725bab0b39e20c8196fff7bb02aaa27fa2b65206e328d89e6ffe",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2300,6 +2300,55 @@
         "GRAPHIC DESIGNER"
       ],
       "fingerprint": "3552a7deb93a7ffeb5232c5aa987ef7bac239557bbdc27ed9c76e0445ed4a26e"
+    },
+    {
+      "pageNumber": 49,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "301026030715",
+        "301026030545",
+        "301026030344",
+        "301026030062",
+        "301026029933",
+        "301026027699",
+        "301026025973",
+        "301026025387",
+        "301026021019",
+        "301026019996",
+        "301026014694",
+        "301026013720",
+        "301026011961",
+        "301026011148",
+        "301026010701",
+        "300926026160",
+        "300926012804",
+        "300626037027",
+        "291026917884",
+        "291026916778"
+      ],
+      "jobTitles": [
+        "Customer Support Executive / Inside Sales Executive",
+        "Customer Service Executive",
+        "Customer Support Executive",
+        "Zomato process is hiring Customer Support Executive.",
+        "Zomato is hiring Customer Support Executive.",
+        "Hiring For HR Recruiter || Day Shifts ||",
+        "Fresher openings For Hyderabad",
+        "Walk-in || Sales And Marketing Executive",
+        "HR Recruiter  Female Candidates Preferred||Hyd||Immediate joiners||",
+        "Nonvoice/Chat process Hyderbad location salary 5lks",
+        "Video Editor",
+        "Graphic Designer",
+        "Network Engineer Executive",
+        "JOB Openings | US Healthcare RCM",
+        "Customer Care Executive",
+        "Business Development Executive - B-School -  Freshers",
+        "Inside Sales Executive",
+        "DMO, Duty Doctor",
+        "Walk-in || Staff Nurse",
+        "Sales Engineer"
+      ],
+      "fingerprint": "4d68c981a469725bab0b39e20c8196fff7bb02aaa27fa2b65206e328d89e6ffe"
     }
   ],
   "processedJobIds": [
@@ -3260,11 +3309,31 @@
     "301026927109",
     "301026927083",
     "301026505983",
-    "301026504800"
+    "301026504800",
+    "301026030715",
+    "301026030545",
+    "301026030344",
+    "301026030062",
+    "301026029933",
+    "301026027699",
+    "301026025973",
+    "301026025387",
+    "301026021019",
+    "301026019996",
+    "301026014694",
+    "301026013720",
+    "301026011961",
+    "301026011148",
+    "301026010701",
+    "300926026160",
+    "300926012804",
+    "300626037027",
+    "291026917884",
+    "291026916778"
   ],
-  "totalUniqueJobs": 958,
-  "lastSuccessfulAt": "2026-11-29T09:49:44.873Z",
+  "totalUniqueJobs": 978,
+  "lastSuccessfulAt": "2026-11-29T09:49:57.534Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-48?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
