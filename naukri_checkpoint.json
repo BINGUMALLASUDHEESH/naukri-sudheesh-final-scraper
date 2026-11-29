@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 76,
-  "lastPageFingerprint": "674961adef1605e86b25c559590650bab7ac594a1e1ed3a16767b82eaf20e982",
+  "lastProcessedPage": 77,
+  "lastPageFingerprint": "2e9559b85daa2ef79fa77c0dc8ecf2094ac32072d97982ae03687e324d9e8b26",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3657,6 +3657,54 @@
         "Inside Sales Executives"
       ],
       "fingerprint": "674961adef1605e86b25c559590650bab7ac594a1e1ed3a16767b82eaf20e982"
+    },
+    {
+      "pageNumber": 77,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-77?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "281026034046",
+        "281026028465",
+        "281026023451",
+        "281026022555",
+        "281026019497",
+        "281026017551",
+        "281026017434",
+        "281026016184",
+        "281026011419",
+        "281026010025",
+        "281026006877",
+        "281026004607",
+        "281024502680",
+        "281024502668",
+        "281024502286",
+        "281024502281",
+        "281024502280",
+        "281024502277",
+        "281024502276",
+        "281024502274"
+      ],
+      "jobTitles": [
+        "Job Title: US Non-IT Recruiter",
+        "SAP SuccessFactors Employee Central",
+        "Mechanic Industrial Electronics",
+        "Mechanic cum Operator Electronic communication system",
+        "Graphic Designer",
+        "Walk-in || Freshers - Walk in AR Voice - Hyderabad",
+        "Sales Executive",
+        "Operator Trainee",
+        "Biomedical Engineer - Hyderabad",
+        "Counsellor",
+        "Walk-in || Sales Executive",
+        "Associate Engineer Digital Marketing (Trainee)",
+        "Associate Salesforce Developer - Trainee",
+        "Process Associate",
+        "Associate Systems Engineer - Trainee",
+        "Associate Software Engineer - Trainee",
+        "Associate HR Executive ( Trainee )",
+        "Associate Engineer - Testing ( Trainee )",
+        "Associate Application Support Engineer(Trainee)"
+      ],
+      "fingerprint": "2e9559b85daa2ef79fa77c0dc8ecf2094ac32072d97982ae03687e324d9e8b26"
     }
   ],
   "processedJobIds": [
@@ -5176,11 +5224,31 @@
     "290526502383",
     "290526500708",
     "290525504711",
-    "290324501005"
+    "290324501005",
+    "281026034046",
+    "281026028465",
+    "281026023451",
+    "281026022555",
+    "281026019497",
+    "281026017551",
+    "281026017434",
+    "281026016184",
+    "281026011419",
+    "281026010025",
+    "281026006877",
+    "281026004607",
+    "281024502680",
+    "281024502668",
+    "281024502286",
+    "281024502281",
+    "281024502280",
+    "281024502277",
+    "281024502276",
+    "281024502274"
   ],
-  "totalUniqueJobs": 1517,
-  "lastSuccessfulAt": "2026-11-29T09:57:49.202Z",
+  "totalUniqueJobs": 1537,
+  "lastSuccessfulAt": "2026-11-29T09:58:01.979Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-76?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-77?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
