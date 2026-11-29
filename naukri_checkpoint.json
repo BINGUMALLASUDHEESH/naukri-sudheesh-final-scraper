@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 86,
-  "lastPageFingerprint": "c7d991ac2c637ec176f13c0bc3a623c3d4aad396c6b1c7c83e9d75bb5aa3e384",
+  "lastProcessedPage": 87,
+  "lastPageFingerprint": "366ba57f6b6abf77faf84d0f468ff12f5f20f25cc359e29a63b05d12fc38f895",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4146,6 +4146,55 @@
         "CPA- Certified Public Accountant"
       ],
       "fingerprint": "c7d991ac2c637ec176f13c0bc3a623c3d4aad396c6b1c7c83e9d75bb5aa3e384"
+    },
+    {
+      "pageNumber": 87,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-87?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "110219502278",
+        "101126010290",
+        "101126009960",
+        "101126006941",
+        "101126006628",
+        "101126005476",
+        "101126004514",
+        "101026014925",
+        "100925501595",
+        "100826504829",
+        "100726509846",
+        "100726507498",
+        "100425502275",
+        "100225506842",
+        "100225505463",
+        "100125502986",
+        "091126005069",
+        "091126001862",
+        "091126000767",
+        "091126000749"
+      ],
+      "jobTitles": [
+        "Trainee Instructional Designer",
+        "Walk-in || Home Care Nurse",
+        "Walk-in || HR Recruiter & HR",
+        "Human Resource Intern",
+        "Walk-in || Freshers Hiring | Voice Process | Up To 5. 2 LPA",
+        "Walk-in || Junior Officer Fresher",
+        "Non Voice / Voice Process Executive / BPO / Semi voice",
+        "Agency Development Manager",
+        "Post Graduate Engineer Trainee",
+        "Graphic Designer - Intern",
+        "Digital Marketing Trainee",
+        "Junior Developer",
+        "UI/UX Designer",
+        "Business Development ( PRO )",
+        "Guest Service Associate Housekeeping",
+        "Relationship Officer",
+        "Customer Care Executive ( International )",
+        "Urgent Need of Fresher's (Girls Preferred)",
+        "Chat Process / Email Process / Non voice / Freshers / BPO / Semi voice",
+        "Night shift (International voice), Freshers, Good communication"
+      ],
+      "fingerprint": "366ba57f6b6abf77faf84d0f468ff12f5f20f25cc359e29a63b05d12fc38f895"
     }
   ],
   "processedJobIds": [
@@ -5865,11 +5914,31 @@
     "110526503457",
     "110417501104",
     "110326502677",
-    "110325506665"
+    "110325506665",
+    "110219502278",
+    "101126010290",
+    "101126009960",
+    "101126006941",
+    "101126006628",
+    "101126005476",
+    "101126004514",
+    "101026014925",
+    "100925501595",
+    "100826504829",
+    "100726509846",
+    "100726507498",
+    "100425502275",
+    "100225506842",
+    "100225505463",
+    "100125502986",
+    "091126005069",
+    "091126001862",
+    "091126000767",
+    "091126000749"
   ],
-  "totalUniqueJobs": 1717,
-  "lastSuccessfulAt": "2026-11-29T09:59:55.313Z",
+  "totalUniqueJobs": 1737,
+  "lastSuccessfulAt": "2026-11-29T10:00:07.708Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-86?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-87?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
