@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 78,
-  "lastPageFingerprint": "1209825f9c9f4cdaa695d9fc487575a696f74defc8b5e07e1cbff4be2785617d",
+  "lastProcessedPage": 79,
+  "lastPageFingerprint": "eed4141fa910e0b36866a78a9f260a9a7af769089a29c2b0842c8ffe5dec5da0",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3754,6 +3754,55 @@
         "Sales Executive"
       ],
       "fingerprint": "1209825f9c9f4cdaa695d9fc487575a696f74defc8b5e07e1cbff4be2785617d"
+    },
+    {
+      "pageNumber": 79,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-79?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261225502590",
+        "261224501385",
+        "261224501197",
+        "261124501584",
+        "261018500093",
+        "261018500091",
+        "261018500090",
+        "261018500087",
+        "260926005802",
+        "260723501175",
+        "260626500766",
+        "260525502273",
+        "260425503800",
+        "250924503020",
+        "250626503583",
+        "250526503706",
+        "250523500038",
+        "250521501001",
+        "250520500101",
+        "250518500034"
+      ],
+      "jobTitles": [
+        "Intern - AI Engineer Vibe Coder",
+        "Customer Service Representative - Field Fresh Foods",
+        "Warehouse - Field Fresh Foods Expert",
+        "Content Presentation (Content Writing) Expert",
+        "Technical Writer",
+        "News Writer / Reporter",
+        "Creative Writer",
+        "Content Writer",
+        "International Voice Process Executive",
+        "CMA Fresher",
+        "Sales Operations Analyst",
+        "Telecom Engineer (Fresher)",
+        "dcotor",
+        "Exam Invigilator",
+        "GIS/LiDAR Executives",
+        "Digital Marketing Intern",
+        "Business Analyst – Trainee",
+        "Fresher",
+        "Web Content Writer",
+        "Process Associate (Trainee)"
+      ],
+      "fingerprint": "eed4141fa910e0b36866a78a9f260a9a7af769089a29c2b0842c8ffe5dec5da0"
     }
   ],
   "processedJobIds": [
@@ -5313,11 +5362,31 @@
     "270220501569",
     "270220501555",
     "270220500216",
-    "270220500092"
+    "270220500092",
+    "261225502590",
+    "261224501385",
+    "261224501197",
+    "261124501584",
+    "261018500093",
+    "261018500091",
+    "261018500090",
+    "261018500087",
+    "260926005802",
+    "260723501175",
+    "260626500766",
+    "260525502273",
+    "260425503800",
+    "250924503020",
+    "250626503583",
+    "250526503706",
+    "250523500038",
+    "250521501001",
+    "250520500101",
+    "250518500034"
   ],
-  "totalUniqueJobs": 1557,
-  "lastSuccessfulAt": "2026-11-29T09:58:14.396Z",
+  "totalUniqueJobs": 1577,
+  "lastSuccessfulAt": "2026-11-29T09:58:26.716Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-78?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-79?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
