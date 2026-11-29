@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 65,
-  "lastPageFingerprint": "4897bcc459c242d4c5b9ec75849daf099e8099d4b8fca42e2de21eed5e088974",
+  "lastProcessedPage": 66,
+  "lastPageFingerprint": "6178478fcee82b8f91afd705de4f2934ab1adeaaf8de6edeb22101188c499b84",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3123,6 +3123,55 @@
         "Swiggy Process hiring Customer Service Executive(Voice/Chat Process)"
       ],
       "fingerprint": "4897bcc459c242d4c5b9ec75849daf099e8099d4b8fca42e2de21eed5e088974"
+    },
+    {
+      "pageNumber": 66,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-66?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "091126006838",
+        "091126006835",
+        "091126006787",
+        "091126006728",
+        "091126006681",
+        "091126006529",
+        "091126006357",
+        "091126005913",
+        "091126005810",
+        "091126005618",
+        "091126004650",
+        "091126004390",
+        "091126004381",
+        "091126003997",
+        "091126003557",
+        "091126003335",
+        "091126002748",
+        "091126002646",
+        "091126002562",
+        "091126002472"
+      ],
+      "jobTitles": [
+        "Operations Executive",
+        "International Customers service Jobs For freshers",
+        "Hiring For Customer Support - International Voice Process",
+        "Hr recruiter openings ll females ll Day shifts",
+        "Customer Support Executive",
+        "Call Center Executive",
+        "International voice||6.5LPA||",
+        "HR Recruiter || Female || Dayshift || Upto 20k || Ameerpet",
+        "Fresher Graduate, AR calling,",
+        "Fresher Graduate, AR Caller",
+        "US Taxation Analyst",
+        "AR Caller - Freshers & Experienced | Multiple Locations | Upto 8 LPA",
+        "Fresher Graduate,Ar calling",
+        "Career Counsellor",
+        "Junior Engineer Trainees (JET)",
+        "International Voice Process | Exp:0-1+ Yrs | Salary: Upto 4.5 LPA, Hyd",
+        "Business Development Manager",
+        "International Voice Process Executive",
+        "Technical Support Associate",
+        "Customer Relationship Executive"
+      ],
+      "fingerprint": "6178478fcee82b8f91afd705de4f2934ab1adeaaf8de6edeb22101188c499b84"
     }
   ],
   "processedJobIds": [
@@ -4422,11 +4471,31 @@
     "100726509820",
     "091126007900",
     "091126007007",
-    "091126006969"
+    "091126006969",
+    "091126006838",
+    "091126006835",
+    "091126006787",
+    "091126006728",
+    "091126006681",
+    "091126006529",
+    "091126006357",
+    "091126005913",
+    "091126005810",
+    "091126005618",
+    "091126004650",
+    "091126004390",
+    "091126004381",
+    "091126003997",
+    "091126003557",
+    "091126003335",
+    "091126002748",
+    "091126002646",
+    "091126002562",
+    "091126002472"
   ],
-  "totalUniqueJobs": 1297,
-  "lastSuccessfulAt": "2026-11-29T09:55:31.089Z",
+  "totalUniqueJobs": 1317,
+  "lastSuccessfulAt": "2026-11-29T09:55:43.339Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-65?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-66?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
