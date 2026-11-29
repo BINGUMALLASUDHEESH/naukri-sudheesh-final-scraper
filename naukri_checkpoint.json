@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 88,
-  "lastPageFingerprint": "9b9761bab5d4b575344714264b0adc0308319a44c4421ba31eb720e7e4079085",
+  "lastProcessedPage": 89,
+  "lastPageFingerprint": "8a5e25f706b936de963841f4b58e4526dd4c3e60e0f0e60037f23d30512fea19",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4243,6 +4243,55 @@
         "Associate"
       ],
       "fingerprint": "9b9761bab5d4b575344714264b0adc0308319a44c4421ba31eb720e7e4079085"
+    },
+    {
+      "pageNumber": 89,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-89?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "071026046221",
+        "071026027476",
+        "071026016756",
+        "070726500877",
+        "070726500743",
+        "070325503111",
+        "061126501325",
+        "061126024538",
+        "061126021905",
+        "061126012675",
+        "061126009767",
+        "061125504331",
+        "061124501681",
+        "061124501680",
+        "061026011899",
+        "061026011342",
+        "061026008664",
+        "061025503383",
+        "061023500707",
+        "060818500968"
+      ],
+      "jobTitles": [
+        "We are Hiring For International Voice Process Customer support",
+        "Business Process Associate",
+        "Apprentice Trainee",
+        "GTM Intern",
+        "PHP Freshers",
+        "ABAP Developer",
+        "Associate Data Analyst",
+        "Purchase Executive",
+        "Walk-in | AR Voice Process Executive AR | Fresher",
+        "International Voice Process|| Freshers and Experienced || Upto 4.5 LPA",
+        "HR Recruiter | Freshers & Experienced | Only Females | Day Shift | HYD",
+        "Marketing Executive (Fresher or Experienced)",
+        "Business Development Professional( International )",
+        "Business Development Professional( Domestic )",
+        "Customer Support Executive",
+        "International Voice Process | Foundever |",
+        "Hiring For International Voice Process | Foundever | Hyd",
+        "Tester Fresher",
+        "Medical Representative",
+        "US IT Recruiter - Fresher"
+      ],
+      "fingerprint": "8a5e25f706b936de963841f4b58e4526dd4c3e60e0f0e60037f23d30512fea19"
     }
   ],
   "processedJobIds": [
@@ -6002,11 +6051,31 @@
     "080526500775",
     "080526500681",
     "080525503141",
-    "080426503061"
+    "080426503061",
+    "071026046221",
+    "071026027476",
+    "071026016756",
+    "070726500877",
+    "070726500743",
+    "070325503111",
+    "061126501325",
+    "061126024538",
+    "061126021905",
+    "061126012675",
+    "061126009767",
+    "061125504331",
+    "061124501681",
+    "061124501680",
+    "061026011899",
+    "061026011342",
+    "061026008664",
+    "061025503383",
+    "061023500707",
+    "060818500968"
   ],
-  "totalUniqueJobs": 1757,
-  "lastSuccessfulAt": "2026-11-29T10:00:20.657Z",
+  "totalUniqueJobs": 1777,
+  "lastSuccessfulAt": "2026-11-29T10:00:33.323Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-88?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-89?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
