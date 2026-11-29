@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 44,
-  "lastPageFingerprint": "2bb0c41044e3bfe893d68c7dae62c622fb32b63f0f0148ffdde5f5fcefd56a81",
+  "lastProcessedPage": 45,
+  "lastPageFingerprint": "8562191a97951f135e194cd5ffe2015a080487abf64d2675916c823439a7b40b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2107,6 +2107,54 @@
         "International Chat Process || Cab || UPTO 3.5 LPA || Freshers"
       ],
       "fingerprint": "2bb0c41044e3bfe893d68c7dae62c622fb32b63f0f0148ffdde5f5fcefd56a81"
+    },
+    {
+      "pageNumber": 45,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "100726018810",
+        "100426019614",
+        "090926027638",
+        "080826008326",
+        "080826007955",
+        "071126005416",
+        "070926034025",
+        "070726024553",
+        "070726002581",
+        "061126000115",
+        "061026008772",
+        "060125012736",
+        "051026016293",
+        "050326011341",
+        "040826030081",
+        "031026008598",
+        "020926010961",
+        "020926010864",
+        "020226007235",
+        "011026038539"
+      ],
+      "jobTitles": [
+        "Tamil voice Process- Customer support- BPO-Chennai/Hyderabad",
+        "International Voice Process Executive",
+        "Bench Sales Recruiter - Only For Females (Night shifts)-(8pm To 5am)",
+        "Pharmacist Trainee(Male)",
+        "Pharmacist",
+        "International Semi Voice process",
+        "YouTube Anchor/Presenter",
+        "Recruiter",
+        "Mega Walkin Urgent Hiring -Immediate joiners | Freshers-Voice process",
+        "Executive - HIM",
+        "Us It Recruiter",
+        "Diploma Engineer Trainee (Freshers)",
+        "US Taxation (Voice Process)",
+        "It Recruiter",
+        "International Voice Process Executive -(Hyderabad)",
+        "Urgent Hiring - Domectic voice process - Chennai/Hyderabad/Bangalore",
+        "Domestic BPO- Customer Support-- Bulk Hiring- Hiring Freshers",
+        "Business Development Executive - Urgent Hiring - CTC 6.5-7.5",
+        "International Blended Process (Hyderabad)"
+      ],
+      "fingerprint": "8562191a97951f135e194cd5ffe2015a080487abf64d2675916c823439a7b40b"
     }
   ],
   "processedJobIds": [
@@ -2987,11 +3035,31 @@
     "120826022100",
     "111126011051",
     "101126015988",
-    "101126012624"
+    "101126012624",
+    "100726018810",
+    "100426019614",
+    "090926027638",
+    "080826008326",
+    "080826007955",
+    "071126005416",
+    "070926034025",
+    "070726024553",
+    "070726002581",
+    "061126000115",
+    "061026008772",
+    "060125012736",
+    "051026016293",
+    "050326011341",
+    "040826030081",
+    "031026008598",
+    "020926010961",
+    "020926010864",
+    "020226007235",
+    "011026038539"
   ],
-  "totalUniqueJobs": 878,
-  "lastSuccessfulAt": "2026-11-29T09:48:55.278Z",
+  "totalUniqueJobs": 898,
+  "lastSuccessfulAt": "2026-11-29T09:49:07.675Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
