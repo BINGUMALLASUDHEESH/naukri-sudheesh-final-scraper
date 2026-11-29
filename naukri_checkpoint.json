@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 3,
-  "lastPageFingerprint": "4551fda538af971da49944b1f668dec3083527e82fcc8e0a9cb8b4137bdc4079",
+  "lastProcessedPage": 4,
+  "lastPageFingerprint": "5d5cfc495b1b8016d8b3abf3b51c3872b3e5382ab52acc86d0ac82ddadb91a86",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -149,6 +149,55 @@
         "Fresher | Clinical Nutritionist"
       ],
       "fingerprint": "4551fda538af971da49944b1f668dec3083527e82fcc8e0a9cb8b4137bdc4079"
+    },
+    {
+      "pageNumber": 4,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126954927",
+        "271126954923",
+        "271126954917",
+        "271126954843",
+        "271126954797",
+        "271126954768",
+        "271126954677",
+        "271126954642",
+        "271126954617",
+        "271126954494",
+        "271126954456",
+        "271126954353",
+        "271126954269",
+        "271126954249",
+        "271126954149",
+        "271126954085",
+        "271126954037",
+        "271126954005",
+        "271126953974",
+        "271126953936"
+      ],
+      "jobTitles": [
+        "Freshers Dietician | Nutritionist",
+        "Fresher Clinical Nutrition",
+        "Fresher - Field Sales",
+        "Voice Process Executive - Telegu - Kannada - Gujrati",
+        "Trainee Engineer - Electrical - Fresher",
+        "Science Fresher - B.Sc - B.Pharm - D.Pharm",
+        "Production Trainee",
+        "Technical Representative",
+        "SEO Executive",
+        "Physiotherapist - Fresher",
+        "Operations Executive",
+        "Online Sales Intern - Freshers",
+        "Science Fresher 2026 batch",
+        "SEO Intern",
+        "Bsc - Fresher",
+        "Digital Marketing Intern",
+        "CA, Chartered Accountant Fresher | FMCG MNC",
+        "CA, Chartered Accountant Fresher",
+        "Bsc Nursing Fresher",
+        "Engineering Fresher"
+      ],
+      "fingerprint": "5d5cfc495b1b8016d8b3abf3b51c3872b3e5382ab52acc86d0ac82ddadb91a86"
     }
   ],
   "processedJobIds": [
@@ -211,11 +260,31 @@
     "271126955116",
     "271126955093",
     "271126954981",
-    "271126954977"
+    "271126954977",
+    "271126954927",
+    "271126954923",
+    "271126954917",
+    "271126954843",
+    "271126954797",
+    "271126954768",
+    "271126954677",
+    "271126954642",
+    "271126954617",
+    "271126954494",
+    "271126954456",
+    "271126954353",
+    "271126954269",
+    "271126954249",
+    "271126954149",
+    "271126954085",
+    "271126954037",
+    "271126954005",
+    "271126953974",
+    "271126953936"
   ],
-  "totalUniqueJobs": 60,
-  "lastSuccessfulAt": "2026-11-29T09:40:39.326Z",
+  "totalUniqueJobs": 80,
+  "lastSuccessfulAt": "2026-11-29T09:40:50.768Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-3?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
