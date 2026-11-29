@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 54,
-  "lastPageFingerprint": "905343b283f79ff0b94b568026ee9dc3283b5fa1d72aae5260d3a0a96cfbc503",
+  "lastProcessedPage": 55,
+  "lastPageFingerprint": "97e4f4a2328a470edaa036145d1bf4e4f03ea3bb6874bd56898d5e9c9377419a",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2594,6 +2594,54 @@
         "GRC - Fresher"
       ],
       "fingerprint": "905343b283f79ff0b94b568026ee9dc3283b5fa1d72aae5260d3a0a96cfbc503"
+    },
+    {
+      "pageNumber": 55,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-55?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "201126024736",
+        "201126024631",
+        "201126014228",
+        "200923003244",
+        "200826022402",
+        "200626011398",
+        "200326501528",
+        "191126033456",
+        "191126026313",
+        "191126014119",
+        "191126007625",
+        "191026913857",
+        "191026020547",
+        "191026005165",
+        "190626014416",
+        "190226025416",
+        "181126036458",
+        "181126036094",
+        "181126026229",
+        "181126013863"
+      ],
+      "jobTitles": [
+        "Talent Acquisition Intern",
+        "Immediate Hiring For BPO  Voice Process- Hyderabad, Chennai, Bangalore",
+        "Tamil Tele calling- Chennai/Hyderabad - Day shift - Voice process",
+        "Hiring For Domestic BPO- Hindi Voice Process- Customer Support",
+        "MNC Hiring Technical Support Associate Chat & Email Process",
+        "Sales Associate - Hyderabad",
+        "Fresher",
+        "BDS / BHMS / BNYS / Pharm D Freshers",
+        "Process Associate | Freshers | Graduate| Basheerbagh",
+        "BULK Hiring For BPO / NON IT - Chennai/Hyderabad",
+        "LEO ADV is Hiring ! Immediate Joining in Hyderabad Apply now |",
+        "EIC Apprentice",
+        "Hiring For International chat process",
+        "International Non-Voice Process- Customer Support",
+        "Digital Marketing Intern",
+        "Operations Executive",
+        "BULK Hiring For BPO / NON IT - Chennai /Bangalore/Hyderabad",
+        "Hr Admin",
+        "Senior Academic Counsellor"
+      ],
+      "fingerprint": "97e4f4a2328a470edaa036145d1bf4e4f03ea3bb6874bd56898d5e9c9377419a"
     }
   ],
   "processedJobIds": [
@@ -3674,11 +3722,31 @@
     "211026015576",
     "211026014334",
     "210726500406",
-    "201126026729"
+    "201126026729",
+    "201126024736",
+    "201126024631",
+    "201126014228",
+    "200923003244",
+    "200826022402",
+    "200626011398",
+    "200326501528",
+    "191126033456",
+    "191126026313",
+    "191126014119",
+    "191126007625",
+    "191026913857",
+    "191026020547",
+    "191026005165",
+    "190626014416",
+    "190226025416",
+    "181126036458",
+    "181126036094",
+    "181126026229",
+    "181126013863"
   ],
-  "totalUniqueJobs": 1078,
-  "lastSuccessfulAt": "2026-11-29T09:51:00.167Z",
+  "totalUniqueJobs": 1098,
+  "lastSuccessfulAt": "2026-11-29T09:51:12.394Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-54?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-55?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
