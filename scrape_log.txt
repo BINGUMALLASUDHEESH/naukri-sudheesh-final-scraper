@@ -4860,3 +4860,5 @@
 [2026-11-29T10:02:51.406Z] [GIT] Checkpoint and CSV progress committed and pushed
 [2026-11-29T10:02:51.406Z] [PAGE 100] Saved 1 new jobs; total unique jobs=1977
 [2026-11-29T10:02:53.410Z] [DONE] Reached calculated final page 100
+[2026-11-29T10:02:54.549Z] [GIT] Checkpoint and CSV progress committed and pushed
+[2026-11-29T10:02:54.549Z] [DONE] Scrape status=completed; last processed page=100; unique jobs=1977
