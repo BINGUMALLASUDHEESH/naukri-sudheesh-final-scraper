@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 66,
-  "lastPageFingerprint": "6178478fcee82b8f91afd705de4f2934ab1adeaaf8de6edeb22101188c499b84",
+  "lastProcessedPage": 67,
+  "lastPageFingerprint": "89bf2f9c75b1e41f8c4690b6bef7efabb84cf158c2afc089c2ae7d6b2c9c709c",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3172,6 +3172,55 @@
         "Customer Relationship Executive"
       ],
       "fingerprint": "6178478fcee82b8f91afd705de4f2934ab1adeaaf8de6edeb22101188c499b84"
+    },
+    {
+      "pageNumber": 67,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-67?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "091126001953",
+        "091026017182",
+        "091026015637",
+        "090926019899",
+        "090926019531",
+        "090626012254",
+        "081026031014",
+        "080926504351",
+        "080926501080",
+        "080926033556",
+        "080926017349",
+        "080926016472",
+        "080726504397",
+        "080725009522",
+        "071126009543",
+        "071126008963",
+        "071126008819",
+        "071126008690",
+        "071126007195",
+        "071126006901"
+      ],
+      "jobTitles": [
+        "Hiring For HR Recruiter || Hyderabad || Only female Can apply ||",
+        "Client Advisor",
+        "Tele Caller",
+        "Business Management Trainee",
+        "Sales Operations Management Trainee",
+        "RTL Design Engineer (ASIC)",
+        "Physics Faculty",
+        "TRAINEE FACULTY/DOUBT SOLVER (PHY/CHEM)",
+        "Inside Sales Representative",
+        "Tamil Voice Process",
+        "Mega drive - Tamil voice - Hyderabad - Day shift-up To 18k in hand",
+        "Audit Support Assistant I",
+        "Marketing Field Intern",
+        "Staff nurse For homecare",
+        "Admissions Counsellor  Pilot Training",
+        "International Voice Process | Freshers | Upto 5L | Cab Available | Hyd",
+        "International Voice Process | US Healthcare | Hyderabad (WFO)",
+        "Human Resource Recruiter",
+        "Domestic Voice Process || Day Shift || Fresher and Exp|| 2 way Cab",
+        "Video Editor"
+      ],
+      "fingerprint": "89bf2f9c75b1e41f8c4690b6bef7efabb84cf158c2afc089c2ae7d6b2c9c709c"
     }
   ],
   "processedJobIds": [
@@ -4491,11 +4540,31 @@
     "091126002748",
     "091126002646",
     "091126002562",
-    "091126002472"
+    "091126002472",
+    "091126001953",
+    "091026017182",
+    "091026015637",
+    "090926019899",
+    "090926019531",
+    "090626012254",
+    "081026031014",
+    "080926504351",
+    "080926501080",
+    "080926033556",
+    "080926017349",
+    "080926016472",
+    "080726504397",
+    "080725009522",
+    "071126009543",
+    "071126008963",
+    "071126008819",
+    "071126008690",
+    "071126007195",
+    "071126006901"
   ],
-  "totalUniqueJobs": 1317,
-  "lastSuccessfulAt": "2026-11-29T09:55:43.339Z",
+  "totalUniqueJobs": 1337,
+  "lastSuccessfulAt": "2026-11-29T09:55:55.916Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-66?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-67?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
