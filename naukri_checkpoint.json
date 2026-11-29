@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 80,
-  "lastPageFingerprint": "615a24270fa8586c9457574cc977a731450efa7239fb9cf6efd26c49fddcb6e7",
+  "lastProcessedPage": 81,
+  "lastPageFingerprint": "c307a758c2219773cfd964df5efbdd8fcc0bc6363b0299991be08e848826cfb8",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3852,6 +3852,55 @@
         "Content Writer"
       ],
       "fingerprint": "615a24270fa8586c9457574cc977a731450efa7239fb9cf6efd26c49fddcb6e7"
+    },
+    {
+      "pageNumber": 81,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-81?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231024502384",
+        "230926042669",
+        "230924502479",
+        "230726504976",
+        "230426502330",
+        "230426500732",
+        "230226503456",
+        "221124505451",
+        "220926041806",
+        "220825500091",
+        "220824501306",
+        "220526502587",
+        "220526500506",
+        "220525505740",
+        "211126015186",
+        "211126013764",
+        "211126009758",
+        "211126008323",
+        "211124503481",
+        "211118500010"
+      ],
+      "jobTitles": [
+        "Digital Marketing Professional",
+        "Electrical Engineer | Electrical Engineering | Fresher",
+        "Occupational Therapist",
+        "Management Trainee - Business Development",
+        "Account Manager",
+        "UI-UX Designer",
+        "Entry-Level Recruiter (Engineering/ Scientific/Professional)",
+        "Script Writer",
+        "Civil Engineering , Civil Engineer Fresher",
+        "Lead Generation - Entry Level",
+        "Sales Executive",
+        "BDE",
+        "Inside Sales Executive / Admission Counselor",
+        "Junior QS",
+        "Telesales Advisor-IndiaMart",
+        "Chat Support Executive-international Process MNC - Ahmedabad",
+        "Customer Service-Domestic BPO-English -Tamil-Freshers Candidates",
+        "Customer Care Executive / Fresher / Graduate / BPO",
+        "Warehouse Executive (Fresher)",
+        "Intern: Software Engineering"
+      ],
+      "fingerprint": "c307a758c2219773cfd964df5efbdd8fcc0bc6363b0299991be08e848826cfb8"
     }
   ],
   "processedJobIds": [
@@ -5451,11 +5500,31 @@
     "240226500951",
     "240124501551",
     "231222500785",
-    "231024502385"
+    "231024502385",
+    "231024502384",
+    "230926042669",
+    "230924502479",
+    "230726504976",
+    "230426502330",
+    "230426500732",
+    "230226503456",
+    "221124505451",
+    "220926041806",
+    "220825500091",
+    "220824501306",
+    "220526502587",
+    "220526500506",
+    "220525505740",
+    "211126015186",
+    "211126013764",
+    "211126009758",
+    "211126008323",
+    "211124503481",
+    "211118500010"
   ],
-  "totalUniqueJobs": 1597,
-  "lastSuccessfulAt": "2026-11-29T09:58:39.397Z",
+  "totalUniqueJobs": 1617,
+  "lastSuccessfulAt": "2026-11-29T09:58:52.236Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-80?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-81?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
