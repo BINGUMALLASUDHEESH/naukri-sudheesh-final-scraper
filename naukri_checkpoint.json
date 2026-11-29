@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 16,
-  "lastPageFingerprint": "9b30b3aa287e733877ae29b76a33bc3f70b42390df5ad585378f7fe236f6de30",
+  "lastProcessedPage": 17,
+  "lastPageFingerprint": "94312d473f7775a4b5042cf7b8d54884150eab7300239ef03edc9f58ecbfee7f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -756,6 +756,55 @@
         "International Non-Voice Process || Freshers || 18K + Shift Allowance"
       ],
       "fingerprint": "9b30b3aa287e733877ae29b76a33bc3f70b42390df5ad585378f7fe236f6de30"
+    },
+    {
+      "pageNumber": 17,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-17?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126014354",
+        "261126012675",
+        "261126012176",
+        "261126012008",
+        "261126011942",
+        "261126011865",
+        "261126011004",
+        "261126010889",
+        "261126010783",
+        "261126010450",
+        "261126009980",
+        "261126005680",
+        "261126000139",
+        "251126506300",
+        "251126506126",
+        "251126504621",
+        "251126504082",
+        "251126035248",
+        "251126035136",
+        "251126034216"
+      ],
+      "jobTitles": [
+        "HR Recruiter | Female Candidates | DAY SHIFT",
+        "Sales Executive",
+        "Business Process Associate",
+        "Content Writer",
+        "Walk In Drive For Production OSD @ Freshers @ Corporate",
+        "Content Moderator upto 3.1 lpa -",
+        "Hiring For International voice process Max upto 5 lpa |Hyderabad||",
+        "Business Analyst / Data Analyst & Data Science",
+        "Opening For BPT, MPT, Diploma in Physiotherapy,Physiotherapist",
+        "Voice Process Associate - Hindi & English | 2-Way Cab - Walkin",
+        "Software Developer - Office / Hybrid  ( Freshers Can apply)",
+        "Technical Support Agent",
+        "Mega Walkin Drive For International Chat Blended Voice Process | HYD",
+        "Purchase Executive",
+        "PhD & Postdoctoral Researcher",
+        "Consultant",
+        "Junior Database Administrator",
+        "Business Development Executive",
+        "Content Reviewer - Hyderabad",
+        "Medical Officer - Non Clinical Role - Mbbs"
+      ],
+      "fingerprint": "94312d473f7775a4b5042cf7b8d54884150eab7300239ef03edc9f58ecbfee7f"
     }
   ],
   "processedJobIds": [
@@ -1078,11 +1127,31 @@
     "261126015194",
     "261126014811",
     "261126014773",
-    "261126014729"
+    "261126014729",
+    "261126014354",
+    "261126012675",
+    "261126012176",
+    "261126012008",
+    "261126011942",
+    "261126011865",
+    "261126011004",
+    "261126010889",
+    "261126010783",
+    "261126010450",
+    "261126009980",
+    "261126005680",
+    "261126000139",
+    "251126506300",
+    "251126506126",
+    "251126504621",
+    "251126504082",
+    "251126035248",
+    "251126035136",
+    "251126034216"
   ],
-  "totalUniqueJobs": 320,
-  "lastSuccessfulAt": "2026-11-29T09:43:14.241Z",
+  "totalUniqueJobs": 340,
+  "lastSuccessfulAt": "2026-11-29T09:43:25.994Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-16?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-17?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
