@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 49,
-  "lastPageFingerprint": "4d68c981a469725bab0b39e20c8196fff7bb02aaa27fa2b65206e328d89e6ffe",
+  "lastProcessedPage": 50,
+  "lastPageFingerprint": "1c91999e1c4ecbc02967c3e8bae8b5e5d2a85f2f0558d5124367b590f13da9d4",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2349,6 +2349,55 @@
         "Sales Engineer"
       ],
       "fingerprint": "4d68c981a469725bab0b39e20c8196fff7bb02aaa27fa2b65206e328d89e6ffe"
+    },
+    {
+      "pageNumber": 50,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-50?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "291026911959",
+        "291026501995",
+        "291026038400",
+        "291026038177",
+        "291026036961",
+        "291026036241",
+        "291026036021",
+        "291026035999",
+        "291026035538",
+        "291026034068",
+        "291026033491",
+        "291026028729",
+        "291026019536",
+        "291026018190",
+        "291026013713",
+        "291026012481",
+        "291026012190",
+        "291026012052",
+        "291026011798",
+        "291026008835"
+      ],
+      "jobTitles": [
+        "Junior Research Analyst (Legal)",
+        "Comp intern 3d",
+        "Data Operations Analyst",
+        "Wellness Associate",
+        "Technical Us It Recruiter",
+        "Urgent Hiring For International Voice & Chat Process | Hyderabad",
+        "Web And Software Developer",
+        "Customer Support Executive / Tele sales",
+        "Education Counsellor",
+        "International Semi voice || Freshers 4 LPA || EXP 5 LPA || one way cab",
+        "DRG Appeals Auditor",
+        "International Semi-Voice || Upto 5 LPA || Fresher & Experienced || Cab",
+        "International chat support || freshers 3.2 lpa || experience 4.5lpa ||",
+        "International Voice Process || UPTO 21k Take Home || Freshers || Cab",
+        "Relationship Manager / Sales Executive /Stock Broking",
+        "CRM Executive",
+        "Walk-in || Customer Relationship Executive",
+        "Sr. Executive - Finance & Accounding",
+        "Warehouse Manager, Telecaller/BPO ,Medical Representative.",
+        "International BPO and Domestic BPO"
+      ],
+      "fingerprint": "1c91999e1c4ecbc02967c3e8bae8b5e5d2a85f2f0558d5124367b590f13da9d4"
     }
   ],
   "processedJobIds": [
@@ -3329,11 +3378,31 @@
     "300926012804",
     "300626037027",
     "291026917884",
-    "291026916778"
+    "291026916778",
+    "291026911959",
+    "291026501995",
+    "291026038400",
+    "291026038177",
+    "291026036961",
+    "291026036241",
+    "291026036021",
+    "291026035999",
+    "291026035538",
+    "291026034068",
+    "291026033491",
+    "291026028729",
+    "291026019536",
+    "291026018190",
+    "291026013713",
+    "291026012481",
+    "291026012190",
+    "291026012052",
+    "291026011798",
+    "291026008835"
   ],
-  "totalUniqueJobs": 978,
-  "lastSuccessfulAt": "2026-11-29T09:49:57.534Z",
+  "totalUniqueJobs": 998,
+  "lastSuccessfulAt": "2026-11-29T09:50:09.454Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-50?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
