@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 69,
-  "lastPageFingerprint": "887c458363c48d4982b7e5ccdf827ca0ea54b6248cec2e38dc76bb4822224662",
+  "lastProcessedPage": 70,
+  "lastPageFingerprint": "119333b8497b7a6c14b2895a492a4729006f6e58059ac561b46c98d143c5f5ba",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3319,6 +3319,54 @@
         "AR Caller"
       ],
       "fingerprint": "887c458363c48d4982b7e5ccdf827ca0ea54b6248cec2e38dc76bb4822224662"
+    },
+    {
+      "pageNumber": 70,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-70?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "051126927870",
+        "051126923769",
+        "051126923759",
+        "051126923611",
+        "051126923606",
+        "051126923175",
+        "051126922997",
+        "051126922818",
+        "051126922642",
+        "051126920449",
+        "051126919321",
+        "051126917656",
+        "051126501458",
+        "051126038007",
+        "051126037117",
+        "051126035778",
+        "051126035692",
+        "051126035274",
+        "051126033193",
+        "051126032218"
+      ],
+      "jobTitles": [
+        "International Voice Process",
+        "International Voice process -Indore",
+        "Client Partner",
+        "AR Caller / Senior AR Caller",
+        "AR associate",
+        "Opening For Fresher",
+        "Accounts Receivable Caller / AR caller",
+        "Freshers - AR Caller ( Only Indore location - Work from office)",
+        "Hiring Fresher!!!",
+        "NRCM",
+        "Hiring Non RCM",
+        "Sr Analyst - Forensics - National - ASU - Forensics - Discovery",
+        "Pharmacist For Dark Store For Reputed Company",
+        "Customer Service Executive",
+        "Assistant Professor CSE",
+        "Operations Analyst",
+        "Industrial Engineer",
+        "Business Development Trainee",
+        "Customer Support"
+      ],
+      "fingerprint": "119333b8497b7a6c14b2895a492a4729006f6e58059ac561b46c98d143c5f5ba"
     }
   ],
   "processedJobIds": [
@@ -4698,11 +4746,31 @@
     "061026008751",
     "061026004876",
     "060325005080",
-    "051126928139"
+    "051126928139",
+    "051126927870",
+    "051126923769",
+    "051126923759",
+    "051126923611",
+    "051126923606",
+    "051126923175",
+    "051126922997",
+    "051126922818",
+    "051126922642",
+    "051126920449",
+    "051126919321",
+    "051126917656",
+    "051126501458",
+    "051126038007",
+    "051126037117",
+    "051126035778",
+    "051126035692",
+    "051126035274",
+    "051126033193",
+    "051126032218"
   ],
-  "totalUniqueJobs": 1377,
-  "lastSuccessfulAt": "2026-11-29T09:56:21.974Z",
+  "totalUniqueJobs": 1397,
+  "lastSuccessfulAt": "2026-11-29T09:56:34.252Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-69?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-70?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
