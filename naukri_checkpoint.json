@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 20,
-  "lastPageFingerprint": "409fdf298596f756b60dee0418e047281b2c21fe68ba4420cf2cb699b3e65c73",
+  "lastProcessedPage": 21,
+  "lastPageFingerprint": "a73096af8454ced51ce30b529795a8f90e6c984a4659a835f73f797d145a15ad",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -951,6 +951,55 @@
         "Sales Executive- EV Commercial Vehicle"
       ],
       "fingerprint": "409fdf298596f756b60dee0418e047281b2c21fe68ba4420cf2cb699b3e65c73"
+    },
+    {
+      "pageNumber": 21,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-21?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "241126021179",
+        "241126020686",
+        "241126020369",
+        "241126020222",
+        "241126019283",
+        "241126017920",
+        "241126017762",
+        "241126017711",
+        "241126017414",
+        "241126016539",
+        "241126015033",
+        "241126014631",
+        "241126014016",
+        "241126013994",
+        "241126013962",
+        "241126013938",
+        "241126013924",
+        "241126013747",
+        "241126011612",
+        "241126010672"
+      ],
+      "jobTitles": [
+        "Medical Coding Jobs For Nutrition & Dietetics,Food Technology Grad",
+        "System Administrator",
+        "Hiring For HR Recruiter Junior & Senior HR Non IT Recruiter||Hyd||",
+        "Medical Coding Analyst",
+        "Human Resource Recruiter",
+        "Field Sales Executive",
+        "Customer Support Executive - Gujarati",
+        "Domestic Voice Process Executive  Freshers",
+        "Business Development Executive",
+        "Non Voice||Up To 3.1 Lpa ||Freshers||Cab",
+        "Fresher Mapping",
+        "US IT Recruiter Freshers",
+        "Analyst",
+        "IT/NON IT Job openings in Chennai /Bengaluru/Hyderabad",
+        "Fresher (CSC,EEE,ECE)",
+        "CS/IT Freshers",
+        "Bengali/ Marathi /Oriya/ Hindi/Tamil, Assamese Voice process",
+        "Customer Support Executive : International Voice & Non-Voice",
+        "Hr Fresher & Marketing",
+        "International Voice & Non Voice || 33k / Month Take Home || Fresher |"
+      ],
+      "fingerprint": "a73096af8454ced51ce30b529795a8f90e6c984a4659a835f73f797d145a15ad"
     }
   ],
   "processedJobIds": [
@@ -1353,11 +1402,31 @@
     "241126023573",
     "241126023539",
     "241126023118",
-    "241126021900"
+    "241126021900",
+    "241126021179",
+    "241126020686",
+    "241126020369",
+    "241126020222",
+    "241126019283",
+    "241126017920",
+    "241126017762",
+    "241126017711",
+    "241126017414",
+    "241126016539",
+    "241126015033",
+    "241126014631",
+    "241126014016",
+    "241126013994",
+    "241126013962",
+    "241126013938",
+    "241126013924",
+    "241126013747",
+    "241126011612",
+    "241126010672"
   ],
-  "totalUniqueJobs": 400,
-  "lastSuccessfulAt": "2026-11-29T09:44:03.010Z",
+  "totalUniqueJobs": 420,
+  "lastSuccessfulAt": "2026-11-29T09:44:14.758Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-20?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-21?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
