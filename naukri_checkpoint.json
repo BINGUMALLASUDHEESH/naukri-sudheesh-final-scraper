@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 89,
-  "lastPageFingerprint": "8a5e25f706b936de963841f4b58e4526dd4c3e60e0f0e60037f23d30512fea19",
+  "lastProcessedPage": 90,
+  "lastPageFingerprint": "260bd0f53a4db437f58f26e3a27c0364b4fd57f061d10581d8ba0b41ae7c9b08",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4292,6 +4292,55 @@
         "US IT Recruiter - Fresher"
       ],
       "fingerprint": "8a5e25f706b936de963841f4b58e4526dd4c3e60e0f0e60037f23d30512fea19"
+    },
+    {
+      "pageNumber": 90,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "060519500379",
+        "060426501724",
+        "060226505963",
+        "060125505558",
+        "051126033043",
+        "051126024717",
+        "051126012077",
+        "051124502418",
+        "041126028885",
+        "041126025547",
+        "040926501927",
+        "040826501443",
+        "040825503460",
+        "040620500375",
+        "040620500374",
+        "040526502079",
+        "040225509988",
+        "031225500543",
+        "031024502989",
+        "030926500260"
+      ],
+      "jobTitles": [
+        "Marketing Interns",
+        "Software Developer-Fresher",
+        "Counsellors Telecallers Professional",
+        "Associate Solution Engineer Hardware & Design",
+        "Operator - Production",
+        "Ads Analyst",
+        "MEGA Hiring- HINDI,Telugu, English - Telemarketing / Telesales",
+        "AR Caller Trainee",
+        "IT System ADMIN | SOC Analyst",
+        "Video Editor",
+        "Jr. Software Developer",
+        "Sr. Sales Executive",
+        "Video Content Creator Marathi",
+        "Website Design Freshers",
+        "SEO Freshers",
+        "Company Secretary (CS) / CS Executive",
+        "Accounting and business support Professional",
+        "US Health Care (Fresher)",
+        "Office Assistant",
+        "Software Engineer"
+      ],
+      "fingerprint": "260bd0f53a4db437f58f26e3a27c0364b4fd57f061d10581d8ba0b41ae7c9b08"
     }
   ],
   "processedJobIds": [
@@ -6071,11 +6120,31 @@
     "061026008664",
     "061025503383",
     "061023500707",
-    "060818500968"
+    "060818500968",
+    "060519500379",
+    "060426501724",
+    "060226505963",
+    "060125505558",
+    "051126033043",
+    "051126024717",
+    "051126012077",
+    "051124502418",
+    "041126028885",
+    "041126025547",
+    "040926501927",
+    "040826501443",
+    "040825503460",
+    "040620500375",
+    "040620500374",
+    "040526502079",
+    "040225509988",
+    "031225500543",
+    "031024502989",
+    "030926500260"
   ],
-  "totalUniqueJobs": 1777,
-  "lastSuccessfulAt": "2026-11-29T10:00:33.323Z",
+  "totalUniqueJobs": 1797,
+  "lastSuccessfulAt": "2026-11-29T10:00:46.366Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-89?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
