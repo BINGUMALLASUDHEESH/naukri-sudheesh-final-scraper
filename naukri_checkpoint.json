@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 24,
-  "lastPageFingerprint": "0d85e69c6c7145518ac0fbf1a265a44302d4f8b1a2424c485845fcf2a0f23fc3",
+  "lastProcessedPage": 25,
+  "lastPageFingerprint": "ca2db1059163711550a951f07e3db7c8d827098cc12b471919c2d7efac04bc33",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1145,6 +1145,54 @@
         "Walk-in || World's No. 1 Social media hiring For  Freshers/Exp"
       ],
       "fingerprint": "0d85e69c6c7145518ac0fbf1a265a44302d4f8b1a2424c485845fcf2a0f23fc3"
+    },
+    {
+      "pageNumber": 25,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-25?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231126006075",
+        "231126005722",
+        "231126005692",
+        "231126005393",
+        "231126004924",
+        "231126004570",
+        "231126004540",
+        "231126004354",
+        "231126004306",
+        "231126003735",
+        "231126002798",
+        "231126002677",
+        "231126002301",
+        "231126001391",
+        "231126001360",
+        "221126002175",
+        "221126001963",
+        "221126001712",
+        "221126001232",
+        "221026011887"
+      ],
+      "jobTitles": [
+        "CEO's Office (Research & Business Operations)",
+        "Chat Support Executive",
+        "Walk-in || Sales Executive",
+        "Customer Support Executive - International BPO - US Voice Process",
+        "Zomato is hiring Customer Support Executive.",
+        "Area Sales Officer",
+        "5 Days working - Domestic Voice Process | Hindi",
+        "Customer Support Fresher's Voice",
+        "Walk-in || Telecalling Executive",
+        "Oracle Fusion CLOUD Freshers-Trained Candidates only",
+        "Counsellor",
+        "Walk-in || Freshers wanted Non-voice/ Voice Bpo Banking Process",
+        "Walk-in || Spot Offer For - Non Voice Process ( Day / Night Shift )!!",
+        "Swiggy Process hiring Customer Support Executive.",
+        "Operations Intern",
+        "Telecaller Internship",
+        "Walk-in || Recruiter Specialist",
+        "Hr Assistant",
+        "CA Fresher - Risk Advisory - Bangalore & Hyderabad"
+      ],
+      "fingerprint": "ca2db1059163711550a951f07e3db7c8d827098cc12b471919c2d7efac04bc33"
     }
   ],
   "processedJobIds": [
@@ -1627,11 +1675,31 @@
     "231126007334",
     "231126007271",
     "231126006760",
-    "231126006488"
+    "231126006488",
+    "231126006075",
+    "231126005722",
+    "231126005692",
+    "231126005393",
+    "231126004924",
+    "231126004570",
+    "231126004540",
+    "231126004354",
+    "231126004306",
+    "231126003735",
+    "231126002798",
+    "231126002677",
+    "231126002301",
+    "231126001391",
+    "231126001360",
+    "221126002175",
+    "221126001963",
+    "221126001712",
+    "221126001232",
+    "221026011887"
   ],
-  "totalUniqueJobs": 480,
-  "lastSuccessfulAt": "2026-11-29T09:44:52.267Z",
+  "totalUniqueJobs": 500,
+  "lastSuccessfulAt": "2026-11-29T09:45:04.094Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-24?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-25?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
