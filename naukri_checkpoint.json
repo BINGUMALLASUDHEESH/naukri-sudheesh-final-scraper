@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 60,
-  "lastPageFingerprint": "caf6ee05b61798893dbbee09cba2afc5ec02657f8cba658d039278bd39c1d436",
+  "lastProcessedPage": 61,
+  "lastPageFingerprint": "4347f0c0ed06cef56f8fbd665e337cd5f5107a243eb066d34e860467707ca30f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2887,6 +2887,54 @@
         "Mega Hiring For Freshers and experienced - Voice and Chat"
       ],
       "fingerprint": "caf6ee05b61798893dbbee09cba2afc5ec02657f8cba658d039278bd39c1d436"
+    },
+    {
+      "pageNumber": 61,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-61?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "121126033984",
+        "121126032628",
+        "121126032209",
+        "121126031446",
+        "121126030779",
+        "121126030160",
+        "121126024074",
+        "121126023712",
+        "121126022244",
+        "121126021613",
+        "121126021548",
+        "121126021291",
+        "121126021279",
+        "121126020761",
+        "121126020545",
+        "121126018447",
+        "121126017201",
+        "121126016904",
+        "121126012817",
+        "121126011158"
+      ],
+      "jobTitles": [
+        "Non-Voice - Fresher - Hyderabad",
+        "Hiring international voice process | CTC upto 7 LPA",
+        "Female Tele Caller",
+        "HR Recruiter || Day Shift || UPTO 20k TH || Incentives UPTO 10k",
+        "Customer Support Executive",
+        "Executive",
+        "Digital Marketing & Sales Executive",
+        "International Voice Process || Up To 6.5 LPA || Cab Available",
+        "Relationship Executive",
+        "Customer Support Executive / Tele Sales Executive",
+        "Zomato Process hiring Customer Care Executive (Voice/Chat Process)",
+        "International Non-Voice Process || Freshers || 18K + Shift Allowance",
+        "Mechanical Engineers",
+        "Order To Cash - MBA & M.com Fresher",
+        "Process Head",
+        "Hdfc Bank hiring Home Loan Officer / Mortgage loan.",
+        "Hr recruiter || Day shifts || Upto 20 k in Hand",
+        "Tax Consultant",
+        "Tax Analyst"
+      ],
+      "fingerprint": "4347f0c0ed06cef56f8fbd665e337cd5f5107a243eb066d34e860467707ca30f"
     }
   ],
   "processedJobIds": [
@@ -4087,11 +4135,31 @@
     "121126913448",
     "121126913446",
     "121126913136",
-    "121126035427"
+    "121126035427",
+    "121126033984",
+    "121126032628",
+    "121126032209",
+    "121126031446",
+    "121126030779",
+    "121126030160",
+    "121126024074",
+    "121126023712",
+    "121126022244",
+    "121126021613",
+    "121126021548",
+    "121126021291",
+    "121126021279",
+    "121126020761",
+    "121126020545",
+    "121126018447",
+    "121126017201",
+    "121126016904",
+    "121126012817",
+    "121126011158"
   ],
-  "totalUniqueJobs": 1198,
-  "lastSuccessfulAt": "2026-11-29T09:54:27.469Z",
+  "totalUniqueJobs": 1218,
+  "lastSuccessfulAt": "2026-11-29T09:54:41.015Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-60?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-61?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
