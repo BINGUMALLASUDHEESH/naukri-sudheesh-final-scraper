@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 28,
-  "lastPageFingerprint": "5ede30f85b1d198fdad813b93471712d5f3501b5b7747d2986c1b95938274677",
+  "lastProcessedPage": 29,
+  "lastPageFingerprint": "711b55fe4e2f986f19de8be082add78c0c4ad842aa1373817a48b4853409e8b0",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1335,6 +1335,55 @@
         "Urgent Opening: HR Recruiter (Female Candidates)"
       ],
       "fingerprint": "5ede30f85b1d198fdad813b93471712d5f3501b5b7747d2986c1b95938274677"
+    },
+    {
+      "pageNumber": 29,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-29?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "260826009594",
+        "251126035237",
+        "251126034608",
+        "251126029033",
+        "251126026497",
+        "251126024944",
+        "251126022848",
+        "251126011899",
+        "251126010991",
+        "241225017578",
+        "241126021701",
+        "241126019880",
+        "241126018982",
+        "241126015678",
+        "241126011493",
+        "241126011366",
+        "241126004121",
+        "241026007034",
+        "231126023806",
+        "231126020742"
+      ],
+      "jobTitles": [
+        "Hiring Freshers- Domestic BPO- Customer Support- Bulk Hiring",
+        "Hr Admin",
+        "Bank Relationship Manager--Banca channel-Bancassurance",
+        "Immediate Hiring Voice / Semi- Voice /Non IT -Hyderabad,Chennai,Banglr",
+        "FP&A Intern",
+        "Customer Service Representative",
+        "Hiring Future Business Leader ( Sales & Marketing )Fresher's apply now",
+        "Customer Support Executive / Technical Support Executive",
+        "Customer Service-Domestic BPO-English -Tamil-Freshers Candidates",
+        "HR Recruiter (Fresher)",
+        "Tele Caller",
+        "Quality Control Associate For Fruits & Vegetables",
+        "Sales Intern",
+        "Legal Analyst (Kannada Speaking)",
+        "Sales Development Representative Intern",
+        "Medical Coding Trainee",
+        "Work From Home |Remote | Whatsapp Chat Non-Voice|Fresher | Back Office",
+        "Management Trainee",
+        "Tech Mahindra | International Voice & Chat | Salary upto 4.5 LPA",
+        "Mba Fresher"
+      ],
+      "fingerprint": "711b55fe4e2f986f19de8be082add78c0c4ad842aa1373817a48b4853409e8b0"
     }
   ],
   "processedJobIds": [
@@ -1895,11 +1944,31 @@
     "261126009947",
     "261026922136",
     "261026011641",
-    "261026005357"
+    "261026005357",
+    "260826009594",
+    "251126035237",
+    "251126034608",
+    "251126029033",
+    "251126026497",
+    "251126024944",
+    "251126022848",
+    "251126011899",
+    "251126010991",
+    "241225017578",
+    "241126021701",
+    "241126019880",
+    "241126018982",
+    "241126015678",
+    "241126011493",
+    "241126011366",
+    "241126004121",
+    "241026007034",
+    "231126023806",
+    "231126020742"
   ],
-  "totalUniqueJobs": 558,
-  "lastSuccessfulAt": "2026-11-29T09:45:40.146Z",
+  "totalUniqueJobs": 578,
+  "lastSuccessfulAt": "2026-11-29T09:45:52.519Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-28?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-29?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
