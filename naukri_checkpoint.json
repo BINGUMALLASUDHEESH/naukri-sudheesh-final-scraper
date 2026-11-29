@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 15,
-  "lastPageFingerprint": "5187b3bcd5f4abb90af2f11f866bdc227b0716772fa9809d636b6ddac6cfff76",
+  "lastProcessedPage": 16,
+  "lastPageFingerprint": "9b30b3aa287e733877ae29b76a33bc3f70b42390df5ad585378f7fe236f6de30",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -707,6 +707,55 @@
         "Semi Voice Process / Email support /Voice Process/ BPO/ Fresher"
       ],
       "fingerprint": "5187b3bcd5f4abb90af2f11f866bdc227b0716772fa9809d636b6ddac6cfff76"
+    },
+    {
+      "pageNumber": 16,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-16?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126024861",
+        "261126024337",
+        "261126024217",
+        "261126024215",
+        "261126024071",
+        "261126023946",
+        "261126023315",
+        "261126023110",
+        "261126022563",
+        "261126020499",
+        "261126019682",
+        "261126019307",
+        "261126018254",
+        "261126016216",
+        "261126015630",
+        "261126015397",
+        "261126015194",
+        "261126014811",
+        "261126014773",
+        "261126014729"
+      ],
+      "jobTitles": [
+        "International Voice & Non Voice || Upto 5.5 LPA || Cab Available",
+        "International Voice & Non Voice || 5 LPA || Freshers & Experienced",
+        "Mega Hiring For voice/Chat Process | Earn Up To 4 LPA",
+        "Content Moderator",
+        "Customer Service Associate (voice/ Email/Chat Support )",
+        "IT Intern",
+        "IT Fresher",
+        "BPO Tamil, Kannada, Tamil, Malayalam, Hindi voice Process",
+        "Bench Sales Recruiter",
+        "Executive  Platform Adoption & Academics",
+        "Non Voice Customer Support Executive",
+        "Phlebotomist",
+        "Project Coordination & Inside Sales Executive",
+        "International Voice Process || UPTO 21kTH || 2 way Cab || Fresher Only",
+        "Content Moderator  (Arabic / Gujarati) | Freshers Only",
+        "US Banking Voice Process, Excellent comm req, Sal 4.5 lpa, US Shift",
+        "Fresher Graduate",
+        "Graduate Executive Trainee (IT)",
+        "Walk-in || Trainee Banking Operations",
+        "International Non-Voice Process || Freshers || 18K + Shift Allowance"
+      ],
+      "fingerprint": "9b30b3aa287e733877ae29b76a33bc3f70b42390df5ad585378f7fe236f6de30"
     }
   ],
   "processedJobIds": [
@@ -1009,11 +1058,31 @@
     "261126027905",
     "261126025133",
     "261126025074",
-    "261126024940"
+    "261126024940",
+    "261126024861",
+    "261126024337",
+    "261126024217",
+    "261126024215",
+    "261126024071",
+    "261126023946",
+    "261126023315",
+    "261126023110",
+    "261126022563",
+    "261126020499",
+    "261126019682",
+    "261126019307",
+    "261126018254",
+    "261126016216",
+    "261126015630",
+    "261126015397",
+    "261126015194",
+    "261126014811",
+    "261126014773",
+    "261126014729"
   ],
-  "totalUniqueJobs": 300,
-  "lastSuccessfulAt": "2026-11-29T09:43:02.297Z",
+  "totalUniqueJobs": 320,
+  "lastSuccessfulAt": "2026-11-29T09:43:14.241Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-16?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
