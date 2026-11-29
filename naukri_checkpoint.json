@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 9,
-  "lastPageFingerprint": "89a5d161f25f199b009ac688af3cccf707dce517e42d0096f4c858ae88861bf6",
+  "lastProcessedPage": 10,
+  "lastPageFingerprint": "d59b380e853f1ebaf5c31ab6fbdc02ad9bb52ec0d9f7eb30bebf94562ed17f3b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -416,6 +416,55 @@
         "Outbound Sales Executive with Attractive Incentives"
       ],
       "fingerprint": "89a5d161f25f199b009ac688af3cccf707dce517e42d0096f4c858ae88861bf6"
+    },
+    {
+      "pageNumber": 10,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126923059",
+        "271126922888",
+        "271126922188",
+        "271126920786",
+        "271126506910",
+        "271126506862",
+        "271126505132",
+        "271126056852",
+        "271126056649",
+        "271126054288",
+        "271126053978",
+        "271126053451",
+        "271126051746",
+        "271126051447",
+        "271126050604",
+        "271126050377",
+        "271126049273",
+        "271126048820",
+        "271126048343",
+        "271126047580"
+      ],
+      "jobTitles": [
+        "Phone Banking Officer (Customer Service & Sales)",
+        "Hiring Customer Support Executives  Traya Process",
+        "Bpo Executive",
+        "Business Executive Associate - Fresher",
+        "Bank Officer Business Account",
+        "Relationship Officer Branch Banking",
+        "GSA - Housekeeping Professional",
+        "Walk-in || Mega Walk-in Drive For International Chat process",
+        "Walk-in International Non - Voice Process",
+        "Walk-in || Mega walk-in interview-1-Dec-26-Hyderabad-Only female -BTech and MCA",
+        "Walk-in || Mega walk-in Interview-1-Dec-26-Hyderabad-Only female BTech & MCA",
+        "International Voice Process Executive",
+        "HR Intern",
+        "NON VOICE Process | ctc 3.2lpa | kokapet | Freshers",
+        "Command Center Executive",
+        "International Voice Process Executive | 3.7 FIXED CTC | Freshers & EXP",
+        "Client Relationship Specialist",
+        "B.E/B.Tech - EEE/ECE (Freshers)",
+        "Installation Technician",
+        "Walk-in || Mega Walk in Drive @  2nd & 3rd DEC"
+      ],
+      "fingerprint": "d59b380e853f1ebaf5c31ab6fbdc02ad9bb52ec0d9f7eb30bebf94562ed17f3b"
     }
   ],
   "processedJobIds": [
@@ -598,11 +647,31 @@
     "271126923287",
     "271126923189",
     "271126923145",
-    "271126923100"
+    "271126923100",
+    "271126923059",
+    "271126922888",
+    "271126922188",
+    "271126920786",
+    "271126506910",
+    "271126506862",
+    "271126505132",
+    "271126056852",
+    "271126056649",
+    "271126054288",
+    "271126053978",
+    "271126053451",
+    "271126051746",
+    "271126051447",
+    "271126050604",
+    "271126050377",
+    "271126049273",
+    "271126048820",
+    "271126048343",
+    "271126047580"
   ],
-  "totalUniqueJobs": 180,
-  "lastSuccessfulAt": "2026-11-29T09:41:49.780Z",
+  "totalUniqueJobs": 200,
+  "lastSuccessfulAt": "2026-11-29T09:42:01.802Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
