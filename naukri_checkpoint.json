@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 72,
-  "lastPageFingerprint": "cc89a8125cc45dc21d1bc80bd6e212a4425b81847643a799726dacc7f0e128c8",
+  "lastProcessedPage": 73,
+  "lastPageFingerprint": "a2a719e6eea970a8d62ad8b14315fca592788a60f6c0e501253bdcbbadac5f10",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3464,6 +3464,55 @@
         "Hiring Alert - 3D Interior Designer & Visualizer"
       ],
       "fingerprint": "cc89a8125cc45dc21d1bc80bd6e212a4425b81847643a799726dacc7f0e128c8"
+    },
+    {
+      "pageNumber": 73,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "031126025913",
+        "031126024350",
+        "031126024340",
+        "031126024146",
+        "031126023388",
+        "031126022168",
+        "031126021389",
+        "031126020557",
+        "031126020252",
+        "031126019888",
+        "031126019176",
+        "031126016939",
+        "031126016833",
+        "031126013529",
+        "031126012946",
+        "031126012055",
+        "031126011319",
+        "031126010987",
+        "031024014637",
+        "030926501291"
+      ],
+      "jobTitles": [
+        "Mega Hiring - Digital Marketing Freshers - 3.5 LPA",
+        "Fresher (Graduate Only)",
+        "Civil Engineer",
+        "Non Voice",
+        "Hiring For HR Recruiter || Only Female Candidates are eligible",
+        "Company Secretary",
+        "Customer Support Engineer",
+        "Angular Developer - Fresher",
+        "English Tutor",
+        "Counsellor",
+        "IT Recruitment Specialist",
+        "International Voice Process|| Freshers and Experienced || Upto 3.6 LPA",
+        "International Voice Process Executive",
+        "Hiring For International Voice & Non Voice Process||Freshers||",
+        "International Voice||6.5 Lpa||Fresher||Exp||Cab",
+        "Business Development Executive",
+        "Content Moderation ( WFH )",
+        "Hiring For Production Freshers & Officers",
+        "Customer Support (Domestic & International)",
+        "Chartered Accountants - Freshers"
+      ],
+      "fingerprint": "a2a719e6eea970a8d62ad8b14315fca592788a60f6c0e501253bdcbbadac5f10"
     }
   ],
   "processedJobIds": [
@@ -4903,11 +4952,31 @@
     "040826000156",
     "031126501743",
     "031126029182",
-    "031126026491"
+    "031126026491",
+    "031126025913",
+    "031126024350",
+    "031126024340",
+    "031126024146",
+    "031126023388",
+    "031126022168",
+    "031126021389",
+    "031126020557",
+    "031126020252",
+    "031126019888",
+    "031126019176",
+    "031126016939",
+    "031126016833",
+    "031126013529",
+    "031126012946",
+    "031126012055",
+    "031126011319",
+    "031126010987",
+    "031024014637",
+    "030926501291"
   ],
-  "totalUniqueJobs": 1437,
-  "lastSuccessfulAt": "2026-11-29T09:56:58.692Z",
+  "totalUniqueJobs": 1457,
+  "lastSuccessfulAt": "2026-11-29T09:57:11.781Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-72?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
