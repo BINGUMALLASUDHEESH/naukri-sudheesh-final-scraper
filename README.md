@@ -38,7 +38,7 @@ To intentionally start over, set `RESUME=false` (or select **resume: false** in 
 
 The repository has exactly two workflows:
 
-1. **Start Naukri Scraping** — manually run from Actions. Choose `resume=true` to continue or `resume=false` to start fresh. It uses Node.js 20, installs Chromium and Linux dependencies, runs one scraper process, stops cleanly after about 330 minutes, and uploads logs/checkpoint/CSV/raw pages/screenshots even if scraping fails. With Actions write permission enabled, each successfully saved page is committed and pushed.
+1. **Start Naukri Scraping** - manually run from Actions. Choose `resume=true` to continue or `resume=false` to start fresh, and set `max_pages=5` for a five-page test (`0` means all pages). It uses Node.js 20, installs Chromium and Linux dependencies, runs one scraper process, stops cleanly after about 330 minutes, and uploads logs/checkpoint/CSV/raw pages/screenshots even if scraping fails. With Actions write permission enabled, each successfully saved page is committed and pushed.
 2. **Cleanup CSV and TXT files** — the existing manual cleanup workflow, including folder selection and dry-run mode.
 
 The scrape workflow prevents overlapping runs. Pagination stays sequential; only job detail requests within the current listing page run concurrently. The workflow defaults to 20 concurrent detail tabs, with no matrix or shard jobs. `node_modules` is not included in the project ZIP.
