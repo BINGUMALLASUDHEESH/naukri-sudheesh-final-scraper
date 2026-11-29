@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 19,
-  "lastPageFingerprint": "54e88e58a0287b08f167c2ff5f06ebb15fda051e2bd4c63ea462ffc1f0faeb5a",
+  "lastProcessedPage": 20,
+  "lastPageFingerprint": "409fdf298596f756b60dee0418e047281b2c21fe68ba4420cf2cb699b3e65c73",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -903,6 +903,54 @@
         "Medical Representative - Dermatology Cosmetics"
       ],
       "fingerprint": "54e88e58a0287b08f167c2ff5f06ebb15fda051e2bd4c63ea462ffc1f0faeb5a"
+    },
+    {
+      "pageNumber": 20,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-20?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "241126027252",
+        "241126027149",
+        "241126027112",
+        "241126027032",
+        "241126025974",
+        "241126025733",
+        "241126025577",
+        "241126025173",
+        "241126024980",
+        "241126024668",
+        "241126024564",
+        "241126024511",
+        "241126023872",
+        "241126023812",
+        "241126023784",
+        "241126023729",
+        "241126023573",
+        "241126023539",
+        "241126023118",
+        "241126021900"
+      ],
+      "jobTitles": [
+        "Patient Counsellor",
+        "Walk-in || Online Education Counsellor  IT Courses",
+        "Content Moderator|| Gujarati and Arabic || 3.2LPA || Freshers || HYD",
+        "Mis Executive",
+        "Domestic IT Recruiter",
+        "Hiring For HR recruiter",
+        "Fresher Graduate (BRE)sales in office",
+        "US Business Tax Associate -CPA OR EA",
+        "Hiring For HR Recruiter || Hyderabad || Female ||",
+        "Hiring - International voice Process // UPTO 3.5 LPA // CAB Facility",
+        "Clinical Research Associate",
+        "Sales Executive",
+        "International VOICE Process",
+        "Walk-in || Telecalling Executive",
+        "Techno Sales Executive",
+        "Amazon US Process hiring Customer Support Executive.",
+        "Medical Representative",
+        "Hdfc Bank hiring Home Loan Officer / Mortgage loan.",
+        "Sales Executive- EV Commercial Vehicle"
+      ],
+      "fingerprint": "409fdf298596f756b60dee0418e047281b2c21fe68ba4420cf2cb699b3e65c73"
     }
   ],
   "processedJobIds": [
@@ -1285,11 +1333,31 @@
     "241126029106",
     "241126028068",
     "241126027909",
-    "241126027863"
+    "241126027863",
+    "241126027252",
+    "241126027149",
+    "241126027112",
+    "241126027032",
+    "241126025974",
+    "241126025733",
+    "241126025577",
+    "241126025173",
+    "241126024980",
+    "241126024668",
+    "241126024564",
+    "241126024511",
+    "241126023872",
+    "241126023812",
+    "241126023784",
+    "241126023729",
+    "241126023573",
+    "241126023539",
+    "241126023118",
+    "241126021900"
   ],
-  "totalUniqueJobs": 380,
-  "lastSuccessfulAt": "2026-11-29T09:43:50.947Z",
+  "totalUniqueJobs": 400,
+  "lastSuccessfulAt": "2026-11-29T09:44:03.010Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-20?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
