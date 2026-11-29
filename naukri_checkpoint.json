@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 36,
-  "lastPageFingerprint": "94ae128a884a83dccf78823847bae79b30d3a61001441836e00d4b19eed6bee6",
+  "lastProcessedPage": 37,
+  "lastPageFingerprint": "59e7025482b47cd88a31c329c0ac67feb1195fb4c5115a2a59c1b10a36c41f95",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1719,6 +1719,54 @@
         "Customer Support Executive"
       ],
       "fingerprint": "94ae128a884a83dccf78823847bae79b30d3a61001441836e00d4b19eed6bee6"
+    },
+    {
+      "pageNumber": 37,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-37?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "181126034873",
+        "181126034872",
+        "181126034358",
+        "181126034326",
+        "181126033561",
+        "181126033382",
+        "181126033036",
+        "181126032608",
+        "181126031386",
+        "181126030751",
+        "181126029811",
+        "181126029789",
+        "181126026902",
+        "181126026782",
+        "181126025990",
+        "181126025554",
+        "181126025406",
+        "181126024798",
+        "181126024757",
+        "181126024561"
+      ],
+      "jobTitles": [
+        "Walk-in || World's No. 1 Social media hiring For BTech Fresher Package 4.5 LPA",
+        "Field Service Engineer",
+        "Human Resource Recruiter",
+        "Customer Service Executive",
+        "International Voice process @Hyderabad",
+        "International Voice & Non Voice || 6.5 LPA || Open For Freshers & Exp",
+        "Associate Customer Support Voice",
+        "International Voice Process Executive",
+        "AirIndia hiring Customer Care Executive (Voice/Chat Process)",
+        "International Non Voice Process|Freshers|3.2 LPA|Tamil/Gujarati/Bengal",
+        "Tamil  (Non voice process-Content Moderation)//3.4lpa//fresher",
+        "MBA Freshers Opening For FMCG Company_ Hyderabad Telangana (upcountry)",
+        "US Voice Process",
+        "MBA freshers opening For FMCG Company _ Hyderabad ,Telangana(Upcountry",
+        "Walk-in || Fresher Drive | 5.2 LPA | Cab | 5 days working",
+        "Clinical Investigator",
+        "Hiring: Content Review & Moderation Associate | Non-Voice Process",
+        "NonVoice Content Moderator || Gujarati/Tamil/Bengali || Fresher 3.4LPA",
+        "Loan Officer"
+      ],
+      "fingerprint": "59e7025482b47cd88a31c329c0ac67feb1195fb4c5115a2a59c1b10a36c41f95"
     }
   ],
   "processedJobIds": [
@@ -2439,11 +2487,31 @@
     "181126037268",
     "181126036294",
     "181126035488",
-    "181126035219"
+    "181126035219",
+    "181126034873",
+    "181126034872",
+    "181126034358",
+    "181126034326",
+    "181126033561",
+    "181126033382",
+    "181126033036",
+    "181126032608",
+    "181126031386",
+    "181126030751",
+    "181126029811",
+    "181126029789",
+    "181126026902",
+    "181126026782",
+    "181126025990",
+    "181126025554",
+    "181126025406",
+    "181126024798",
+    "181126024757",
+    "181126024561"
   ],
-  "totalUniqueJobs": 718,
-  "lastSuccessfulAt": "2026-11-29T09:47:19.891Z",
+  "totalUniqueJobs": 738,
+  "lastSuccessfulAt": "2026-11-29T09:47:31.639Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-36?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-37?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
