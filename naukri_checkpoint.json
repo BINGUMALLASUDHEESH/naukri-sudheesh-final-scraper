@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 21,
-  "lastPageFingerprint": "a73096af8454ced51ce30b529795a8f90e6c984a4659a835f73f797d145a15ad",
+  "lastProcessedPage": 22,
+  "lastPageFingerprint": "f2d9449bf5619aa9123440c3bcce27abc6ccd100c1824cf377a15e64aa772d37",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1000,6 +1000,55 @@
         "International Voice & Non Voice || 33k / Month Take Home || Fresher |"
       ],
       "fingerprint": "a73096af8454ced51ce30b529795a8f90e6c984a4659a835f73f797d145a15ad"
+    },
+    {
+      "pageNumber": 22,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-22?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "241126010502",
+        "241126010478",
+        "241126010467",
+        "241126010456",
+        "241126010339",
+        "241126010316",
+        "241126010309",
+        "241126010272",
+        "241126010230",
+        "241126010145",
+        "241126007627",
+        "241126003035",
+        "231126908976",
+        "231126908728",
+        "231126908706",
+        "231126908699",
+        "231126908691",
+        "231126908520",
+        "231126908469",
+        "231126908378"
+      ],
+      "jobTitles": [
+        "Freshers, Software Testing Opportunity, 2026 graduate Can also apply",
+        "Openings For Engineers (For freshers), 2026 graduate Can also apply",
+        "Accounts & Finance Executive, Freshers, 2026 Can als apply",
+        "IT Support Engineer - Freshers",
+        "Technical Support/ Customer Support , sal up To 4.5 lpa",
+        "Direct Banking Voice Process/ non Voice Process",
+        "Multiple MNC Hiring Opportunities For Freshers | IT & Non-IT Roles |",
+        "Walk-in || Freshers Hiring | Non voice /Voice Process | Up To 5. 2 LPA",
+        "Process Associate -Hyderabad--Hiring In Global MNC- CTC 5 LPA!",
+        "Core Job Freshers Electrical / Electronics / Automobile/ Mechanical",
+        "openings For Freshers Nonvoice/Chat process Hyderbad location",
+        "Customer Care Representative",
+        "Chemist/ Operator - Production (Reactor) with Pharma Co.",
+        "Research Trainee or Research Officer R&D Growing Russia based Phar",
+        "Trainee / Officer / Executive (HR Recruitment & Tele Caller)",
+        "Executive Recruiter Relationship Customer HR Recruiter Coordinator",
+        "Trainee  HR Recruitment Female Only",
+        "Trainee HR Recruiter (Any Graduate or Post Graduate Fresher)",
+        "Career Development Opportunity For Female Candidates",
+        "Trainee HR Recruiter / HR Recruiter / Sr. HR Recruiter (Female ONLY)"
+      ],
+      "fingerprint": "f2d9449bf5619aa9123440c3bcce27abc6ccd100c1824cf377a15e64aa772d37"
     }
   ],
   "processedJobIds": [
@@ -1422,11 +1471,31 @@
     "241126013924",
     "241126013747",
     "241126011612",
-    "241126010672"
+    "241126010672",
+    "241126010502",
+    "241126010478",
+    "241126010467",
+    "241126010456",
+    "241126010339",
+    "241126010316",
+    "241126010309",
+    "241126010272",
+    "241126010230",
+    "241126010145",
+    "241126007627",
+    "241126003035",
+    "231126908976",
+    "231126908728",
+    "231126908706",
+    "231126908699",
+    "231126908691",
+    "231126908520",
+    "231126908469",
+    "231126908378"
   ],
-  "totalUniqueJobs": 420,
-  "lastSuccessfulAt": "2026-11-29T09:44:14.758Z",
+  "totalUniqueJobs": 440,
+  "lastSuccessfulAt": "2026-11-29T09:44:27.007Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-21?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-22?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
