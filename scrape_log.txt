@@ -4857,3 +4857,6 @@
 [2026-11-29T10:02:49.558Z] [PAGE 100] Description batch finished: 1/1 complete, 0 partial; TOTAL_SCRAPED
 [2026-11-29T10:02:49.566Z] [CSV] Saved page 100; 1 new job rows, 0 existing rows updated or reused
 [2026-11-29T10:02:49.567Z] [CHECKPOINT] Page 100 saved with 1 identities
+[2026-11-29T10:02:51.406Z] [GIT] Checkpoint and CSV progress committed and pushed
+[2026-11-29T10:02:51.406Z] [PAGE 100] Saved 1 new jobs; total unique jobs=1977
+[2026-11-29T10:02:53.410Z] [DONE] Reached calculated final page 100

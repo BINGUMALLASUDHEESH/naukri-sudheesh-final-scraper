@@ -6773,7 +6773,7 @@
   ],
   "totalUniqueJobs": 1977,
   "lastSuccessfulAt": "2026-11-29T10:02:49.559Z",
-  "status": "in_progress",
+  "status": "completed",
   "csvFile": "naukri_jobs_all.csv",
   "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-100?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
