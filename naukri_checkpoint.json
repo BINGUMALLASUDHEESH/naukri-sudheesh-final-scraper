@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 29,
-  "lastPageFingerprint": "711b55fe4e2f986f19de8be082add78c0c4ad842aa1373817a48b4853409e8b0",
+  "lastProcessedPage": 30,
+  "lastPageFingerprint": "302b5e6247c3bc5b44f86ce649b6995d3b3ef81af01fd315ffa4f81d6ddc9a9b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1384,6 +1384,55 @@
         "Mba Fresher"
       ],
       "fingerprint": "711b55fe4e2f986f19de8be082add78c0c4ad842aa1373817a48b4853409e8b0"
+    },
+    {
+      "pageNumber": 30,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-30?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231126018886",
+        "231126017111",
+        "231126007294",
+        "231126007201",
+        "231126006998",
+        "231126006692",
+        "231126004795",
+        "231026912016",
+        "231026019348",
+        "221126004035",
+        "221126002892",
+        "221126002799",
+        "221026034598",
+        "221026034350",
+        "221026032642",
+        "221026019286",
+        "221026017259",
+        "211126504495",
+        "211126504434",
+        "211126502350"
+      ],
+      "jobTitles": [
+        "Mechanical Engineer",
+        "BULK Hiring For BPO / NON IT - Chennai /Bangalore/Hyderabad",
+        "Business Development Intern",
+        "Excellent opportunity - Customer support - Domestic BPO",
+        "Digital Marketing Intern",
+        "Content Creation Intern",
+        "Hiring Freshers For BPO  Voice process",
+        "Associate II, Securities Operations",
+        "It Fresher",
+        "Domestic Voice Process / Easy Selection / Day Shift",
+        "Data Entry | Tamil Voice Process | Fresher (Chennai)",
+        "Only Daily Zoom-International Voice / Semi Voice / Chat process / BP0",
+        "Mapping Non-Voice process -Fresher",
+        "AR Calling,",
+        "Fresher (BCom/ BA/B.Sc./ BFA/BBA)",
+        "Customer Support Executive",
+        "Domestic voice process-5 Days working-Day shift-2-way cab-Pocharam",
+        "Associate - Communication & Branding",
+        "Design Engineer",
+        "CAE\\/FEA Engineer Trainee"
+      ],
+      "fingerprint": "302b5e6247c3bc5b44f86ce649b6995d3b3ef81af01fd315ffa4f81d6ddc9a9b"
     }
   ],
   "processedJobIds": [
@@ -1964,11 +2013,31 @@
     "241126004121",
     "241026007034",
     "231126023806",
-    "231126020742"
+    "231126020742",
+    "231126018886",
+    "231126017111",
+    "231126007294",
+    "231126007201",
+    "231126006998",
+    "231126006692",
+    "231126004795",
+    "231026912016",
+    "231026019348",
+    "221126004035",
+    "221126002892",
+    "221126002799",
+    "221026034598",
+    "221026034350",
+    "221026032642",
+    "221026019286",
+    "221026017259",
+    "211126504495",
+    "211126504434",
+    "211126502350"
   ],
-  "totalUniqueJobs": 578,
-  "lastSuccessfulAt": "2026-11-29T09:45:52.519Z",
+  "totalUniqueJobs": 598,
+  "lastSuccessfulAt": "2026-11-29T09:46:05.694Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-29?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-30?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
