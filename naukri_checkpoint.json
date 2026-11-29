@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 32,
-  "lastPageFingerprint": "485ed80a41f4ade36eb993eadbb615e322c092ce886ac7bd21248704ffa434a1",
+  "lastProcessedPage": 33,
+  "lastPageFingerprint": "6ec59c20bf8f56ff5b7c7fd76dd49d6d9707bc779f13f3b2aae113b565223375",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1525,6 +1525,54 @@
         "International Voice Support - Banking Process (Fresher/Experienced)"
       ],
       "fingerprint": "485ed80a41f4ade36eb993eadbb615e322c092ce886ac7bd21248704ffa434a1"
+    },
+    {
+      "pageNumber": 33,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-33?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "201126026125",
+        "201126025971",
+        "201126025786",
+        "201126025747",
+        "201126025553",
+        "201126025482",
+        "201126024785",
+        "201126023583",
+        "201126023317",
+        "201126023219",
+        "201126020345",
+        "201126019574",
+        "201126017263",
+        "201126015892",
+        "201126015249",
+        "201126014756",
+        "201126014610",
+        "201126013080",
+        "201126012826",
+        "201126012720"
+      ],
+      "jobTitles": [
+        "Walk-in || Hindi Telesales Executive",
+        "Walk-in || Talent Acquisition Associate",
+        "Hdfc Bank hiring Home Loan Officer / Mortgage loan.",
+        "Associate Trainee",
+        "Loan Officer",
+        "MBA Fresher Hire - 2026",
+        "Customer Service - Voice - Hyderabad",
+        "Process Consultant Trainee",
+        "Financial Reporting Analyst - CA Freshers",
+        "EdTech Content Developer",
+        "Curriculum Developer",
+        "International non voice process",
+        "Associate / Senior Associate Voice Process",
+        "Content Review & Moderation Associate Non-Voice Process",
+        "BPO- Hindi - Customer service- Domestic BPO- Day Shift",
+        "Customer Support Executive / HR Recruiter",
+        "Bhms Doctor, BDS",
+        "Graphic Designer",
+        "MNC BPO Hiring | Call now For quick interview. !!"
+      ],
+      "fingerprint": "6ec59c20bf8f56ff5b7c7fd76dd49d6d9707bc779f13f3b2aae113b565223375"
     }
   ],
   "processedJobIds": [
@@ -2165,11 +2213,31 @@
     "201126028539",
     "201126028453",
     "201126028203",
-    "201126027875"
+    "201126027875",
+    "201126026125",
+    "201126025971",
+    "201126025786",
+    "201126025747",
+    "201126025553",
+    "201126025482",
+    "201126024785",
+    "201126023583",
+    "201126023317",
+    "201126023219",
+    "201126020345",
+    "201126019574",
+    "201126017263",
+    "201126015892",
+    "201126015249",
+    "201126014756",
+    "201126014610",
+    "201126013080",
+    "201126012826",
+    "201126012720"
   ],
-  "totalUniqueJobs": 638,
-  "lastSuccessfulAt": "2026-11-29T09:46:30.309Z",
+  "totalUniqueJobs": 658,
+  "lastSuccessfulAt": "2026-11-29T09:46:43.279Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-32?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-33?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
