@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 1,
-  "lastPageFingerprint": "381af21f6ed86c557a6652320b37e3b828285a30ba69147c9d628a7d6728dde5",
+  "lastProcessedPage": 2,
+  "lastPageFingerprint": "fbd1a3ae8e98e0fd26f7bede36816143ea30dd0f0bfff02359eaddbd987c50e9",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -52,6 +52,54 @@
         "Hiring For International Voice Process"
       ],
       "fingerprint": "381af21f6ed86c557a6652320b37e3b828285a30ba69147c9d628a7d6728dde5"
+    },
+    {
+      "pageNumber": 2,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-2?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "281126015806",
+        "281126014321",
+        "281126013610",
+        "281126013581",
+        "281126013513",
+        "281126013462",
+        "281126012941",
+        "281126012230",
+        "281126011451",
+        "281126011443",
+        "281126011438",
+        "281126011414",
+        "281126011357",
+        "281126011347",
+        "281126011249",
+        "281126011179",
+        "281126011152",
+        "281126010662",
+        "281126010632",
+        "281126010349"
+      ],
+      "jobTitles": [
+        "Walkin Drive-5th To 7th Dec-Virtual sales/Prime, V-care-HDFC  Bank",
+        "Hiring Non Voice Content Moderation |l  Arabic language ll  3.1 LPA",
+        "Swiggy is hiring Customer Support Executive.",
+        "Customer Care Executive _ Voice_Chat_Blended_Bengaluru",
+        "Purchase Executive",
+        "PE - Fresher Mapping Role",
+        "Junior Engineer",
+        "Any Fresher | Pan India |",
+        "Systems Administrator/desktop admin - Freshers",
+        "Application Support",
+        "Telecaller - Real Estate",
+        "BULK Hiring For Fortune 500 MNC'S",
+        "Fresher",
+        "Walk-in || Sales & Business Development",
+        "Social Media Content Creator - Real Estate",
+        "International Voice Process | | Min 6 Months | CTC Upto 4LPA +Cab |",
+        "Human Resource Recruiter",
+        "Walk Interview - Fresh Civil Candidates For RMC Sales - Hyderabad",
+        "International Voice Process Executive"
+      ],
+      "fingerprint": "fbd1a3ae8e98e0fd26f7bede36816143ea30dd0f0bfff02359eaddbd987c50e9"
     }
   ],
   "processedJobIds": [
@@ -74,11 +122,31 @@
     "291126002028",
     "291126001474",
     "281126016016",
-    "281126015904"
+    "281126015904",
+    "281126015806",
+    "281126014321",
+    "281126013610",
+    "281126013581",
+    "281126013513",
+    "281126013462",
+    "281126012941",
+    "281126012230",
+    "281126011451",
+    "281126011443",
+    "281126011438",
+    "281126011414",
+    "281126011357",
+    "281126011347",
+    "281126011249",
+    "281126011179",
+    "281126011152",
+    "281126010662",
+    "281126010632",
+    "281126010349"
   ],
-  "totalUniqueJobs": 20,
-  "lastSuccessfulAt": "2026-11-29T09:40:17.745Z",
+  "totalUniqueJobs": 40,
+  "lastSuccessfulAt": "2026-11-29T09:40:27.611Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-2?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
