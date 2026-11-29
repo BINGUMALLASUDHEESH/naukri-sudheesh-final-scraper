@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 8,
-  "lastPageFingerprint": "a3b5a744f6fca57723a40f6a33b4397deb077f10ccdf7a73ac1874b304cf7f0a",
+  "lastProcessedPage": 9,
+  "lastPageFingerprint": "89a5d161f25f199b009ac688af3cccf707dce517e42d0096f4c858ae88861bf6",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -368,6 +368,54 @@
         "Domestic Executive"
       ],
       "fingerprint": "a3b5a744f6fca57723a40f6a33b4397deb077f10ccdf7a73ac1874b304cf7f0a"
+    },
+    {
+      "pageNumber": 9,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126926077",
+        "271126925978",
+        "271126925751",
+        "271126925304",
+        "271126925062",
+        "271126925047",
+        "271126924619",
+        "271126924496",
+        "271126924427",
+        "271126924316",
+        "271126924271",
+        "271126924189",
+        "271126924140",
+        "271126924006",
+        "271126923771",
+        "271126923651",
+        "271126923287",
+        "271126923189",
+        "271126923145",
+        "271126923100"
+      ],
+      "jobTitles": [
+        "Life Insurance Sales Executive",
+        "Customer Support Executive-Only voice process",
+        "Customer Care Executive",
+        "International Voice / Blended Process Professional",
+        "Travel Sales Consultant",
+        "Customer Support Executive",
+        "Portuguese Voice Process Executive",
+        "International Voice / Domestic Sales Professional",
+        "Portuguese Travel Sales Executive",
+        "Virtual Interview For CSE with Malayalam and Telugu Languages",
+        "Trainee",
+        "Customer Support Executive For MakeMyTrip Voice Process",
+        "Graduate Trainee",
+        "Debt Settlement Executive",
+        "US SALES Executive",
+        "Urgent Hiring For Telemarketing(VOICE Process)",
+        "Call Center Urgent Opening In Life Insurance -50 Count",
+        "Urgent Hiring For IDFC  Bank Versant 4  Fresher candidates",
+        "Outbound Sales Executive with Attractive Incentives"
+      ],
+      "fingerprint": "89a5d161f25f199b009ac688af3cccf707dce517e42d0096f4c858ae88861bf6"
     }
   ],
   "processedJobIds": [
@@ -530,11 +578,31 @@
     "271126926444",
     "271126926438",
     "271126926318",
-    "271126926242"
+    "271126926242",
+    "271126926077",
+    "271126925978",
+    "271126925751",
+    "271126925304",
+    "271126925062",
+    "271126925047",
+    "271126924619",
+    "271126924496",
+    "271126924427",
+    "271126924316",
+    "271126924271",
+    "271126924189",
+    "271126924140",
+    "271126924006",
+    "271126923771",
+    "271126923651",
+    "271126923287",
+    "271126923189",
+    "271126923145",
+    "271126923100"
   ],
-  "totalUniqueJobs": 160,
-  "lastSuccessfulAt": "2026-11-29T09:41:38.062Z",
+  "totalUniqueJobs": 180,
+  "lastSuccessfulAt": "2026-11-29T09:41:49.780Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-8?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
