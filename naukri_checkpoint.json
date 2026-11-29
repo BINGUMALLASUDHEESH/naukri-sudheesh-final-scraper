@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 98,
-  "lastPageFingerprint": "e107d1e54377506e2acaa1dcbb436f578a535ab93d8936a2bbbec03afef2f645",
+  "lastProcessedPage": 99,
+  "lastPageFingerprint": "eed2945d7eb6ac743682c48090907439b4b1ec69b54ff5ff8602e5002ba9ccb1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4730,6 +4730,55 @@
         "Urgent Hiring-Customer Service-Domestic BPO-English -Tamil."
       ],
       "fingerprint": "e107d1e54377506e2acaa1dcbb436f578a535ab93d8936a2bbbec03afef2f645"
+    },
+    {
+      "pageNumber": 99,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-99?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "111126018966",
+        "111126009328",
+        "111126005623",
+        "101126006950",
+        "091126001138",
+        "071126006071",
+        "051126036000",
+        "041126015247",
+        "021126007960",
+        "020725011194",
+        "011126004228",
+        "011126004125",
+        "011126003597",
+        "011126003492",
+        "171224914669",
+        "221126003699",
+        "171224914529",
+        "171224914483",
+        "171224914375",
+        "110323003865"
+      ],
+      "jobTitles": [
+        "Legal Intern",
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Customer Support Executive",
+        "International Non-Voice Process, Freshers, graduates, Btech, Bcom, IT",
+        "Customer Support/ Data Entry/Fresher/Experience",
+        "Customer Care Executive",
+        "Zoho Finance & ERP Intern",
+        "BPO voice process and customer support -Hyderabad, Chennai",
+        "Content Marketing Intern",
+        "BPO / Call Center / US Shift / Fresher / Customer Support Executive",
+        "Customer Care / Call Center /Telecaller/BPO/Fresher /Experience/KPO",
+        "NATS- Apprentice- Admin",
+        "Digital Marketing Intern",
+        "Business Development Intern",
+        "Mail Chat Voice Call Center, Fresher's/ Experience Can Apply",
+        "Data Entry Operator",
+        "Customer Service / Support Executive || Fresher",
+        "Domestic International BPO Call Center email & chat voice",
+        "Customer Support Executive / BPO / Call Center / Fresher / CCE JOB",
+        "Hiring Software Engineers - Fresher & Experienced Both"
+      ],
+      "fingerprint": "eed2945d7eb6ac743682c48090907439b4b1ec69b54ff5ff8602e5002ba9ccb1"
     }
   ],
   "processedJobIds": [
@@ -6688,11 +6737,31 @@
     "130326006005",
     "130326005995",
     "121126025760",
-    "121126009504"
+    "121126009504",
+    "111126018966",
+    "111126009328",
+    "111126005623",
+    "101126006950",
+    "091126001138",
+    "071126006071",
+    "051126036000",
+    "041126015247",
+    "021126007960",
+    "020725011194",
+    "011126004228",
+    "011126004125",
+    "011126003597",
+    "011126003492",
+    "171224914669",
+    "221126003699",
+    "171224914529",
+    "171224914483",
+    "171224914375",
+    "110323003865"
   ],
-  "totalUniqueJobs": 1956,
-  "lastSuccessfulAt": "2026-11-29T10:02:28.524Z",
+  "totalUniqueJobs": 1976,
+  "lastSuccessfulAt": "2026-11-29T10:02:41.442Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-98?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-99?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
