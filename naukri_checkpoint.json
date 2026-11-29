@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 96,
-  "lastPageFingerprint": "a7b5fdb04a2a06683b3c68214f4f13ac26b5c33042817ccb81462ef649ecafa6",
+  "lastProcessedPage": 97,
+  "lastPageFingerprint": "0b41302110bb185d492634d954c0b89f7f42d6a82b67766ece7fcb6b7bdef77b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4632,6 +4632,55 @@
         "Mega Walk-in For Kannada & Hindi Voice Process"
       ],
       "fingerprint": "a7b5fdb04a2a06683b3c68214f4f13ac26b5c33042817ccb81462ef649ecafa6"
+    },
+    {
+      "pageNumber": 97,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-97?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "051126012380",
+        "051126010064",
+        "051126004248",
+        "050625014993",
+        "041126015237",
+        "041126012649",
+        "041126008291",
+        "031126029340",
+        "031126023374",
+        "031126023136",
+        "031126012209",
+        "031024001934",
+        "030523006125",
+        "030123008764",
+        "021126021357",
+        "021126010205",
+        "021126002309",
+        "021126001556",
+        "020826005075",
+        "020526005101"
+      ],
+      "jobTitles": [
+        "Customer Care Executive",
+        "Tele collections and  Voice semi voice process",
+        "Whatsapp Chat Support (Work From Home) Fresher Non Voice Wfh Remote",
+        "Clinical Research Internship Opportunity For B.Pharm & M.Pharm Fresher",
+        "We are hiring For Telecalling - Chennai ,Hyderabad",
+        "Telecaller Executives Malayalam | Fresher",
+        "WFH - Chat Support/ non voice / back office / Work From Home / Fresher",
+        "Domestic Voice Process - Tamil / Hindi / Kannada / Malayalam / BPO",
+        "Finance Analyst / Record-to-Report (R2R) Analyst",
+        "Customer Service Voice Process - only graduate",
+        "Trainee Backup Solution Analyst - Hyderabad - F2F Interview",
+        "Domestic BPO- Customer Support- English + Hindi",
+        "Hindi process - BPO- Customer support - Fresher & Experience",
+        "English & Hindi voice process- Fresher & Experience-Customer support",
+        "GET - Electrical Engineer | Fresher | Bangalore",
+        "Human Resource Operations Intern",
+        "Walk-in || Tele collections and Tele sales/ Field sales/ Voice semi voice process",
+        "Work From Home - Fresher -Remote-Whatsapp Chat Support -Non Voice(WFH)",
+        "Customer Support Executive",
+        "MBA_BBA_B.COM_M.COM_B-TECH-APPLY NOW For Business Associate ROLE!!"
+      ],
+      "fingerprint": "0b41302110bb185d492634d954c0b89f7f42d6a82b67766ece7fcb6b7bdef77b"
     }
   ],
   "processedJobIds": [
@@ -6550,11 +6599,31 @@
     "061124015675",
     "061025003744",
     "060826017554",
-    "051126035687"
+    "051126035687",
+    "051126012380",
+    "051126010064",
+    "051126004248",
+    "050625014993",
+    "041126015237",
+    "041126012649",
+    "041126008291",
+    "031126029340",
+    "031126023374",
+    "031126023136",
+    "031126012209",
+    "031024001934",
+    "030523006125",
+    "030123008764",
+    "021126021357",
+    "021126010205",
+    "021126002309",
+    "021126001556",
+    "020826005075",
+    "020526005101"
   ],
-  "totalUniqueJobs": 1916,
-  "lastSuccessfulAt": "2026-11-29T10:02:02.941Z",
+  "totalUniqueJobs": 1936,
+  "lastSuccessfulAt": "2026-11-29T10:02:15.725Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-96?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-97?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
