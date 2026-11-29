@@ -242,3 +242,7 @@
 [2026-11-29T05:29:33.326Z] [PAGE 5] Saved 20 new jobs; total unique jobs=100
 [2026-11-29T05:29:35.331Z] [STOP] MAX_PAGES=5 reached; checkpoint is ready to resume.
 [2026-11-29T05:29:35.334Z] [DONE] Scrape status=in_progress; last processed page=5; unique jobs=100
+[2026-11-29T05:43:27.974Z] [START] Starting Naukri scraper; resume=false; existing unique job IDs=0
+[2026-11-29T05:43:28.350Z] [PAGE 1] Opening the original search URL
+[2026-11-29T05:44:28.421Z] [ERROR] page.waitForResponse: Timeout 60000ms exceeded while waiting for event "response"; screenshot: failure-page-1-1795931068362.png
+[2026-11-29T05:44:28.421Z] [FATAL] page.waitForResponse: Timeout 60000ms exceeded while waiting for event "response"
