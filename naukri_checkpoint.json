@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 25,
-  "lastPageFingerprint": "ca2db1059163711550a951f07e3db7c8d827098cc12b471919c2d7efac04bc33",
+  "lastProcessedPage": 26,
+  "lastPageFingerprint": "2ed143ababa074444606b633304364dcb11995b2208269a2aea439ef0e9cbda4",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1193,6 +1193,51 @@
         "CA Fresher - Risk Advisory - Bangalore & Hyderabad"
       ],
       "fingerprint": "ca2db1059163711550a951f07e3db7c8d827098cc12b471919c2d7efac04bc33"
+    },
+    {
+      "pageNumber": 26,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-26?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "220626007214",
+        "211026016738",
+        "180826047292",
+        "171126015022",
+        "161126022343",
+        "161126011098",
+        "160426036057",
+        "131026047883",
+        "121126009321",
+        "110726015956",
+        "081026016294",
+        "080525000184",
+        "080426027168",
+        "061126025137",
+        "061026027632",
+        "051126011507",
+        "051026012385",
+        "051026005093"
+      ],
+      "jobTitles": [
+        "Urgent Hiring - Spot selection -Voice process -Freshers are welcome",
+        "Full Stack .Net Developer",
+        "Campus Coordinator",
+        "Sales Manager, Commercial Vehicle Finance",
+        "Sales Counsellor",
+        "Mechanical Design Engineer (Fresher)",
+        "SOX Controls CA Fresher",
+        "International Chat Process UK Process",
+        "IT Recruiter",
+        "Channel Sales Executive-wires cables",
+        "Field Lead Generation - Hyderabad",
+        "Business Development Associate (Fresher)",
+        "Back Office Executive",
+        "Field credit card sales",
+        "Product Technician",
+        "Semi CA",
+        "Customer Support Executive",
+        "Walk-in || Freshers (Mechanical/Electrical)"
+      ],
+      "fingerprint": "2ed143ababa074444606b633304364dcb11995b2208269a2aea439ef0e9cbda4"
     }
   ],
   "processedJobIds": [
@@ -1695,11 +1740,29 @@
     "221126001963",
     "221126001712",
     "221126001232",
-    "221026011887"
+    "221026011887",
+    "220626007214",
+    "211026016738",
+    "180826047292",
+    "171126015022",
+    "161126022343",
+    "161126011098",
+    "160426036057",
+    "131026047883",
+    "121126009321",
+    "110726015956",
+    "081026016294",
+    "080525000184",
+    "080426027168",
+    "061126025137",
+    "061026027632",
+    "051126011507",
+    "051026012385",
+    "051026005093"
   ],
-  "totalUniqueJobs": 500,
-  "lastSuccessfulAt": "2026-11-29T09:45:04.094Z",
+  "totalUniqueJobs": 518,
+  "lastSuccessfulAt": "2026-11-29T09:45:16.201Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-25?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-26?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
