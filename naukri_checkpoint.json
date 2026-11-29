@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 38,
-  "lastPageFingerprint": "ee9d64873af3d164d2b9f2e80f1ee3417e48941c27af195ba27c02e69ac4cb21",
+  "lastProcessedPage": 39,
+  "lastPageFingerprint": "1f7094d1d45af5259715cfdbda4148b1a32781b8841b62c4b1705ecd77727269",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1816,6 +1816,55 @@
         "Senior Analyst - Forensics - National - ASU - Forensics"
       ],
       "fingerprint": "ee9d64873af3d164d2b9f2e80f1ee3417e48941c27af195ba27c02e69ac4cb21"
+    },
+    {
+      "pageNumber": 39,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-39?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "171126503480",
+        "171126502318",
+        "171126032797",
+        "171126032202",
+        "171126032005",
+        "171126031621",
+        "171126031540",
+        "171126030894",
+        "171126030563",
+        "171126029614",
+        "171126029398",
+        "171126029360",
+        "171126029329",
+        "171126028656",
+        "171126028548",
+        "171126027375",
+        "171126024316",
+        "171126023532",
+        "171126020482",
+        "171126019378"
+      ],
+      "jobTitles": [
+        "Telecalling Executive (US Tax & Night Shits)",
+        "Commis - F&B Production",
+        "Non Voice - Fresher Hiring - Data backend/ Mapping",
+        "Business Development Executive (Fresher)",
+        "Maintenance Technician(QSR)",
+        "Customer Support Executive",
+        "Customer Care Executive ( International process)",
+        "Java and J2Ee Developer & Fullstack Developer",
+        "Vizag and Hyd Freshers Alert || Openings For AR Callers || 21k TH",
+        "Accountant",
+        "Customer Care Executive",
+        "Annotator",
+        "Sales Officer-Fresher(Apprenticeship )",
+        "Bid Desk Associate",
+        "International voice process | Fresher | Hyderabad | night shifts",
+        "Human Resource Recruiter",
+        "Hiring For International Voice Process || Upto 3.7 LPA || Hyderabad",
+        "Fresher - Account Executive (Night Shift)",
+        "Customer Care Executive / Voice & Non-Voice / Fresher & Experienced",
+        "Business Development Executive"
+      ],
+      "fingerprint": "1f7094d1d45af5259715cfdbda4148b1a32781b8841b62c4b1705ecd77727269"
     }
   ],
   "processedJobIds": [
@@ -2576,11 +2625,31 @@
     "180326017936",
     "171126925855",
     "171126914265",
-    "171126913922"
+    "171126913922",
+    "171126503480",
+    "171126502318",
+    "171126032797",
+    "171126032202",
+    "171126032005",
+    "171126031621",
+    "171126031540",
+    "171126030894",
+    "171126030563",
+    "171126029614",
+    "171126029398",
+    "171126029360",
+    "171126029329",
+    "171126028656",
+    "171126028548",
+    "171126027375",
+    "171126024316",
+    "171126023532",
+    "171126020482",
+    "171126019378"
   ],
-  "totalUniqueJobs": 758,
-  "lastSuccessfulAt": "2026-11-29T09:47:43.772Z",
+  "totalUniqueJobs": 778,
+  "lastSuccessfulAt": "2026-11-29T09:47:55.655Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-39?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
