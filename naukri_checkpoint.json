@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 99,
-  "lastPageFingerprint": "eed2945d7eb6ac743682c48090907439b4b1ec69b54ff5ff8602e5002ba9ccb1",
+  "lastProcessedPage": 100,
+  "lastPageFingerprint": "c9029e72edae21387233f236bdfa63bc99b4cd66363320567b229d96f43c550b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4779,6 +4779,17 @@
         "Hiring Software Engineers - Fresher & Experienced Both"
       ],
       "fingerprint": "eed2945d7eb6ac743682c48090907439b4b1ec69b54ff5ff8602e5002ba9ccb1"
+    },
+    {
+      "pageNumber": 100,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-100?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "171224914400"
+      ],
+      "jobTitles": [
+        "International and Domestic Call Center Fresher's & Experienced"
+      ],
+      "fingerprint": "c9029e72edae21387233f236bdfa63bc99b4cd66363320567b229d96f43c550b"
     }
   ],
   "processedJobIds": [
@@ -6757,11 +6768,12 @@
     "171224914529",
     "171224914483",
     "171224914375",
-    "110323003865"
+    "110323003865",
+    "171224914400"
   ],
-  "totalUniqueJobs": 1976,
-  "lastSuccessfulAt": "2026-11-29T10:02:41.442Z",
+  "totalUniqueJobs": 1977,
+  "lastSuccessfulAt": "2026-11-29T10:02:49.559Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-99?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-100?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
