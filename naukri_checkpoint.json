@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 73,
-  "lastPageFingerprint": "a2a719e6eea970a8d62ad8b14315fca592788a60f6c0e501253bdcbbadac5f10",
+  "lastProcessedPage": 74,
+  "lastPageFingerprint": "52d0b831b9f500bf1e3557341b2755b4649987111f995eeaf60aa2996425fdca",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3513,6 +3513,53 @@
         "Chartered Accountants - Freshers"
       ],
       "fingerprint": "a2a719e6eea970a8d62ad8b14315fca592788a60f6c0e501253bdcbbadac5f10"
+    },
+    {
+      "pageNumber": 74,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-74?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "030826505810",
+        "030524011257",
+        "021126024214",
+        "021126020787",
+        "021126019702",
+        "021126017341",
+        "021126015514",
+        "021126014288",
+        "021126014041",
+        "021126012138",
+        "021126009591",
+        "021126006311",
+        "021126003138",
+        "021126003074",
+        "021126002718",
+        "021126001575",
+        "021026014003",
+        "021026013879",
+        "020626501218",
+        "011126004044"
+      ],
+      "jobTitles": [
+        "Marketing Sales Executive (Freshers)",
+        "Presales Associate (Freshers)",
+        "Clinical Research Associate",
+        "HR recruiter",
+        "Customer Support Executive",
+        "Business Development Executive",
+        "Hiring HR Recruiters in Hyderabad | Freshers Welcome | Apply Now",
+        "Data Entry Executive",
+        "BPO- Voice Process",
+        "Marketing and Sales Manager",
+        "Process Associate -Hyderabad-Gurugram-Hiring In Global MNC- CTC 5 LPA!",
+        "Customer Service Associate ( Email/Chat Support )",
+        "Mega Hiring For Chat Process | Earn Up To 4 LPA",
+        "Internship Trainee",
+        "Trainee  Junior Design Engineer  Automotive Product Design",
+        "Business Development Intern",
+        "Hiring - Customer Care Executive - Gold Loan - Hyderabad",
+        "Tax Return Preparation- Night shift"
+      ],
+      "fingerprint": "52d0b831b9f500bf1e3557341b2755b4649987111f995eeaf60aa2996425fdca"
     }
   ],
   "processedJobIds": [
@@ -4972,11 +5019,31 @@
     "031126011319",
     "031126010987",
     "031024014637",
-    "030926501291"
+    "030926501291",
+    "030826505810",
+    "030524011257",
+    "021126024214",
+    "021126020787",
+    "021126019702",
+    "021126017341",
+    "021126015514",
+    "021126014288",
+    "021126014041",
+    "021126012138",
+    "021126009591",
+    "021126006311",
+    "021126003138",
+    "021126003074",
+    "021126002718",
+    "021126001575",
+    "021026014003",
+    "021026013879",
+    "020626501218",
+    "011126004044"
   ],
-  "totalUniqueJobs": 1457,
-  "lastSuccessfulAt": "2026-11-29T09:57:11.781Z",
+  "totalUniqueJobs": 1477,
+  "lastSuccessfulAt": "2026-11-29T09:57:23.729Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-74?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
