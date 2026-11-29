@@ -393,3 +393,7 @@
 [2026-11-29T09:37:14.601Z] [PAGE 3] Description batch finished: 20/20 complete, 0 partial; TOTAL_SCRAPED
 [2026-11-29T09:37:14.607Z] [CSV] Saved page 3; 20 new job rows, 0 existing rows updated or reused
 [2026-11-29T09:37:14.607Z] [CHECKPOINT] Page 3 saved with 20 identities
+[2026-11-29T09:37:15.608Z] [GIT] Checkpoint and CSV progress committed and pushed
+[2026-11-29T09:37:15.608Z] [PAGE 3] Saved 20 new jobs; total unique jobs=60
+[2026-11-29T09:37:17.611Z] [STOP] MAX_PAGES=3 reached; checkpoint is ready to resume.
+[2026-11-29T09:37:17.611Z] [DONE] Scrape status=in_progress; last processed page=3; unique jobs=60
