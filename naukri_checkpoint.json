@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 58,
-  "lastPageFingerprint": "309b937f8462ba804e1d04caefce7c005baab208ed8ea618fe8026c2215fbdaf",
+  "lastProcessedPage": 59,
+  "lastPageFingerprint": "fae105340b193cf7d12b565bb2c2ebbb37b6f754be136d3ce6ae1c106b0ece3a",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2789,6 +2789,55 @@
         "Sales Executive"
       ],
       "fingerprint": "309b937f8462ba804e1d04caefce7c005baab208ed8ea618fe8026c2215fbdaf"
+    },
+    {
+      "pageNumber": 59,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-59?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "131126503362",
+        "131126503358",
+        "131126033211",
+        "131126033076",
+        "131126032462",
+        "131126031702",
+        "131126031607",
+        "131126031202",
+        "131126030942",
+        "131126030754",
+        "131126030478",
+        "131126028702",
+        "131126028089",
+        "131126027513",
+        "131126027465",
+        "131126027035",
+        "131126026340",
+        "131126021460",
+        "131126016447",
+        "131126013591"
+      ],
+      "jobTitles": [
+        "Associate Consultant - ORC Supply Chain Execution",
+        "Associate Consultant - ORC Supply Chain Proc-Plan",
+        "Billing Associate - US Healthcare RCM",
+        "Software Engineer & Developer  Programmer",
+        "Executive - HIM(Medical Coder&Biller)Fresher with Coding Certification",
+        "Academic Counsellor - Inside Sales",
+        "Tele Sales Executive",
+        "Customer Support | Gaming - Counter strike",
+        "Talent Acquisition Executive // day shift //",
+        "International Voice Process Executive",
+        "Service Engineer",
+        "Tax Trainee",
+        "Key Account Specialist - sales & marketing",
+        "Account Executive",
+        "Customer Support Executive",
+        "Hygiene Apprentice",
+        "Business Development Associate",
+        "Walk-in || Office Receptionist",
+        "International Voice Process || UPTO 3.6 LPA || Freshers || Cab",
+        "Administration Executive"
+      ],
+      "fingerprint": "fae105340b193cf7d12b565bb2c2ebbb37b6f754be136d3ce6ae1c106b0ece3a"
     }
   ],
   "processedJobIds": [
@@ -3949,11 +3998,31 @@
     "140726017446",
     "131126924128",
     "131126924103",
-    "131126924031"
+    "131126924031",
+    "131126503362",
+    "131126503358",
+    "131126033211",
+    "131126033076",
+    "131126032462",
+    "131126031702",
+    "131126031607",
+    "131126031202",
+    "131126030942",
+    "131126030754",
+    "131126030478",
+    "131126028702",
+    "131126028089",
+    "131126027513",
+    "131126027465",
+    "131126027035",
+    "131126026340",
+    "131126021460",
+    "131126016447",
+    "131126013591"
   ],
-  "totalUniqueJobs": 1158,
-  "lastSuccessfulAt": "2026-11-29T09:54:02.488Z",
+  "totalUniqueJobs": 1178,
+  "lastSuccessfulAt": "2026-11-29T09:54:15.473Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-58?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-59?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
