@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 46,
-  "lastPageFingerprint": "d5bee3da306fedda6b987ed666a6fbaf52ecf6e5b0d6da0aa89724a49666b57f",
+  "lastProcessedPage": 47,
+  "lastPageFingerprint": "fdfded0e1f225226de5e932bc9cfa53df5c7fa54f7e5b71bda1165c44b45a861",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2204,6 +2204,55 @@
         "Walk-in || Process Associate"
       ],
       "fingerprint": "d5bee3da306fedda6b987ed666a6fbaf52ecf6e5b0d6da0aa89724a49666b57f"
+    },
+    {
+      "pageNumber": 47,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-47?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161126019210",
+        "161126010421",
+        "161126010419",
+        "161126002991",
+        "161126002338",
+        "161126001973",
+        "151126002839",
+        "150724004467",
+        "141126011431",
+        "141126011200",
+        "141126007947",
+        "050926011507",
+        "030926027336",
+        "121126034599",
+        "270726505605",
+        "241025021342",
+        "231026501444",
+        "230926025286",
+        "111126027476",
+        "111126021070"
+      ],
+      "jobTitles": [
+        "HR Recruiter - Work From Home | Women Returning To Work - Pan India",
+        "Field Sales Associate",
+        "Retail Operations Executive",
+        "Night shift (International voice), Freshers, Good communication",
+        "Chat Process / Email Process / Non voice / Freshers / BPO / Semi voice",
+        "Multiple Roles Open For Freshers and Experienced Talent",
+        "Sales Officer",
+        "Walk-in || Freshers - Scribe (Health Care)",
+        "HR Executive (Freshers Only)",
+        "Walk-in || Female Telecallers - Freshers & Experienced",
+        "Walk-in || Sales Associate",
+        "VLSI Engineer Trainee",
+        "US Bookkeeping",
+        "Job Description International Voice Process Inbound Calls",
+        "Benefits Support Services Analyst",
+        "Marketing Assistant",
+        "Customer Success Executive",
+        "Graduate Business Associate",
+        "Software Engineer / Associate Software Engineer",
+        "Marketing Executive"
+      ],
+      "fingerprint": "fdfded0e1f225226de5e932bc9cfa53df5c7fa54f7e5b71bda1165c44b45a861"
     }
   ],
   "processedJobIds": [
@@ -3124,11 +3173,31 @@
     "181126018528",
     "181126013609",
     "171126024254",
-    "161126024713"
+    "161126024713",
+    "161126019210",
+    "161126010421",
+    "161126010419",
+    "161126002991",
+    "161126002338",
+    "161126001973",
+    "151126002839",
+    "150724004467",
+    "141126011431",
+    "141126011200",
+    "141126007947",
+    "050926011507",
+    "030926027336",
+    "121126034599",
+    "270726505605",
+    "241025021342",
+    "231026501444",
+    "230926025286",
+    "111126027476",
+    "111126021070"
   ],
-  "totalUniqueJobs": 918,
-  "lastSuccessfulAt": "2026-11-29T09:49:20.279Z",
+  "totalUniqueJobs": 938,
+  "lastSuccessfulAt": "2026-11-29T09:49:32.407Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-47?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
