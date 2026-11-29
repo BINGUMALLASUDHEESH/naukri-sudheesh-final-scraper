@@ -1,0 +1,76 @@
+name: Start Naukri Scraping
+
+permissions:
+  contents: write
+
+concurrency:
+  group: naukri-repository-mutations
+  cancel-in-progress: false
+
+on:
+  workflow_dispatch:
+    inputs:
+      resume:
+        description: Resume from the last valid checkpoint (false starts a fresh CSV)
+        required: true
+        type: boolean
+        default: true
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install project dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium and Linux dependencies
+        run: npx playwright install --with-deps chromium
+
+      - name: Run sequential scraper
+        env:
+          RESUME: ${{ inputs.resume }}
+          HEADLESS: 'true'
+          DESCRIPTION_CONCURRENCY: '20'
+          MAX_RUNTIME_MINUTES: '330'
+        run: xvfb-run -a node index.js
+
+      - name: Save any remaining progress
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for file in naukri_jobs_all.csv naukri_checkpoint.json scrape_log.txt; do
+            if [ -f "$file" ]; then git add -- "$file"; fi
+          done
+          if [ -d screenshots ]; then git add -A -- screenshots; fi
+          if git diff --cached --quiet; then
+            echo 'No remaining progress files to commit.'
+          else
+            git commit -m "Save Naukri scraper progress"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Upload logs, checkpoint, CSV, raw pages, and failure screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naukri-scraper-progress
+          path: |
+            naukri_jobs_all.csv
+            naukri_checkpoint.json
+            scrape_log.txt
+            raw_pages/
+            screenshots/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,15 @@
+{
+  "name": "naukri-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resumable Naukri job and description scraper with concurrent per-page enrichment and CSV export",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scrape:sample": "node -e \"process.env.RESUME='false';process.env.MAX_PAGES='5';process.env.HEADLESS='false';delete process.env.MAX_RUNTIME_MINUTES;require('./index.js')\"",
+    "scrape:all": "node -e \"delete process.env.MAX_PAGES;delete process.env.MAX_RUNTIME_MINUTES;process.env.RESUME='true';require('./index.js')\""
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
