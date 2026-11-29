@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 35,
-  "lastPageFingerprint": "d067805a8547a3a08c823b4a9f414ee9e59d5ae880062521d3852ab70051dbb1",
+  "lastProcessedPage": 36,
+  "lastPageFingerprint": "94ae128a884a83dccf78823847bae79b30d3a61001441836e00d4b19eed6bee6",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1670,6 +1670,55 @@
         "Telecaller"
       ],
       "fingerprint": "d067805a8547a3a08c823b4a9f414ee9e59d5ae880062521d3852ab70051dbb1"
+    },
+    {
+      "pageNumber": 36,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-36?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "191126013818",
+        "191126012910",
+        "191126012632",
+        "191126011561",
+        "191126008364",
+        "191126000786",
+        "191126000634",
+        "191126000501",
+        "190626004934",
+        "181126931853",
+        "181126927338",
+        "181126917565",
+        "181126913452",
+        "181126506215",
+        "181126504218",
+        "181126501954",
+        "181126037268",
+        "181126036294",
+        "181126035488",
+        "181126035219"
+      ],
+      "jobTitles": [
+        "Sales Associate",
+        "International Voice Process | Freshers | 3lpa",
+        "Flipkart Customer support voice process hiring For Fresher And Exp",
+        "Hiring For All Engineers",
+        "Technical Support Associate",
+        "Customer Support Executive  US Taxation  International Voice Process",
+        "EDI / SAP EDI Consultant (Fresher - Junior / (0 - 3 Years) - Full Time",
+        "Walk-in || Hiring International Voice Chat & Blended Process | Hyderabad",
+        "Urgent Hiring | Domestic Voice Process | 5 days working-2 Way cab",
+        "Digital Marketing Professional (Trained Freshers)",
+        "AI Developer Trainee(Fresher) - Hyd",
+        "Product Intern",
+        "ERP Sales Executive",
+        "Graduate Engineer Trainee (GET) - B.Tech- Mechanical Engineering",
+        "Digital Marketing Intern",
+        "Lead - Finance",
+        "Us Bench Sales Recruiter, US IT Recruiter, OPT Recruiter & Trainer,",
+        "Business Development Executive",
+        "Content Moderation || Gujarathi || Tamil || 3.2L",
+        "Customer Support Executive"
+      ],
+      "fingerprint": "94ae128a884a83dccf78823847bae79b30d3a61001441836e00d4b19eed6bee6"
     }
   ],
   "processedJobIds": [
@@ -2370,11 +2419,31 @@
     "191126016179",
     "191126015088",
     "191126014934",
-    "191126014179"
+    "191126014179",
+    "191126013818",
+    "191126012910",
+    "191126012632",
+    "191126011561",
+    "191126008364",
+    "191126000786",
+    "191126000634",
+    "191126000501",
+    "190626004934",
+    "181126931853",
+    "181126927338",
+    "181126917565",
+    "181126913452",
+    "181126506215",
+    "181126504218",
+    "181126501954",
+    "181126037268",
+    "181126036294",
+    "181126035488",
+    "181126035219"
   ],
-  "totalUniqueJobs": 698,
-  "lastSuccessfulAt": "2026-11-29T09:47:07.782Z",
+  "totalUniqueJobs": 718,
+  "lastSuccessfulAt": "2026-11-29T09:47:19.891Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-35?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-36?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
