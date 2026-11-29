@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 77,
-  "lastPageFingerprint": "2e9559b85daa2ef79fa77c0dc8ecf2094ac32072d97982ae03687e324d9e8b26",
+  "lastProcessedPage": 78,
+  "lastPageFingerprint": "1209825f9c9f4cdaa695d9fc487575a696f74defc8b5e07e1cbff4be2785617d",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3705,6 +3705,55 @@
         "Associate Application Support Engineer(Trainee)"
       ],
       "fingerprint": "2e9559b85daa2ef79fa77c0dc8ecf2094ac32072d97982ae03687e324d9e8b26"
+    },
+    {
+      "pageNumber": 78,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-78?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "280926502954",
+        "280926025216",
+        "280926017976",
+        "280926011669",
+        "280926011361",
+        "280926008488",
+        "280726500470",
+        "280723500380",
+        "271224501576",
+        "271026500086",
+        "270726502899",
+        "270726502566",
+        "270726500932",
+        "270619501450",
+        "270526503374",
+        "270426503192",
+        "270220501569",
+        "270220501555",
+        "270220500216",
+        "270220500092"
+      ],
+      "jobTitles": [
+        "Talent Acquisition Fresher- IT Recruitment",
+        "Mega Hiring | International Voice Process | Freshers",
+        "Freshers - Walk in AR Voice - Hyderabad",
+        "Apprenticeship Hiring",
+        "International Voice Process Executive",
+        "Mega Hiring | International Voice Process | Experienced",
+        "CCE",
+        "Customer Service Representative",
+        "Digital Marketing Fresher",
+        "Pre Primary Teacher",
+        "Fresher",
+        "Business Analyst (Entry-level Engineering Graduates)",
+        "Career Counsellor",
+        "Marketing Executives",
+        "Junior Systems Administrator",
+        "Sales Account Manager - CSD",
+        "E - commerce Executive",
+        "Data Entry Operators / SEO Trainee / Junior SEO",
+        "PHP CMS Developer",
+        "Sales Executive"
+      ],
+      "fingerprint": "1209825f9c9f4cdaa695d9fc487575a696f74defc8b5e07e1cbff4be2785617d"
     }
   ],
   "processedJobIds": [
@@ -5244,11 +5293,31 @@
     "281024502280",
     "281024502277",
     "281024502276",
-    "281024502274"
+    "281024502274",
+    "280926502954",
+    "280926025216",
+    "280926017976",
+    "280926011669",
+    "280926011361",
+    "280926008488",
+    "280726500470",
+    "280723500380",
+    "271224501576",
+    "271026500086",
+    "270726502899",
+    "270726502566",
+    "270726500932",
+    "270619501450",
+    "270526503374",
+    "270426503192",
+    "270220501569",
+    "270220501555",
+    "270220500216",
+    "270220500092"
   ],
-  "totalUniqueJobs": 1537,
-  "lastSuccessfulAt": "2026-11-29T09:58:01.979Z",
+  "totalUniqueJobs": 1557,
+  "lastSuccessfulAt": "2026-11-29T09:58:14.396Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-77?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-78?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
