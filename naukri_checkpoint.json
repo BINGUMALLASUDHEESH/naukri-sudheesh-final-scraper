@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 12,
-  "lastPageFingerprint": "c911ba0b066362512cdd8c87f291131e496d750663eb359b54e1b1b5f8acdaa4",
+  "lastProcessedPage": 13,
+  "lastPageFingerprint": "3b4de25125364424bf2f683683fc072e8177a77b54b0a8ed382fc106166dc496",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -562,6 +562,55 @@
         "Apprentice - HR Shared Services (Non-Tech Fresher)"
       ],
       "fingerprint": "c911ba0b066362512cdd8c87f291131e496d750663eb359b54e1b1b5f8acdaa4"
+    },
+    {
+      "pageNumber": 13,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-13?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "291026032530",
+        "291026009589",
+        "290926035417",
+        "290426019009",
+        "281126015624",
+        "281126015078",
+        "281126014009",
+        "281126012711",
+        "281126010369",
+        "281126008186",
+        "281126008074",
+        "281026009790",
+        "281026002444",
+        "271126056993",
+        "271126056486",
+        "271126043988",
+        "271126039955",
+        "271126034870",
+        "271126016643",
+        "271126015255"
+      ],
+      "jobTitles": [
+        "French Auditor",
+        "US Client Services-Taxation",
+        "Customer Support - Chat | 0-2 yrs | Hyderabad",
+        "Banking Operations Analyst | Freshers |",
+        "Bank Relationship Manager-Branch Banking-Banca channel-Bancassurance",
+        "accounts executive fresher",
+        "Customer support/BPO Voice process - Freshers - Chennai and Hyderabad",
+        "Chat Support Executive-international Process MNC - Ahmedabad",
+        "Mega walkin- Tamil voice process-Day shift - Chennai/Hyderabad",
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Voice, Semi voice, Blended process and sales hiring, Realestate hiring",
+        "Hiring For an international voice process || Foundever",
+        "PE - Fresher Mapping Role",
+        "Market Research Intern",
+        "Bancassurance Relationship Manager-Branch Banking-Banca channel",
+        "bpo voice process and customer support -Hyderabad,chennai",
+        "Social Media & Content Creation Intern",
+        "International BPO |Voice Support| Fresher| Hyderabad",
+        "Tele caller -Telugu",
+        "Customer Care Executive"
+      ],
+      "fingerprint": "3b4de25125364424bf2f683683fc072e8177a77b54b0a8ed382fc106166dc496"
     }
   ],
   "processedJobIds": [
@@ -804,11 +853,31 @@
     "300626008584",
     "291126002184",
     "291126001691",
-    "291026920476"
+    "291026920476",
+    "291026032530",
+    "291026009589",
+    "290926035417",
+    "290426019009",
+    "281126015624",
+    "281126015078",
+    "281126014009",
+    "281126012711",
+    "281126010369",
+    "281126008186",
+    "281126008074",
+    "281026009790",
+    "281026002444",
+    "271126056993",
+    "271126056486",
+    "271126043988",
+    "271126039955",
+    "271126034870",
+    "271126016643",
+    "271126015255"
   ],
-  "totalUniqueJobs": 240,
-  "lastSuccessfulAt": "2026-11-29T09:42:25.644Z",
+  "totalUniqueJobs": 260,
+  "lastSuccessfulAt": "2026-11-29T09:42:37.960Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-13?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
