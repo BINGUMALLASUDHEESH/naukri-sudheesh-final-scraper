@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 87,
-  "lastPageFingerprint": "366ba57f6b6abf77faf84d0f468ff12f5f20f25cc359e29a63b05d12fc38f895",
+  "lastProcessedPage": 88,
+  "lastPageFingerprint": "9b9761bab5d4b575344714264b0adc0308319a44c4421ba31eb720e7e4079085",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4195,6 +4195,54 @@
         "Night shift (International voice), Freshers, Good communication"
       ],
       "fingerprint": "366ba57f6b6abf77faf84d0f468ff12f5f20f25cc359e29a63b05d12fc38f895"
+    },
+    {
+      "pageNumber": 88,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-88?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "090926503003",
+        "090926503002",
+        "090726500200",
+        "090626504188",
+        "090626503407",
+        "081223500108",
+        "081126002700",
+        "081026947282",
+        "081026506966",
+        "081026049387",
+        "080726502265",
+        "080626503882",
+        "080626502241",
+        "080626502239",
+        "080626502238",
+        "080526501670",
+        "080526500775",
+        "080526500681",
+        "080525503141",
+        "080426503061"
+      ],
+      "jobTitles": [
+        "Software Trainee",
+        "Intern",
+        "HR Executive",
+        "Business Development Executive",
+        "Oracle EBS Consultant (Fresher)",
+        "Internship",
+        "US Non-IT Recruiter(Fresher)",
+        "Apprentice, Order To Cash",
+        "Presales Executive / Sales Coordinator",
+        "Fresher (PE Data - Mapping process)",
+        "GET - Electronics & Communication Engineering",
+        "Remote Digital Marketing Internship For College Students | Radiant",
+        "Fresher - Graduate Engineer",
+        "Java Developer-Fresher",
+        "Java Full Stack Developer - Fresher",
+        "Intern - Client Servicing",
+        "Intern - Digital Marketing",
+        "Naturopathy Doctor",
+        "Associate"
+      ],
+      "fingerprint": "9b9761bab5d4b575344714264b0adc0308319a44c4421ba31eb720e7e4079085"
     }
   ],
   "processedJobIds": [
@@ -5934,11 +5982,31 @@
     "091126005069",
     "091126001862",
     "091126000767",
-    "091126000749"
+    "091126000749",
+    "090926503003",
+    "090926503002",
+    "090726500200",
+    "090626504188",
+    "090626503407",
+    "081223500108",
+    "081126002700",
+    "081026947282",
+    "081026506966",
+    "081026049387",
+    "080726502265",
+    "080626503882",
+    "080626502241",
+    "080626502239",
+    "080626502238",
+    "080526501670",
+    "080526500775",
+    "080526500681",
+    "080525503141",
+    "080426503061"
   ],
-  "totalUniqueJobs": 1737,
-  "lastSuccessfulAt": "2026-11-29T10:00:07.708Z",
+  "totalUniqueJobs": 1757,
+  "lastSuccessfulAt": "2026-11-29T10:00:20.657Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-87?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-88?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
