@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 62,
-  "lastPageFingerprint": "feff729fe10a33dcd65936635f7539e257523df6f75400f0243e19a7576c892b",
+  "lastProcessedPage": 63,
+  "lastPageFingerprint": "ba2b40d00d1d78441131a561f2061b3a00eba554d711e204483f7f299cd8010f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2981,6 +2981,53 @@
         "Accounts Assistant - Loans (Freshers)"
       ],
       "fingerprint": "feff729fe10a33dcd65936635f7539e257523df6f75400f0243e19a7576c892b"
+    },
+    {
+      "pageNumber": 63,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-63?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "111126033400",
+        "111126033069",
+        "111126032873",
+        "111126030913",
+        "111126030347",
+        "111126028261",
+        "111126028176",
+        "111126023925",
+        "111126023765",
+        "111126017232",
+        "111126017113",
+        "111126016691",
+        "111126012446",
+        "111126011245",
+        "111126009697",
+        "111126008667",
+        "111126008416",
+        "111126008243",
+        "111126006440",
+        "111126005703"
+      ],
+      "jobTitles": [
+        "Walk-in || Us It Recruiter",
+        "Paint consultant",
+        "International Customer Support Executive || Voice Process",
+        "Flipkart Process hiring Customer Service Executive.",
+        "Walk-in || IT & NON - IT Recruiter",
+        "Software Engineer / Software Developer",
+        "Admission Counsellor",
+        "Pre-Primary Teacher",
+        "Sales Executive",
+        "Executive - Relationship Manager (Hyderabad)",
+        "Software Associates",
+        "Lift Technician",
+        "Valuation Engineer",
+        "HR Recruiter || Female candidates || freshers & exp || 20k To 25k ||",
+        "Junior Videographer & Content Creator (Photography + Reels)",
+        "Internal Auditor",
+        "International Voice Process || Up To 6.5 LPA || Freshers / Exp",
+        "Retail Sales Executive"
+      ],
+      "fingerprint": "ba2b40d00d1d78441131a561f2061b3a00eba554d711e204483f7f299cd8010f"
     }
   ],
   "processedJobIds": [
@@ -4220,11 +4267,31 @@
     "111126920192",
     "111126504447",
     "111126503715",
-    "111126503699"
+    "111126503699",
+    "111126033400",
+    "111126033069",
+    "111126032873",
+    "111126030913",
+    "111126030347",
+    "111126028261",
+    "111126028176",
+    "111126023925",
+    "111126023765",
+    "111126017232",
+    "111126017113",
+    "111126016691",
+    "111126012446",
+    "111126011245",
+    "111126009697",
+    "111126008667",
+    "111126008416",
+    "111126008243",
+    "111126006440",
+    "111126005703"
   ],
-  "totalUniqueJobs": 1237,
-  "lastSuccessfulAt": "2026-11-29T09:54:53.274Z",
+  "totalUniqueJobs": 1257,
+  "lastSuccessfulAt": "2026-11-29T09:55:06.338Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-62?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-63?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
