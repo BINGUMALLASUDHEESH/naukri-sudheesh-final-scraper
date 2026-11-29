@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 11,
-  "lastPageFingerprint": "b47c45b68794123101a915885211fafb019f9b0768b1d9a4359afe71db8d89bc",
+  "lastProcessedPage": 12,
+  "lastPageFingerprint": "c911ba0b066362512cdd8c87f291131e496d750663eb359b54e1b1b5f8acdaa4",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -513,6 +513,55 @@
         "Opening For Optometry & Genetic engineering For Medical Coding Jobs"
       ],
       "fingerprint": "b47c45b68794123101a915885211fafb019f9b0768b1d9a4359afe71db8d89bc"
+    },
+    {
+      "pageNumber": 12,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126010682",
+        "271126010670",
+        "271126010458",
+        "271126010445",
+        "271126010266",
+        "271126010237",
+        "271126010141",
+        "271126010121",
+        "271126000540",
+        "261026917445",
+        "201026010523",
+        "190925036356",
+        "131126009838",
+        "121026004349",
+        "261126913348",
+        "261126501646",
+        "300626008584",
+        "291126002184",
+        "291126001691",
+        "291026920476"
+      ],
+      "jobTitles": [
+        "Opening For Biotechnology Engineer & Biomedical Engineer",
+        "Job Offer Fresher's grad or UG/Sal Up To 4 LPA",
+        "Process Associate L1",
+        "Invoice Processing Freshers",
+        "BPO (Chat Process) /Non-Voice/ Blended Process|| Indian MNC",
+        "Walk-in || Immediate job opportunities For fresher/Experinced",
+        "Data Analytic | Fresher | Business Analytics",
+        "Web Developer",
+        "Mega Walkin Drive For Freshers International Voice Process | Hyderabad",
+        "Project Manager - Ai Data Collection (IIT / NIT only)",
+        "Guest Relationship Officer",
+        "Chat Support Executive",
+        "Sales Executive- Fresher",
+        "Semi Voice Process Night Shift (Preferably Females)",
+        "Business Development Trainee - MBA freshers",
+        "Apprentice",
+        "Pharmacist Trainee",
+        "BPO Voice Process Executives | Fresher and Experience",
+        "Customer Service - Good English Mandatory Voice -Upto 47K",
+        "Apprentice - HR Shared Services (Non-Tech Fresher)"
+      ],
+      "fingerprint": "c911ba0b066362512cdd8c87f291131e496d750663eb359b54e1b1b5f8acdaa4"
     }
   ],
   "processedJobIds": [
@@ -735,11 +784,31 @@
     "271126012069",
     "271126012002",
     "271126011970",
-    "271126011403"
+    "271126011403",
+    "271126010682",
+    "271126010670",
+    "271126010458",
+    "271126010445",
+    "271126010266",
+    "271126010237",
+    "271126010141",
+    "271126010121",
+    "271126000540",
+    "261026917445",
+    "201026010523",
+    "190925036356",
+    "131126009838",
+    "121026004349",
+    "261126913348",
+    "261126501646",
+    "300626008584",
+    "291126002184",
+    "291126001691",
+    "291026920476"
   ],
-  "totalUniqueJobs": 220,
-  "lastSuccessfulAt": "2026-11-29T09:42:13.888Z",
+  "totalUniqueJobs": 240,
+  "lastSuccessfulAt": "2026-11-29T09:42:25.644Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
