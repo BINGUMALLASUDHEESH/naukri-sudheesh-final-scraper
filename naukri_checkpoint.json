@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 22,
-  "lastPageFingerprint": "f2d9449bf5619aa9123440c3bcce27abc6ccd100c1824cf377a15e64aa772d37",
+  "lastProcessedPage": 23,
+  "lastPageFingerprint": "d15d0d9a2b510e04530a94c1c07fb7c5c6536922f20d4e93b3ef2daef8ed5f8f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1049,6 +1049,53 @@
         "Trainee HR Recruiter / HR Recruiter / Sr. HR Recruiter (Female ONLY)"
       ],
       "fingerprint": "f2d9449bf5619aa9123440c3bcce27abc6ccd100c1824cf377a15e64aa772d37"
+    },
+    {
+      "pageNumber": 23,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-23?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231126501637",
+        "231126025607",
+        "231126025060",
+        "231126024135",
+        "231126024110",
+        "231126023991",
+        "231126023296",
+        "231126022955",
+        "231126022532",
+        "231126022190",
+        "231126022088",
+        "231126021273",
+        "231126020756",
+        "231126019841",
+        "231126018928",
+        "231126018077",
+        "231126017312",
+        "231126017298",
+        "231126016103",
+        "231126015419"
+      ],
+      "jobTitles": [
+        "Customer Support Executive/ Business Process Associate (BPA)",
+        "Us Recruiter",
+        "Hiring For Freshers - Voice, Chat & Email Support - 3.5 LPA",
+        "Trainee-US Tax Analyst",
+        "Sales Engineer",
+        "Walk-in || Sales Executive",
+        "Hiring: International Voice Process - Customer Support||Max 5 lpa||HYD",
+        "Customer Service Executive",
+        "Customer Care Executive",
+        "Walk-in || Customer Service Executive",
+        "Elv Engineer",
+        "Walk-in || Inside Sales Executive Vendor Acquisition",
+        "Image & Video Annotation - Analyst",
+        "Walk-in || International Voice Process Executive",
+        "International NON VOICE Process || Freshers 3.2 || Experience 4.5LPA",
+        "Business Development Executive",
+        "Tele Sales Executive",
+        "NON VOICE Content Moderation || Arabic || Freshers UPTO 3.1 LPA || CAB"
+      ],
+      "fingerprint": "d15d0d9a2b510e04530a94c1c07fb7c5c6536922f20d4e93b3ef2daef8ed5f8f"
     }
   ],
   "processedJobIds": [
@@ -1491,11 +1538,31 @@
     "231126908691",
     "231126908520",
     "231126908469",
-    "231126908378"
+    "231126908378",
+    "231126501637",
+    "231126025607",
+    "231126025060",
+    "231126024135",
+    "231126024110",
+    "231126023991",
+    "231126023296",
+    "231126022955",
+    "231126022532",
+    "231126022190",
+    "231126022088",
+    "231126021273",
+    "231126020756",
+    "231126019841",
+    "231126018928",
+    "231126018077",
+    "231126017312",
+    "231126017298",
+    "231126016103",
+    "231126015419"
   ],
-  "totalUniqueJobs": 440,
-  "lastSuccessfulAt": "2026-11-29T09:44:27.007Z",
+  "totalUniqueJobs": 460,
+  "lastSuccessfulAt": "2026-11-29T09:44:40.139Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-22?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-23?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
