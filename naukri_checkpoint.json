@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 26,
-  "lastPageFingerprint": "2ed143ababa074444606b633304364dcb11995b2208269a2aea439ef0e9cbda4",
+  "lastProcessedPage": 27,
+  "lastPageFingerprint": "643bbb07217b88adca9723387c5a2fccf11f86a0759a8c214a0422804c30063a",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1238,6 +1238,55 @@
         "Walk-in || Freshers (Mechanical/Electrical)"
       ],
       "fingerprint": "2ed143ababa074444606b633304364dcb11995b2208269a2aea439ef0e9cbda4"
+    },
+    {
+      "pageNumber": 27,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-27?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "021126013036",
+        "020726010625",
+        "020726000773",
+        "251126034235",
+        "251126016800",
+        "251126011397",
+        "251126010972",
+        "231126022878",
+        "231126012803",
+        "221126004176",
+        "171126031028",
+        "241026010099",
+        "201126504982",
+        "151126003195",
+        "311026014203",
+        "310826017987",
+        "310326014373",
+        "310326014160",
+        "300326002546",
+        "290926019863"
+      ],
+      "jobTitles": [
+        "International Voice Process Executive",
+        "Hdfc Bank | Onroll | Freshers Can apply | Graduation Must",
+        "Interior Designer Intern",
+        "IT Marketing Internship _ For Freshers",
+        "CA Fresher-Accounting Advisory-Bangalore & Hyderabad",
+        "Admission Counselor",
+        "Relationship Manage - Banking Sales",
+        "Loan Officer",
+        "Gujarati /Arabic Speakers | Content Moderator | Hyderabad|UpTo 3.1 LPA",
+        "Customer Support Executive || International BPO",
+        "Walk-in || Tax Associate",
+        "Walk-in Drive at ECIL For US Individual Taxation Process - Tax Analyst",
+        "Telecom - O&M Professional",
+        "Data Analyst",
+        "International Voice Process || Fresher 5LPA || Exp || One Way Cab ||",
+        "Science Tutor-chemistry",
+        "Dispatch Executive",
+        "Pricing Executive",
+        "Front Office Executive",
+        "Customer Support Executive - Hindi & English Voice Process | 17K + Cab"
+      ],
+      "fingerprint": "643bbb07217b88adca9723387c5a2fccf11f86a0759a8c214a0422804c30063a"
     }
   ],
   "processedJobIds": [
@@ -1758,11 +1807,31 @@
     "061026027632",
     "051126011507",
     "051026012385",
-    "051026005093"
+    "051026005093",
+    "021126013036",
+    "020726010625",
+    "020726000773",
+    "251126034235",
+    "251126016800",
+    "251126011397",
+    "251126010972",
+    "231126022878",
+    "231126012803",
+    "221126004176",
+    "171126031028",
+    "241026010099",
+    "201126504982",
+    "151126003195",
+    "311026014203",
+    "310826017987",
+    "310326014373",
+    "310326014160",
+    "300326002546",
+    "290926019863"
   ],
-  "totalUniqueJobs": 518,
-  "lastSuccessfulAt": "2026-11-29T09:45:16.201Z",
+  "totalUniqueJobs": 538,
+  "lastSuccessfulAt": "2026-11-29T09:45:27.962Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-26?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-27?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
