@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 61,
-  "lastPageFingerprint": "4347f0c0ed06cef56f8fbd665e337cd5f5107a243eb066d34e860467707ca30f",
+  "lastProcessedPage": 62,
+  "lastPageFingerprint": "feff729fe10a33dcd65936635f7539e257523df6f75400f0243e19a7576c892b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2935,6 +2935,52 @@
         "Tax Analyst"
       ],
       "fingerprint": "4347f0c0ed06cef56f8fbd665e337cd5f5107a243eb066d34e860467707ca30f"
+    },
+    {
+      "pageNumber": 62,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-62?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "121126010294",
+        "121126010167",
+        "121126009782",
+        "121126008278",
+        "121126007867",
+        "121126007357",
+        "121126007250",
+        "121126007017",
+        "121126006994",
+        "121126004998",
+        "120926013712",
+        "120526036848",
+        "111126923200",
+        "111126922632",
+        "111126921233",
+        "111126920192",
+        "111126504447",
+        "111126503715",
+        "111126503699"
+      ],
+      "jobTitles": [
+        "RCM - AR (Associate, TL, Trainer) & Freshers - Upto 10 LPA",
+        "Office Assistant",
+        "International Voice Process Executive",
+        "Jobs For Bpharm, Mpharm, Pharmacist,DPharm,Pharm D For Medical Coding",
+        "Gujarati Language|| Customer Service|| GGN/HYD",
+        "Opening For BDS/MDS,BAMS,BHMS,BNYS,BSMS Grad For Medical Coding Jobs",
+        "Banking Chat process Hyderbad location salary 4.5lks",
+        "Patient Support Associate | Healthcare RCM (PE)",
+        "PE - Voice Senior AR Associate",
+        "Client Relationship Executive",
+        "Customer Support Executive | Gaming - Counter strike",
+        "Hiring Freshers # International Non-Voice Process , Google # MNCs",
+        "IT Recruitment Intern",
+        "IT Recruiter Fresher",
+        "Contracts and Compliance Associate",
+        "Inside Sales Intern",
+        "Junior Interior Designer",
+        "Accounts Assistant - Loans (Freshers)"
+      ],
+      "fingerprint": "feff729fe10a33dcd65936635f7539e257523df6f75400f0243e19a7576c892b"
     }
   ],
   "processedJobIds": [
@@ -4155,11 +4201,30 @@
     "121126017201",
     "121126016904",
     "121126012817",
-    "121126011158"
+    "121126011158",
+    "121126010294",
+    "121126010167",
+    "121126009782",
+    "121126008278",
+    "121126007867",
+    "121126007357",
+    "121126007250",
+    "121126007017",
+    "121126006994",
+    "121126004998",
+    "120926013712",
+    "120526036848",
+    "111126923200",
+    "111126922632",
+    "111126921233",
+    "111126920192",
+    "111126504447",
+    "111126503715",
+    "111126503699"
   ],
-  "totalUniqueJobs": 1218,
-  "lastSuccessfulAt": "2026-11-29T09:54:41.015Z",
+  "totalUniqueJobs": 1237,
+  "lastSuccessfulAt": "2026-11-29T09:54:53.274Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-61?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-62?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
