@@ -45,7 +45,7 @@ jobs:
         env:
           RESUME: ${{ inputs.resume }}
           MAX_PAGES: ${{ inputs.max_pages }}
-          HEADLESS: 'true'
+          HEADLESS: 'false'
           DESCRIPTION_CONCURRENCY: '20'
           MAX_RUNTIME_MINUTES: '330'
         run: xvfb-run -a node index.js
