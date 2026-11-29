@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 10,
-  "lastPageFingerprint": "d59b380e853f1ebaf5c31ab6fbdc02ad9bb52ec0d9f7eb30bebf94562ed17f3b",
+  "lastProcessedPage": 11,
+  "lastPageFingerprint": "b47c45b68794123101a915885211fafb019f9b0768b1d9a4359afe71db8d89bc",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -465,6 +465,54 @@
         "Walk-in || Mega Walk in Drive @  2nd & 3rd DEC"
       ],
       "fingerprint": "d59b380e853f1ebaf5c31ab6fbdc02ad9bb52ec0d9f7eb30bebf94562ed17f3b"
+    },
+    {
+      "pageNumber": 11,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126046962",
+        "271126046705",
+        "271126046556",
+        "271126045550",
+        "271126041318",
+        "271126038039",
+        "271126035795",
+        "271126033673",
+        "271126027136",
+        "271126020107",
+        "271126017389",
+        "271126016395",
+        "271126016162",
+        "271126015972",
+        "271126014349",
+        "271126014019",
+        "271126012069",
+        "271126012002",
+        "271126011970",
+        "271126011403"
+      ],
+      "jobTitles": [
+        "International Voice Process | DOJ-Nov 30 | Exp:0-1+ Yrs | Bahadurpally",
+        "Content Creator",
+        "Puma is hiring Customer Support Executive.",
+        "Quality Control (QC)",
+        "Customer Service - Voice - Hyderabad",
+        "Sales Executive - RM (Hyderabad)",
+        "Urgent Hiring For International Customer Support Voice Process||Hyd",
+        "Associate Recruiter / Junior HR Recruiter",
+        "Trainee Process Consultant",
+        "International semi voice|| UPTO 5 LPA|| Freshers & Experience|| Cab",
+        "Business Development Executive",
+        "HR Recruiter | WOMEN | Hyderabad",
+        "Field Officer - Collection (FOS)",
+        "Data Entry Operator",
+        "Walk-in || Agency Development Executive",
+        "Data Entry Executive",
+        "Chat Support Executive-Freshers welcome",
+        "Customer Support Associate",
+        "Opening For Optometry & Genetic engineering For Medical Coding Jobs"
+      ],
+      "fingerprint": "b47c45b68794123101a915885211fafb019f9b0768b1d9a4359afe71db8d89bc"
     }
   ],
   "processedJobIds": [
@@ -667,11 +715,31 @@
     "271126049273",
     "271126048820",
     "271126048343",
-    "271126047580"
+    "271126047580",
+    "271126046962",
+    "271126046705",
+    "271126046556",
+    "271126045550",
+    "271126041318",
+    "271126038039",
+    "271126035795",
+    "271126033673",
+    "271126027136",
+    "271126020107",
+    "271126017389",
+    "271126016395",
+    "271126016162",
+    "271126015972",
+    "271126014349",
+    "271126014019",
+    "271126012069",
+    "271126012002",
+    "271126011970",
+    "271126011403"
   ],
-  "totalUniqueJobs": 200,
-  "lastSuccessfulAt": "2026-11-29T09:42:01.802Z",
+  "totalUniqueJobs": 220,
+  "lastSuccessfulAt": "2026-11-29T09:42:13.888Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
