@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 43,
-  "lastPageFingerprint": "a17b9517460fdd0639b6e8ebf150ae655bb3b6356d660520c43d55495e3589b1",
+  "lastProcessedPage": 44,
+  "lastPageFingerprint": "2bb0c41044e3bfe893d68c7dae62c622fb32b63f0f0148ffdde5f5fcefd56a81",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2058,6 +2058,55 @@
         "International Voice & Non voice || Up To 6.5 LPA || Cab Available"
       ],
       "fingerprint": "a17b9517460fdd0639b6e8ebf150ae655bb3b6356d660520c43d55495e3589b1"
+    },
+    {
+      "pageNumber": 44,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "141126011908",
+        "141126011649",
+        "141126011559",
+        "141126010508",
+        "141126009647",
+        "141126009082",
+        "141126008902",
+        "141126008808",
+        "141126007974",
+        "141126007637",
+        "141126006459",
+        "131026037000",
+        "131026013582",
+        "130926004692",
+        "130826024579",
+        "121026015424",
+        "120826022100",
+        "111126011051",
+        "101126015988",
+        "101126012624"
+      ],
+      "jobTitles": [
+        "Hiring  International Voice Process  Hyderabad||Max 3lpa - 6.5 lpa||",
+        "Hiring || HR Recruiter || Fresher || 20k Take Home",
+        "Medical Coding Jobs For Pharmacy,Physiotherapy,Nursing,Staff Nurse gra",
+        "Hiring  International Voice Process | Hyderabad||Max 3lpa- 6.5 lpa||",
+        "Physics Tutor and chemistry",
+        "International voice process ||  upto 6.5 lpa -EXP || 5 LPA- Freshers",
+        "Freshers Alert ||Hyd || Vizag || Coim || Upto 36k  Take home||",
+        "Walkin || International Voice",
+        "Walk In Drive | International Non Voice || Upto 3 LPA | CAB |",
+        "Travel Airline Consultant Fresher",
+        "Medical Representative (BDE)- hyderabad  Hq",
+        "International Recruiter - Hyderabad (Somajiguda)",
+        "ITI & Diploma Trainees 2026 Freshers | Technical Operations",
+        "Walk-in || Accountant & Administration",
+        "Process Associate Non-Tech Fresher (Hyderabad Location)",
+        "Customer Service Executive",
+        "Fresher Anaesthetist To Work in Rainbow Hospitals at Hyderabad",
+        "HR Recruiter || UPTO 20K Take Home || Day Shift || Incentives",
+        "Mba Fresher",
+        "International Chat Process || Cab || UPTO 3.5 LPA || Freshers"
+      ],
+      "fingerprint": "2bb0c41044e3bfe893d68c7dae62c622fb32b63f0f0148ffdde5f5fcefd56a81"
     }
   ],
   "processedJobIds": [
@@ -2918,11 +2967,31 @@
     "141126012648",
     "141126012520",
     "141126012254",
-    "141126012150"
+    "141126012150",
+    "141126011908",
+    "141126011649",
+    "141126011559",
+    "141126010508",
+    "141126009647",
+    "141126009082",
+    "141126008902",
+    "141126008808",
+    "141126007974",
+    "141126007637",
+    "141126006459",
+    "131026037000",
+    "131026013582",
+    "130926004692",
+    "130826024579",
+    "121026015424",
+    "120826022100",
+    "111126011051",
+    "101126015988",
+    "101126012624"
   ],
-  "totalUniqueJobs": 858,
-  "lastSuccessfulAt": "2026-11-29T09:48:43.531Z",
+  "totalUniqueJobs": 878,
+  "lastSuccessfulAt": "2026-11-29T09:48:55.278Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
