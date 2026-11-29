@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 84,
-  "lastPageFingerprint": "c3d64e2b6185084993fcc794789e57039b2ec07f5b5172a9b41a2ea6775e46e1",
+  "lastProcessedPage": 85,
+  "lastPageFingerprint": "ef30cfda5f8ad622e7abc22d5563fa578f6aec6e34a1f2e61c3207d99a717c82",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4048,6 +4048,55 @@
         "Store Assistant"
       ],
       "fingerprint": "c3d64e2b6185084993fcc794789e57039b2ec07f5b5172a9b41a2ea6775e46e1"
+    },
+    {
+      "pageNumber": 85,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-85?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "131126012202",
+        "131025502188",
+        "131023500063",
+        "130826500485",
+        "130726502405",
+        "130426502805",
+        "130125502693",
+        "121225502405",
+        "121126035231",
+        "121126034747",
+        "121126024967",
+        "121126016808",
+        "121126010638",
+        "121026500746",
+        "121026500002",
+        "120826500860",
+        "120724501159",
+        "120717500904",
+        "120624500378",
+        "120224501886"
+      ],
+      "jobTitles": [
+        "Business Development  Executive",
+        "Data Mining Internship",
+        "Content Writer",
+        "Finance Executive",
+        "Associate Agency Development Manager",
+        "Data entry Operator",
+        "Freelance ERP Sales Consultants",
+        "Intern",
+        "Sap Basis For Top MNC on Permanent role -F2F interview-saturday",
+        "HCL is Hiring For CA&CMA Freshers - Hyderabad",
+        "We are hiring  Customer Service Desk Team Member",
+        "DRA Tele-Collection Agents | Telugu & Hindi | Immediate Hiring",
+        "International Voice Process | Freshers | Hi-Tech City | 2Way Cab",
+        "Business Development Intern",
+        "Summer Intern",
+        "Loan Officer - Retail MFB",
+        "Business Development Manager",
+        "Mechanical maintenance Fresher",
+        "Fresher",
+        "GIS/LiDAR Executives"
+      ],
+      "fingerprint": "ef30cfda5f8ad622e7abc22d5563fa578f6aec6e34a1f2e61c3207d99a717c82"
     }
   ],
   "processedJobIds": [
@@ -5727,11 +5776,31 @@
     "140225502062",
     "140126502177",
     "131126503658",
-    "131126015583"
+    "131126015583",
+    "131126012202",
+    "131025502188",
+    "131023500063",
+    "130826500485",
+    "130726502405",
+    "130426502805",
+    "130125502693",
+    "121225502405",
+    "121126035231",
+    "121126034747",
+    "121126024967",
+    "121126016808",
+    "121126010638",
+    "121026500746",
+    "121026500002",
+    "120826500860",
+    "120724501159",
+    "120717500904",
+    "120624500378",
+    "120224501886"
   ],
-  "totalUniqueJobs": 1677,
-  "lastSuccessfulAt": "2026-11-29T09:59:29.970Z",
+  "totalUniqueJobs": 1697,
+  "lastSuccessfulAt": "2026-11-29T09:59:42.606Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-84?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-85?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
