@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 14,
-  "lastPageFingerprint": "e2959d98048f55b0727f0b600aa7fac3128c913e25e5ff5f4a4654c71eb458e0",
+  "lastProcessedPage": 15,
+  "lastPageFingerprint": "5187b3bcd5f4abb90af2f11f866bdc227b0716772fa9809d636b6ddac6cfff76",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -659,6 +659,54 @@
         "International Semi-Voice Process | 5 LPA | Freshers- Exp | Hyderabad"
       ],
       "fingerprint": "e2959d98048f55b0727f0b600aa7fac3128c913e25e5ff5f4a4654c71eb458e0"
+    },
+    {
+      "pageNumber": 15,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126036770",
+        "261126034204",
+        "261126034075",
+        "261126033170",
+        "261126032954",
+        "261126031800",
+        "261126031634",
+        "261126031631",
+        "261126031577",
+        "261126031005",
+        "261126030972",
+        "261126030215",
+        "261126030197",
+        "261126029517",
+        "261126029338",
+        "261126028613",
+        "261126027905",
+        "261126025133",
+        "261126025074",
+        "261126024940"
+      ],
+      "jobTitles": [
+        "Internship - Sales Operations",
+        "Hiring For HR Recruiter||only Females preferred||Hyderabad||",
+        "Sales Executive (Tele-calling) - Real Estate",
+        "Trainee -pharmacovigilance",
+        "Diploma Engineer Trainee",
+        "Sales And Marketing Executive",
+        "Hiring For freshers ( Walkin Interview ONLY )",
+        "Accounts Executive",
+        "Executive Assistant To Founder",
+        "Technical IT Recruiter",
+        "Kotak Mahindra Bank-Online Interview",
+        "International Voice Process,Customer Support,",
+        "International Voice & Non Voice || Upto 5.5 LPA || Cab Available",
+        "Customer Support -Australian Voice Process | 0-2 yrs | Hyderabad",
+        "Field Sales Executive",
+        "Campus Coordinator",
+        "MNC Giant hiring For - Voice/ Non Voice/ Data Med Billing",
+        "Operation Executive (Fresher)",
+        "Semi Voice Process / Email support /Voice Process/ BPO/ Fresher"
+      ],
+      "fingerprint": "5187b3bcd5f4abb90af2f11f866bdc227b0716772fa9809d636b6ddac6cfff76"
     }
   ],
   "processedJobIds": [
@@ -941,11 +989,31 @@
     "261126038826",
     "261126037779",
     "261126037415",
-    "261126037287"
+    "261126037287",
+    "261126036770",
+    "261126034204",
+    "261126034075",
+    "261126033170",
+    "261126032954",
+    "261126031800",
+    "261126031634",
+    "261126031631",
+    "261126031577",
+    "261126031005",
+    "261126030972",
+    "261126030215",
+    "261126030197",
+    "261126029517",
+    "261126029338",
+    "261126028613",
+    "261126027905",
+    "261126025133",
+    "261126025074",
+    "261126024940"
   ],
-  "totalUniqueJobs": 280,
-  "lastSuccessfulAt": "2026-11-29T09:42:49.762Z",
+  "totalUniqueJobs": 300,
+  "lastSuccessfulAt": "2026-11-29T09:43:02.297Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-14?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
