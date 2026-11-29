@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 57,
-  "lastPageFingerprint": "bae4a48da3ba77278e395bc3eb53db13c1c4bc3580943d011ccb5e30ce2e5a9b",
+  "lastProcessedPage": 58,
+  "lastPageFingerprint": "309b937f8462ba804e1d04caefce7c005baab208ed8ea618fe8026c2215fbdaf",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2740,6 +2740,55 @@
         "Internship Trainee"
       ],
       "fingerprint": "bae4a48da3ba77278e395bc3eb53db13c1c4bc3580943d011ccb5e30ce2e5a9b"
+    },
+    {
+      "pageNumber": 58,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-58?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "141126013404",
+        "141126012546",
+        "141126009255",
+        "141126007494",
+        "141026507063",
+        "141026504232",
+        "141026504145",
+        "141026504137",
+        "141026037486",
+        "141026026380",
+        "141026023679",
+        "141026020334",
+        "140826503166",
+        "140726503692",
+        "140726500159",
+        "140726500158",
+        "140726017446",
+        "131126924128",
+        "131126924103",
+        "131126924031"
+      ],
+      "jobTitles": [
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Customer Service Voice Process - 1year exp",
+        "HR Exec/ Human Resources Executive/ recruiter/HR Fresher",
+        "Content Moderator / Mapping / International Non Voice / Chat process",
+        "Associate AI Engineer (Fresher)",
+        "SOC Analyst (Fresher)",
+        "Associate Cloud Engineer (Fresher) - AWS / Azure",
+        "Associate QA Automation Engineer (Fresher)",
+        "International Customer Care Executive",
+        "GTM Trainee",
+        "Tamil Voice process - (Customer support) - Hyderabad location",
+        "International Voice Process Executive | Foundever",
+        "Marketing Executive",
+        "PHP Developer Fresher",
+        "Digital Marketing Executive",
+        "Digital Marketing Fresher",
+        "B.com/BA Fresher/PE/International Voice Process (Hindi + English)",
+        "Design Technician CAD Aligner Design",
+        "Sales Executive Medical / Healthcare / Dental",
+        "Sales Executive"
+      ],
+      "fingerprint": "309b937f8462ba804e1d04caefce7c005baab208ed8ea618fe8026c2215fbdaf"
     }
   ],
   "processedJobIds": [
@@ -3880,11 +3929,31 @@
     "151026011391",
     "150525503320",
     "150125006253",
-    "141126013972"
+    "141126013972",
+    "141126013404",
+    "141126012546",
+    "141126009255",
+    "141126007494",
+    "141026507063",
+    "141026504232",
+    "141026504145",
+    "141026504137",
+    "141026037486",
+    "141026026380",
+    "141026023679",
+    "141026020334",
+    "140826503166",
+    "140726503692",
+    "140726500159",
+    "140726500158",
+    "140726017446",
+    "131126924128",
+    "131126924103",
+    "131126924031"
   ],
-  "totalUniqueJobs": 1138,
-  "lastSuccessfulAt": "2026-11-29T09:53:50.069Z",
+  "totalUniqueJobs": 1158,
+  "lastSuccessfulAt": "2026-11-29T09:54:02.488Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-57?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-58?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
