@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 17,
-  "lastPageFingerprint": "94312d473f7775a4b5042cf7b8d54884150eab7300239ef03edc9f58ecbfee7f",
+  "lastProcessedPage": 18,
+  "lastPageFingerprint": "b47166928affdcd00e6d6b21f9914854d58899234805999ce69f555c77bd433d",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -805,6 +805,55 @@
         "Medical Officer - Non Clinical Role - Mbbs"
       ],
       "fingerprint": "94312d473f7775a4b5042cf7b8d54884150eab7300239ef03edc9f58ecbfee7f"
+    },
+    {
+      "pageNumber": 18,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "251126033318",
+        "251126033247",
+        "251126033147",
+        "251126032349",
+        "251126031579",
+        "251126031423",
+        "251126030037",
+        "251126029880",
+        "251126029067",
+        "251126028658",
+        "251126026786",
+        "251126026683",
+        "251126026305",
+        "251126024456",
+        "251126024188",
+        "251126023736",
+        "251126023655",
+        "251126022763",
+        "251126021739",
+        "251126016196"
+      ],
+      "jobTitles": [
+        "Content Moderator",
+        "Walk-in || Process Consultant",
+        "Management Trainee",
+        "Customer Support Executive",
+        "Hiring For HR Recruiter - Non IT ||Only Females Preferred||Hyderabad|",
+        "Video Editor",
+        "Regulatory Affairs Associate",
+        "Hiring Customer Care Executive - Ameerpet",
+        "International Semi Voice",
+        "Walk-in || US Tax Trainee",
+        "FP&A Intern",
+        "HR Recruiter || Day Shift || UPTO 20k TH || Incentives UPTO 10k",
+        "Steward",
+        "Inside Sales Executive - Males- Night shifts",
+        "Immediate Hiring | HR Recruiter / Talent Acquisition Executive",
+        "HR Recruiter || Day Shift | Up To 30K TH || weekly 4 days working",
+        "Educational Researcher  Pedagogy",
+        "Voice Process | Freshers | UG/G | Hin,Eng | 5Days |2Way Cab | Pocharam",
+        "Female HR Recruiter | Freshers & Graduates | Salary 13K 15K  Incent",
+        "International non voice// semi voice"
+      ],
+      "fingerprint": "b47166928affdcd00e6d6b21f9914854d58899234805999ce69f555c77bd433d"
     }
   ],
   "processedJobIds": [
@@ -1147,11 +1196,31 @@
     "251126504082",
     "251126035248",
     "251126035136",
-    "251126034216"
+    "251126034216",
+    "251126033318",
+    "251126033247",
+    "251126033147",
+    "251126032349",
+    "251126031579",
+    "251126031423",
+    "251126030037",
+    "251126029880",
+    "251126029067",
+    "251126028658",
+    "251126026786",
+    "251126026683",
+    "251126026305",
+    "251126024456",
+    "251126024188",
+    "251126023736",
+    "251126023655",
+    "251126022763",
+    "251126021739",
+    "251126016196"
   ],
-  "totalUniqueJobs": 340,
-  "lastSuccessfulAt": "2026-11-29T09:43:25.994Z",
+  "totalUniqueJobs": 360,
+  "lastSuccessfulAt": "2026-11-29T09:43:38.337Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-17?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
