@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 31,
-  "lastPageFingerprint": "e92e3513cd031ec885f71fbb3acb7bbda667b5316d8970f675362ab08c368b08",
+  "lastProcessedPage": 32,
+  "lastPageFingerprint": "485ed80a41f4ade36eb993eadbb615e322c092ce886ac7bd21248704ffa434a1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1478,6 +1478,53 @@
         "Content Moderator Gujarati / Tamil / Bengali/ upto 3.4lpa"
       ],
       "fingerprint": "e92e3513cd031ec885f71fbb3acb7bbda667b5316d8970f675362ab08c368b08"
+    },
+    {
+      "pageNumber": 32,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-32?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "211126000149",
+        "211026918885",
+        "211026014161",
+        "211026011799",
+        "211026009071",
+        "211026009038",
+        "211026008656",
+        "210426023856",
+        "201126920257",
+        "201126919843",
+        "201126029643",
+        "201126029438",
+        "201126029174",
+        "201126029050",
+        "201126029044",
+        "201126029033",
+        "201126028539",
+        "201126028453",
+        "201126028203",
+        "201126027875"
+      ],
+      "jobTitles": [
+        "Technical Support Executive",
+        "Coding Trainees",
+        "Sales Apprentice",
+        "Customer support (PE / SPE) - Non Voice",
+        "Hiring For Non voice process-Females",
+        "International voice process | Foundever",
+        "Mega Hiring For International Voice Process",
+        "Digital Marketing Executive",
+        "Executive Recruiter (Freshers Only)",
+        "Freshers ( B Pharma / M Pharma / Msc Chemistry / Msc Microbiology)",
+        "Human Resource Recruiter",
+        "Walk-in || Sales Executive",
+        "Analyst- FP& A",
+        "Internal Audit Specialist",
+        "Talent Acquisition Executive",
+        "It Recruiter",
+        "International Voice Process Executive :  US Customer Service",
+        "International Voice Support - Banking Process (Fresher/Experienced)"
+      ],
+      "fingerprint": "485ed80a41f4ade36eb993eadbb615e322c092ce886ac7bd21248704ffa434a1"
     }
   ],
   "processedJobIds": [
@@ -2098,11 +2145,31 @@
     "211126011610",
     "211126011113",
     "211126009268",
-    "211126008814"
+    "211126008814",
+    "211126000149",
+    "211026918885",
+    "211026014161",
+    "211026011799",
+    "211026009071",
+    "211026009038",
+    "211026008656",
+    "210426023856",
+    "201126920257",
+    "201126919843",
+    "201126029643",
+    "201126029438",
+    "201126029174",
+    "201126029050",
+    "201126029044",
+    "201126029033",
+    "201126028539",
+    "201126028453",
+    "201126028203",
+    "201126027875"
   ],
-  "totalUniqueJobs": 618,
-  "lastSuccessfulAt": "2026-11-29T09:46:17.576Z",
+  "totalUniqueJobs": 638,
+  "lastSuccessfulAt": "2026-11-29T09:46:30.309Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-31?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-32?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
