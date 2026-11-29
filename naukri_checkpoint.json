@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 34,
-  "lastPageFingerprint": "664a8044db7b41cbbc692f642894c21070b43457f14a77e6f3ab7a5d2eb6ce20",
+  "lastProcessedPage": 35,
+  "lastPageFingerprint": "d067805a8547a3a08c823b4a9f414ee9e59d5ae880062521d3852ab70051dbb1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1621,6 +1621,55 @@
         "Urgent Hiring || HR Recruiter (Female) || Day Shift || Early Logout ||"
       ],
       "fingerprint": "664a8044db7b41cbbc692f642894c21070b43457f14a77e6f3ab7a5d2eb6ce20"
+    },
+    {
+      "pageNumber": 35,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-35?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "191126029349",
+        "191126028041",
+        "191126027574",
+        "191126027060",
+        "191126026849",
+        "191126024452",
+        "191126024107",
+        "191126023988",
+        "191126022175",
+        "191126022057",
+        "191126021941",
+        "191126021831",
+        "191126018015",
+        "191126017817",
+        "191126016773",
+        "191126016586",
+        "191126016179",
+        "191126015088",
+        "191126014934",
+        "191126014179"
+      ],
+      "jobTitles": [
+        "HR Recruiter || upto 20k TH || Experienced and Freshers ||",
+        "Wiring Harness Operator",
+        "HR Freshers",
+        "Female Receptionist",
+        "Non Voice - Fresher Hiring - Mapping",
+        "Inside Sales Specialist",
+        "HR Recruitment",
+        "Content Moderator- Gujarati / Tamil / Bengali",
+        "Marketing Technology Specialist",
+        "Walk-in || Investment Market Advisor(telecaller)",
+        "Hiring For  Content  Review NON-VOICE Process//HYD//TAMIL+ Gujarati",
+        "Hr Recruitment || Upto 15K - 20K || Fresher & Exp || HYD",
+        "International  VOICE Process || Health Care || Fresher - 15 K IN HAND",
+        "International non voice process || 3.4 LPA || Bengali,gujarati,tamil",
+        "Documentation Executive",
+        "Hiring Fresh MBA Graduates (Finance/Operations) - Hyderabad",
+        "HR Recruiter || Day Shift || UPTO 20k TH || Incentives UPTO 10k",
+        "Wanted Staff Nurse,GNM,ANM,Female nurse,Male Nurse For Medical Coding",
+        "Draughtsman",
+        "Telecaller"
+      ],
+      "fingerprint": "d067805a8547a3a08c823b4a9f414ee9e59d5ae880062521d3852ab70051dbb1"
     }
   ],
   "processedJobIds": [
@@ -2301,11 +2350,31 @@
     "191126031078",
     "191126030982",
     "191126030778",
-    "191126029539"
+    "191126029539",
+    "191126029349",
+    "191126028041",
+    "191126027574",
+    "191126027060",
+    "191126026849",
+    "191126024452",
+    "191126024107",
+    "191126023988",
+    "191126022175",
+    "191126022057",
+    "191126021941",
+    "191126021831",
+    "191126018015",
+    "191126017817",
+    "191126016773",
+    "191126016586",
+    "191126016179",
+    "191126015088",
+    "191126014934",
+    "191126014179"
   ],
-  "totalUniqueJobs": 678,
-  "lastSuccessfulAt": "2026-11-29T09:46:55.851Z",
+  "totalUniqueJobs": 698,
+  "lastSuccessfulAt": "2026-11-29T09:47:07.782Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-34?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-35?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
