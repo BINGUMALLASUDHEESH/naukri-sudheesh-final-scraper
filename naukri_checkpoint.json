@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 90,
-  "lastPageFingerprint": "260bd0f53a4db437f58f26e3a27c0364b4fd57f061d10581d8ba0b41ae7c9b08",
+  "lastProcessedPage": 91,
+  "lastPageFingerprint": "7925db615b13ec3feb872eaa85ae503868f392c25641b63446dc678329561a15",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4341,6 +4341,55 @@
         "Software Engineer"
       ],
       "fingerprint": "260bd0f53a4db437f58f26e3a27c0364b4fd57f061d10581d8ba0b41ae7c9b08"
+    },
+    {
+      "pageNumber": 91,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-91?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "030921500056",
+        "030826502923",
+        "030826501448",
+        "030615502236",
+        "030226501749",
+        "030226501521",
+        "030123500866",
+        "030120500886",
+        "021225504190",
+        "021126503128",
+        "021126012565",
+        "021126003815",
+        "021126003106",
+        "020926009744",
+        "020724502202",
+        "020626501219",
+        "020625502607",
+        "020426508231",
+        "011225503473",
+        "011126003890"
+      ],
+      "jobTitles": [
+        "SEO Analyst / Digital Marketing Executive",
+        "GIS Engineering Intern",
+        "Commis (Hot Kitchen Commis)",
+        "Tele Marketing Executive",
+        "Customer Retention Associate",
+        "Education Counselor",
+        "Execution Engineer",
+        "HR Executive",
+        "Executive - Sales",
+        "Content & Social Media Executive",
+        "Business Development Executive (Female)",
+        "Freshers, Sal 18k To 30k net - US Voice Process",
+        "Technical Support/ Customer Support , sal up To 4.5 lpa",
+        "Gold Loan Officer",
+        "Fresh Qualified CA",
+        "Senior Executive - Admin",
+        "Ayurveda Physician",
+        "HR Recruiter",
+        "Engineering Internship - Civil / Mechanical / Electrical",
+        "Customer Support Executive"
+      ],
+      "fingerprint": "7925db615b13ec3feb872eaa85ae503868f392c25641b63446dc678329561a15"
     }
   ],
   "processedJobIds": [
@@ -6140,11 +6189,31 @@
     "040225509988",
     "031225500543",
     "031024502989",
-    "030926500260"
+    "030926500260",
+    "030921500056",
+    "030826502923",
+    "030826501448",
+    "030615502236",
+    "030226501749",
+    "030226501521",
+    "030123500866",
+    "030120500886",
+    "021225504190",
+    "021126503128",
+    "021126012565",
+    "021126003815",
+    "021126003106",
+    "020926009744",
+    "020724502202",
+    "020626501219",
+    "020625502607",
+    "020426508231",
+    "011225503473",
+    "011126003890"
   ],
-  "totalUniqueJobs": 1797,
-  "lastSuccessfulAt": "2026-11-29T10:00:46.366Z",
+  "totalUniqueJobs": 1817,
+  "lastSuccessfulAt": "2026-11-29T10:00:58.939Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-91?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
