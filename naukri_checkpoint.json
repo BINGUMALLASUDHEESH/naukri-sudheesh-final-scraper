@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 85,
-  "lastPageFingerprint": "ef30cfda5f8ad622e7abc22d5563fa578f6aec6e34a1f2e61c3207d99a717c82",
+  "lastProcessedPage": 86,
+  "lastPageFingerprint": "c7d991ac2c637ec176f13c0bc3a623c3d4aad396c6b1c7c83e9d75bb5aa3e384",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4097,6 +4097,55 @@
         "GIS/LiDAR Executives"
       ],
       "fingerprint": "ef30cfda5f8ad622e7abc22d5563fa578f6aec6e34a1f2e61c3207d99a717c82"
+    },
+    {
+      "pageNumber": 86,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-86?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "120224500008",
+        "111224501877",
+        "111126027724",
+        "111126017866",
+        "111126015723",
+        "111126011652",
+        "111126011628",
+        "111126011592",
+        "111125503164",
+        "110917500637",
+        "110724502415",
+        "110626504567",
+        "110626504566",
+        "110626504562",
+        "110626503963",
+        "110526503782",
+        "110526503457",
+        "110417501104",
+        "110326502677",
+        "110325506665"
+      ],
+      "jobTitles": [
+        "GIS/LiDAR Executives",
+        "Content Creator",
+        "Tax Consultant",
+        "Production Trainee-Diploma Engineer or BSc Graduate",
+        "Application Support",
+        "IT Fresher",
+        "Web Developer",
+        "BPO Tamil, Kannada, Tamil, Malayalam, Hindi voice Process",
+        "Controllers - CA Freshers",
+        "HR & Admin Executive-Freshers",
+        "Article Assistant",
+        "Fresher - Front End Developer",
+        "Front End Developer-Fresher",
+        "Fresher - Software Development Engineer",
+        "Associate Professional - Product Management",
+        "Software Developer-Fresher",
+        "Business Development Associate",
+        "Finance Freshers",
+        "Field Sales Executive",
+        "CPA- Certified Public Accountant"
+      ],
+      "fingerprint": "c7d991ac2c637ec176f13c0bc3a623c3d4aad396c6b1c7c83e9d75bb5aa3e384"
     }
   ],
   "processedJobIds": [
@@ -5796,11 +5845,31 @@
     "120724501159",
     "120717500904",
     "120624500378",
-    "120224501886"
+    "120224501886",
+    "120224500008",
+    "111224501877",
+    "111126027724",
+    "111126017866",
+    "111126015723",
+    "111126011652",
+    "111126011628",
+    "111126011592",
+    "111125503164",
+    "110917500637",
+    "110724502415",
+    "110626504567",
+    "110626504566",
+    "110626504562",
+    "110626503963",
+    "110526503782",
+    "110526503457",
+    "110417501104",
+    "110326502677",
+    "110325506665"
   ],
-  "totalUniqueJobs": 1697,
-  "lastSuccessfulAt": "2026-11-29T09:59:42.606Z",
+  "totalUniqueJobs": 1717,
+  "lastSuccessfulAt": "2026-11-29T09:59:55.313Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-85?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-86?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
