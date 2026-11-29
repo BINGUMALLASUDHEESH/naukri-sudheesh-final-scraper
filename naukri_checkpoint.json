@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 55,
-  "lastPageFingerprint": "97e4f4a2328a470edaa036145d1bf4e4f03ea3bb6874bd56898d5e9c9377419a",
+  "lastProcessedPage": 56,
+  "lastPageFingerprint": "cae22b1983367cb6b09733eac0f989dcd4ab6a7aefac2c32f8209519d9f326cb",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2642,6 +2642,55 @@
         "Senior Academic Counsellor"
       ],
       "fingerprint": "97e4f4a2328a470edaa036145d1bf4e4f03ea3bb6874bd56898d5e9c9377419a"
+    },
+    {
+      "pageNumber": 56,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-56?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "181126006679",
+        "180925022455",
+        "171126029517",
+        "171126029012",
+        "171126020911",
+        "171126016161",
+        "171126015386",
+        "171126013984",
+        "171026014394",
+        "170926504360",
+        "170926503449",
+        "170926502366",
+        "170926501585",
+        "170826029844",
+        "161126009619",
+        "161126007432",
+        "161126004698",
+        "161126002211",
+        "161126001169",
+        "161026504594"
+      ],
+      "jobTitles": [
+        "Work From Home / Remote / Fresher / Whatsapp Chat Process / WFH",
+        "Online Teacher - Part Time (Immediate Joining)",
+        "Pharmacist - Freshers & Expereinced ( B Pharmacy & M Pharmacy )",
+        "Voice Process | Freshers |UG/G| 16K TH | 5 Days| 2Way  Cab | Ghatkesar",
+        "BULK Hiring For BPO / NON IT - Chennai/Hyderabad",
+        "Tele caller -Telugu( Fresher)",
+        "IT Recruitment Intern",
+        "Customer Support- English + Hindi-Domestic BPO",
+        "Digital Marketing Executive",
+        "Project Management Trainee - Business Analysis",
+        "Technology Research & Development Professional",
+        "Project Management Trainee - Business Analysis & Product Support",
+        "Scientific Marketing Professional",
+        "Appeal Writer - DRG Coding",
+        "Bulk Hiring For BPO Voice process/Freshers-Chennai,Hyderabad",
+        "Desktop Support Engineer-Ananthapur",
+        "bpo voice process and customer support -Hyderabad,chennai,bangalore",
+        "Customer Support Executive",
+        "Work From Home | Whatsapp Chat Support | Remote | Back Office| Fresher",
+        "METAL FABRICATION HELPER"
+      ],
+      "fingerprint": "cae22b1983367cb6b09733eac0f989dcd4ab6a7aefac2c32f8209519d9f326cb"
     }
   ],
   "processedJobIds": [
@@ -3742,11 +3791,31 @@
     "181126036458",
     "181126036094",
     "181126026229",
-    "181126013863"
+    "181126013863",
+    "181126006679",
+    "180925022455",
+    "171126029517",
+    "171126029012",
+    "171126020911",
+    "171126016161",
+    "171126015386",
+    "171126013984",
+    "171026014394",
+    "170926504360",
+    "170926503449",
+    "170926502366",
+    "170926501585",
+    "170826029844",
+    "161126009619",
+    "161126007432",
+    "161126004698",
+    "161126002211",
+    "161126001169",
+    "161026504594"
   ],
-  "totalUniqueJobs": 1098,
-  "lastSuccessfulAt": "2026-11-29T09:51:12.394Z",
+  "totalUniqueJobs": 1118,
+  "lastSuccessfulAt": "2026-11-29T09:51:24.594Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-55?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-56?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
