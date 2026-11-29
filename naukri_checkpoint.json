@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 95,
-  "lastPageFingerprint": "21d677e91730f1060fbcf7ca39ced969fd766c8ebd31db6b791c27133b37a6f4",
+  "lastProcessedPage": 96,
+  "lastPageFingerprint": "a7b5fdb04a2a06683b3c68214f4f13ac26b5c33042817ccb81462ef649ecafa6",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4583,6 +4583,55 @@
         "Hindi Voice Process - Undergraduate or graduate"
       ],
       "fingerprint": "21d677e91730f1060fbcf7ca39ced969fd766c8ebd31db6b791c27133b37a6f4"
+    },
+    {
+      "pageNumber": 96,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-96?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "101126009327",
+        "100726014073",
+        "091126005034",
+        "091126002240",
+        "090924916035",
+        "081126002243",
+        "080726013444",
+        "071126009304",
+        "071126008642",
+        "071126006567",
+        "071126005941",
+        "071026016100",
+        "070726003099",
+        "070723006396",
+        "061126024469",
+        "061126008098",
+        "061124015675",
+        "061025003744",
+        "060826017554",
+        "051126035687"
+      ],
+      "jobTitles": [
+        "Accounts Interns",
+        "Domestic BPO Executive | Voice Process | Freshers Welcome-Hyderabad",
+        "International Voice Process | Fresher | 2 Way Cab | 5days, HiTech City",
+        "Telecalling / Sales Executive - Chennai, Hyderabad",
+        "Apply Now- Business Associate Role- Immediate Requirement",
+        "Tele caller - telugu(Fresher)",
+        "Spot selection For Domestic voice process-Freshers Welcome- 2 Way cab",
+        "Sales & Marketing (Marketing/Sales/Client Servicing) Fresher's Apply!",
+        "Walk-In Any Fresher's/Expr-MIS Executive/Reporting/Data Analyst",
+        "Customer Support Executive-Voice Process-English -Hindi",
+        "Strategic Business Development Opportunity-Fresher's Welcome",
+        "Urgent Hiring -Domestic BPO- Customer Support- English + Hindi.",
+        "Urgent Hiring For Tamil voice process - Indore - Virtual interview",
+        "Customer Support Executive- Hindi Required- Domestic BPO",
+        "Walk-In Drive For Hindi Voice Process",
+        "Whatsapp Chat Fresher/Work From Home / Non Voice Support/Remote / WFH",
+        "Fresh Jobs IN Hyderabad!! Hurry UP APPLY NOW!!",
+        "Hiring Freshers & Experience- Hindi-English - Customer Support",
+        "Freshers - QA / QC / PV - Pharma",
+        "Mega Walk-in For Kannada & Hindi Voice Process"
+      ],
+      "fingerprint": "a7b5fdb04a2a06683b3c68214f4f13ac26b5c33042817ccb81462ef649ecafa6"
     }
   ],
   "processedJobIds": [
@@ -6481,11 +6530,31 @@
     "110826014269",
     "110123005111",
     "101126011616",
-    "101126010898"
+    "101126010898",
+    "101126009327",
+    "100726014073",
+    "091126005034",
+    "091126002240",
+    "090924916035",
+    "081126002243",
+    "080726013444",
+    "071126009304",
+    "071126008642",
+    "071126006567",
+    "071126005941",
+    "071026016100",
+    "070726003099",
+    "070723006396",
+    "061126024469",
+    "061126008098",
+    "061124015675",
+    "061025003744",
+    "060826017554",
+    "051126035687"
   ],
-  "totalUniqueJobs": 1896,
-  "lastSuccessfulAt": "2026-11-29T10:01:50.275Z",
+  "totalUniqueJobs": 1916,
+  "lastSuccessfulAt": "2026-11-29T10:02:02.941Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-95?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-96?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
