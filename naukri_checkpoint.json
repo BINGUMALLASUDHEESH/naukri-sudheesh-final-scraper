@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 91,
-  "lastPageFingerprint": "7925db615b13ec3feb872eaa85ae503868f392c25641b63446dc678329561a15",
+  "lastProcessedPage": 92,
+  "lastPageFingerprint": "8b6365e1cd8e1aece09294343430b52c18b1ae756db1d4f4d6ea517f9e981817",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4390,6 +4390,55 @@
         "Customer Support Executive"
       ],
       "fingerprint": "7925db615b13ec3feb872eaa85ae503868f392c25641b63446dc678329561a15"
+    },
+    {
+      "pageNumber": 92,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-92?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "011126003501",
+        "011124500271",
+        "010825505470",
+        "010526502846",
+        "010526502840",
+        "010526501129",
+        "010526501104",
+        "010526501097",
+        "010526501096",
+        "010517500611",
+        "010426500122",
+        "010425500418",
+        "060926003081",
+        "311026014987",
+        "301026037170",
+        "301026029431",
+        "301026017981",
+        "301026017955",
+        "301026016347",
+        "301026012091"
+      ],
+      "jobTitles": [
+        "Business Operations Associate",
+        "Admission Counselor",
+        "Apprentice",
+        "HR Recruiter",
+        "HR Recruiter -Fresher",
+        "Front End Developer-Fresher",
+        "Java Developer-Fresher",
+        "Software Trainee",
+        "Software Developer-Fresher",
+        "Web designers",
+        "Sales Associate",
+        "Inside Sales Executive",
+        "Pharma Fresher",
+        "Opening- Chat Support Executive-international Process MNC - Ahmedabad",
+        "Telecaller - Telugu Hyderabad",
+        "B2B Field sales executive",
+        "Customer Support - Semivoice & Voice Process / Domestic BPO",
+        "Huge Opening For Freshers - Immediate Joiners",
+        "Relationship Manager -Bancassurance | Yes Bank | Freshers Only | 3.5 L",
+        "Fresher"
+      ],
+      "fingerprint": "8b6365e1cd8e1aece09294343430b52c18b1ae756db1d4f4d6ea517f9e981817"
     }
   ],
   "processedJobIds": [
@@ -6209,11 +6258,31 @@
     "020625502607",
     "020426508231",
     "011225503473",
-    "011126003890"
+    "011126003890",
+    "011126003501",
+    "011124500271",
+    "010825505470",
+    "010526502846",
+    "010526502840",
+    "010526501129",
+    "010526501104",
+    "010526501097",
+    "010526501096",
+    "010517500611",
+    "010426500122",
+    "010425500418",
+    "060926003081",
+    "311026014987",
+    "301026037170",
+    "301026029431",
+    "301026017981",
+    "301026017955",
+    "301026016347",
+    "301026012091"
   ],
-  "totalUniqueJobs": 1817,
-  "lastSuccessfulAt": "2026-11-29T10:00:58.939Z",
+  "totalUniqueJobs": 1837,
+  "lastSuccessfulAt": "2026-11-29T10:01:11.506Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-91?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-92?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
