@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 18,
-  "lastPageFingerprint": "b47166928affdcd00e6d6b21f9914854d58899234805999ce69f555c77bd433d",
+  "lastProcessedPage": 19,
+  "lastPageFingerprint": "54e88e58a0287b08f167c2ff5f06ebb15fda051e2bd4c63ea462ffc1f0faeb5a",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -854,6 +854,55 @@
         "International non voice// semi voice"
       ],
       "fingerprint": "b47166928affdcd00e6d6b21f9914854d58899234805999ce69f555c77bd433d"
+    },
+    {
+      "pageNumber": 19,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "251126015882",
+        "251126014546",
+        "251126014351",
+        "251126013626",
+        "251126013384",
+        "251126012889",
+        "251126012015",
+        "251126011975",
+        "251126011927",
+        "251126011730",
+        "251126011621",
+        "251126011587",
+        "251126011063",
+        "251126009716",
+        "251126000043",
+        "241126030156",
+        "241126029106",
+        "241126028068",
+        "241126027909",
+        "241126027863"
+      ],
+      "jobTitles": [
+        "Business Development Associate(BDA) - MBA Marketing",
+        "Female HR Recruiters | Freshers/Experienced | Hyderabad | upto 20K",
+        "Hiring For international Voice and Non Voice",
+        "Collection Executive",
+        "Field Sales Executive  EV Commercial Vehicle",
+        "Technical Service Engineer",
+        "HR Recruiter | Female Candidates | DAY SHIFT",
+        "Production Associate(male)",
+        "Business Development Executive",
+        "EV Vehicle Sales",
+        "Fresher / Graduate / Customer Support Chat / Voice / International BPO",
+        "Hiring Freshers/ BCom/ B.Sc/ MBA/ MSc/ Chennai/ Immediate",
+        "Hiring Freshers # International Non-Voice Process , Google # MNCs",
+        "Jobs For Bsc Nursing, Msc Nursing, GNM, DGNM & ANM  For Medical Coding",
+        "Walk-in || Fresher Graduate",
+        "Customer Support Executive",
+        "Bench Sales Recruiter",
+        "Walk-in || Mega Walkin Drive For International Chat Blended Voice Process  | HYD",
+        "Sales Executive- EV Commercial Vehicle",
+        "Medical Representative - Dermatology Cosmetics"
+      ],
+      "fingerprint": "54e88e58a0287b08f167c2ff5f06ebb15fda051e2bd4c63ea462ffc1f0faeb5a"
     }
   ],
   "processedJobIds": [
@@ -1216,11 +1265,31 @@
     "251126023655",
     "251126022763",
     "251126021739",
-    "251126016196"
+    "251126016196",
+    "251126015882",
+    "251126014546",
+    "251126014351",
+    "251126013626",
+    "251126013384",
+    "251126012889",
+    "251126012015",
+    "251126011975",
+    "251126011927",
+    "251126011730",
+    "251126011621",
+    "251126011587",
+    "251126011063",
+    "251126009716",
+    "251126000043",
+    "241126030156",
+    "241126029106",
+    "241126028068",
+    "241126027909",
+    "241126027863"
   ],
-  "totalUniqueJobs": 360,
-  "lastSuccessfulAt": "2026-11-29T09:43:38.337Z",
+  "totalUniqueJobs": 380,
+  "lastSuccessfulAt": "2026-11-29T09:43:50.947Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
