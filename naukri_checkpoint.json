@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 67,
-  "lastPageFingerprint": "89bf2f9c75b1e41f8c4690b6bef7efabb84cf158c2afc089c2ae7d6b2c9c709c",
+  "lastProcessedPage": 68,
+  "lastPageFingerprint": "d89bef3ededae3976cde02121f09841bcbefadb955db5c82be7a8e103c2234ce",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3221,6 +3221,55 @@
         "Video Editor"
       ],
       "fingerprint": "89bf2f9c75b1e41f8c4690b6bef7efabb84cf158c2afc089c2ae7d6b2c9c709c"
+    },
+    {
+      "pageNumber": 68,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-68?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "071126006795",
+        "071126006753",
+        "071126006122",
+        "071026502761",
+        "071026050086",
+        "071026048936",
+        "071026048556",
+        "071026039701",
+        "071026036668",
+        "071026028008",
+        "071026019060",
+        "070926503603",
+        "070926500476",
+        "070126009152",
+        "070126008794",
+        "061126501009",
+        "061126024761",
+        "061126024623",
+        "061126023719",
+        "061126021382"
+      ],
+      "jobTitles": [
+        "Growth Intern",
+        "NON-IT Recruiter || Day Shift || UPTO 20k TH || Incentives UPTO 10k",
+        "Opening For Lifescience & Paramedical Grad For Medical Coding Jobs",
+        "Graphic Designer Trainee",
+        "Cctv Operator",
+        "Sales Executive -NP",
+        "Client Advisor - Freshers VM",
+        "Junior Digital Marketing Executive",
+        "Mapping Process Freshers & Experience MNCs",
+        "Walk-in || Hiring For TAMIL Voice Process",
+        "Home Care Nurse",
+        "Business Development Executive (U.S.A Market)",
+        "Junior Software Developer - Dotnet Core / C#",
+        "Google Ads Intern (PPC)",
+        "SEO / SMM Internship",
+        "Junior Data Analytics Engineer",
+        "Swiggy process is hiring Customer Support Executive.",
+        "Customer Support - International Non Voice Process (Hybrid)",
+        "International Non-Voice Process (Hybrid)",
+        "Program Registration Expert"
+      ],
+      "fingerprint": "d89bef3ededae3976cde02121f09841bcbefadb955db5c82be7a8e103c2234ce"
     }
   ],
   "processedJobIds": [
@@ -4560,11 +4609,31 @@
     "071126008819",
     "071126008690",
     "071126007195",
-    "071126006901"
+    "071126006901",
+    "071126006795",
+    "071126006753",
+    "071126006122",
+    "071026502761",
+    "071026050086",
+    "071026048936",
+    "071026048556",
+    "071026039701",
+    "071026036668",
+    "071026028008",
+    "071026019060",
+    "070926503603",
+    "070926500476",
+    "070126009152",
+    "070126008794",
+    "061126501009",
+    "061126024761",
+    "061126024623",
+    "061126023719",
+    "061126021382"
   ],
-  "totalUniqueJobs": 1337,
-  "lastSuccessfulAt": "2026-11-29T09:55:55.916Z",
+  "totalUniqueJobs": 1357,
+  "lastSuccessfulAt": "2026-11-29T09:56:09.616Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-67?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-68?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
