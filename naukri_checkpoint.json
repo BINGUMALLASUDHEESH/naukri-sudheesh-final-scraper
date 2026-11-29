@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 4,
-  "lastPageFingerprint": "5d5cfc495b1b8016d8b3abf3b51c3872b3e5382ab52acc86d0ac82ddadb91a86",
+  "lastProcessedPage": 5,
+  "lastPageFingerprint": "6266ee7e35931e5e7cd1db66354bf836fc2917d1694c0fc02edc50eaf001d6ab",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -198,6 +198,50 @@
         "Engineering Fresher"
       ],
       "fingerprint": "5d5cfc495b1b8016d8b3abf3b51c3872b3e5382ab52acc86d0ac82ddadb91a86"
+    },
+    {
+      "pageNumber": 5,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-5?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126953917",
+        "271126953912",
+        "271126953853",
+        "271126953815",
+        "271126953793",
+        "271126953754",
+        "271126953710",
+        "271126953653",
+        "271126938552",
+        "271126934466",
+        "271126934386",
+        "271126934329",
+        "271126934305",
+        "271126934179",
+        "271126934126",
+        "271126933439",
+        "271126933298",
+        "271126933121",
+        "271126933035",
+        "271126932773"
+      ],
+      "jobTitles": [
+        "D. Pharm Fresher - Pharmacist",
+        "Commerce Fresher 2026 batch",
+        "Commerce Fresher",
+        "Back Office Executive",
+        "Data Entry Operator",
+        "B.Pharm / M.Pharm Fresher | Leading Healthcare Co.",
+        "Any Fresher",
+        "Back Office Executive | Leading Digital Marketing Co.",
+        "Collection Executive",
+        "Sales Executive",
+        "International Sales Executive",
+        "International Sales Coordinator",
+        "Tele Caller-Female",
+        "Customer Support Executive",
+        "International Voice Process Executive"
+      ],
+      "fingerprint": "6266ee7e35931e5e7cd1db66354bf836fc2917d1694c0fc02edc50eaf001d6ab"
     }
   ],
   "processedJobIds": [
@@ -280,11 +324,31 @@
     "271126954037",
     "271126954005",
     "271126953974",
-    "271126953936"
+    "271126953936",
+    "271126953917",
+    "271126953912",
+    "271126953853",
+    "271126953815",
+    "271126953793",
+    "271126953754",
+    "271126953710",
+    "271126953653",
+    "271126938552",
+    "271126934466",
+    "271126934386",
+    "271126934329",
+    "271126934305",
+    "271126934179",
+    "271126934126",
+    "271126933439",
+    "271126933298",
+    "271126933121",
+    "271126933035",
+    "271126932773"
   ],
-  "totalUniqueJobs": 80,
-  "lastSuccessfulAt": "2026-11-29T09:40:50.768Z",
+  "totalUniqueJobs": 100,
+  "lastSuccessfulAt": "2026-11-29T09:41:02.823Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-5?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
