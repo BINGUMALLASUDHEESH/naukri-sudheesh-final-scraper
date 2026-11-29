@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 63,
-  "lastPageFingerprint": "ba2b40d00d1d78441131a561f2061b3a00eba554d711e204483f7f299cd8010f",
+  "lastProcessedPage": 64,
+  "lastPageFingerprint": "a0c9af64f05570897dfda388258b4a5b2059dd89cef4e22c52d9fa6a1a1ad327",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3028,6 +3028,53 @@
         "Retail Sales Executive"
       ],
       "fingerprint": "ba2b40d00d1d78441131a561f2061b3a00eba554d711e204483f7f299cd8010f"
+    },
+    {
+      "pageNumber": 64,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-64?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "111126005446",
+        "111126000014",
+        "110926008116",
+        "110826507616",
+        "110826014331",
+        "101126015865",
+        "101126015828",
+        "101126015138",
+        "101126014893",
+        "101126014048",
+        "101126013792",
+        "101126013784",
+        "101126013723",
+        "101126013637",
+        "101126013596",
+        "101126013284",
+        "101126013201",
+        "101126012730",
+        "101126012524",
+        "101126012251"
+      ],
+      "jobTitles": [
+        "Associate HR Generalist",
+        "Customer Service Executive",
+        "Urgent Hiring - Tamil Voice Process | Customer Support | Indore",
+        "Resource Mobilization Executive (Face-to-Face Fundraising)",
+        "Bulk Hiring-Freshers & Experience- Domestic BPO- Customer Support",
+        "Tax Associate",
+        "Ad Operations",
+        "Hiring International Voice Chat & Blended Process | Hyderabad",
+        "Business Development Executive",
+        "Hiring For Technical support - International voice Executive",
+        "Software Engineer",
+        "International Customers service",
+        "Software Engineer Freshers MBA/MCA",
+        "Zomato Process hiring Customer Service Executive.",
+        "Amazon US Process hiring Customer Service Executive.",
+        "Hdfc Sales hiring Home Loan Officer / Mortgage loan.",
+        "Site Sales Executive",
+        "International Voice Process // customer support associate"
+      ],
+      "fingerprint": "a0c9af64f05570897dfda388258b4a5b2059dd89cef4e22c52d9fa6a1a1ad327"
     }
   ],
   "processedJobIds": [
@@ -4287,11 +4334,31 @@
     "111126008416",
     "111126008243",
     "111126006440",
-    "111126005703"
+    "111126005703",
+    "111126005446",
+    "111126000014",
+    "110926008116",
+    "110826507616",
+    "110826014331",
+    "101126015865",
+    "101126015828",
+    "101126015138",
+    "101126014893",
+    "101126014048",
+    "101126013792",
+    "101126013784",
+    "101126013723",
+    "101126013637",
+    "101126013596",
+    "101126013284",
+    "101126013201",
+    "101126012730",
+    "101126012524",
+    "101126012251"
   ],
-  "totalUniqueJobs": 1257,
-  "lastSuccessfulAt": "2026-11-29T09:55:06.338Z",
+  "totalUniqueJobs": 1277,
+  "lastSuccessfulAt": "2026-11-29T09:55:18.224Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-63?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-64?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
