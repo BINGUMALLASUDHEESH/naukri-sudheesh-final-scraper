@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 52,
-  "lastPageFingerprint": "bf140fe569ba4aeb0774e4b6e6d8596a95b2c5a3b111294c75f7aa3f20ff423f",
+  "lastProcessedPage": 53,
+  "lastPageFingerprint": "9895114fb7cff48930c8c72a6903a1de818c7a560e0f8675b8f6ab66773a7245",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2496,6 +2496,55 @@
         "Solar Technician"
       ],
       "fingerprint": "bf140fe569ba4aeb0774e4b6e6d8596a95b2c5a3b111294c75f7aa3f20ff423f"
+    },
+    {
+      "pageNumber": 53,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-53?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261026501919",
+        "261026029366",
+        "261026010669",
+        "260925016323",
+        "260826502312",
+        "260826500607",
+        "260826009733",
+        "260826009464",
+        "260626004561",
+        "260625015393",
+        "250926501640",
+        "250926501261",
+        "250826012142",
+        "241026004845",
+        "241025021656",
+        "240726505750",
+        "240626502790",
+        "240626008887",
+        "240323004147",
+        "231026503889"
+      ],
+      "jobTitles": [
+        "Sales Trainee/Officer",
+        "Process Executive",
+        "Maths And Science Teacher",
+        "Technical Recruiter (Work from Office) -26 or 25 Passout Freshers Only",
+        "Motion/Video Graphics & Graphic Designer",
+        "Fellow - Gaming, SportsTech & MediaTech (GSM)",
+        "Customer Support Voice Process -English and Hindi -Bulk Hiring.",
+        "B2B TeleSales",
+        "5 Days working - Domestic Voice Process | Pocharam -2 Way cab",
+        "N.Field Sales Executive",
+        "Intern",
+        "Robotics Prototyping Intern",
+        "Walk-in || Freshe/Exp Hiring | Non Voice Process | UpTo 5 LPA",
+        "Us IT Bench Sales Recruiter",
+        "Sales Development Representative",
+        "Tele counsellor",
+        "Software Development Engineer 1 (SDE-1)",
+        "Opportunity For Freshers - Lead Specialist GES Q2C Order Management",
+        "Domestic BPO- English + Hindi - Customer service- Voice Process",
+        "R & D Project Management Trainee"
+      ],
+      "fingerprint": "9895114fb7cff48930c8c72a6903a1de818c7a560e0f8675b8f6ab66773a7245"
     }
   ],
   "processedJobIds": [
@@ -3536,11 +3585,31 @@
     "271026018106",
     "270526023509",
     "261225015177",
-    "261026501957"
+    "261026501957",
+    "261026501919",
+    "261026029366",
+    "261026010669",
+    "260925016323",
+    "260826502312",
+    "260826500607",
+    "260826009733",
+    "260826009464",
+    "260626004561",
+    "260625015393",
+    "250926501640",
+    "250926501261",
+    "250826012142",
+    "241026004845",
+    "241025021656",
+    "240726505750",
+    "240626502790",
+    "240626008887",
+    "240323004147",
+    "231026503889"
   ],
-  "totalUniqueJobs": 1038,
-  "lastSuccessfulAt": "2026-11-29T09:50:34.828Z",
+  "totalUniqueJobs": 1058,
+  "lastSuccessfulAt": "2026-11-29T09:50:47.873Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-52?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-53?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
