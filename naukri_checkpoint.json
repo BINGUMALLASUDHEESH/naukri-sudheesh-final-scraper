@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 53,
-  "lastPageFingerprint": "9895114fb7cff48930c8c72a6903a1de818c7a560e0f8675b8f6ab66773a7245",
+  "lastProcessedPage": 54,
+  "lastPageFingerprint": "905343b283f79ff0b94b568026ee9dc3283b5fa1d72aae5260d3a0a96cfbc503",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2545,6 +2545,55 @@
         "R & D Project Management Trainee"
       ],
       "fingerprint": "9895114fb7cff48930c8c72a6903a1de818c7a560e0f8675b8f6ab66773a7245"
+    },
+    {
+      "pageNumber": 54,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-54?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231026502510",
+        "231026500914",
+        "231026026039",
+        "230926501506",
+        "230926013331",
+        "230626506926",
+        "230626504101",
+        "221026028609",
+        "221026027326",
+        "221026018135",
+        "220126041973",
+        "211126016147",
+        "211126016038",
+        "211126013406",
+        "211126010503",
+        "211126009870",
+        "211026015576",
+        "211026014334",
+        "210726500406",
+        "201126026729"
+      ],
+      "jobTitles": [
+        "Field Service Engineer",
+        "R & D Technology Transfer Trainee",
+        "F&B Trainee",
+        "Intern Optometrist - Clinical Research",
+        "Mega Hiring!!!! | International Voice Process executive",
+        "Dotnet Developer",
+        "Junior Scientist Peptide binding assays",
+        "Associate - Food & Beverage ( Freshers Can Apply ) Hyderabad & Vizag",
+        "Junior Commis Chef Require To Work in Hyderabad and Vizag location",
+        "Walk-in || Customer Care Executive",
+        "Jr. US IT Recruiter",
+        "Kannada voice Process  - Hitech city -only graduate",
+        "Hindi Voice Process ( Freshers & Experienced )",
+        "Recruiter Intern",
+        "Talent Acquisition Intern",
+        "Walk-in Drive Fresher's/Exp Global MNCs For Accounts/Finance Executive",
+        "Multiple MNC Hiring Opportunities For Freshers | IT & Non-IT Roles |",
+        "Urgent Openings For Freshers Content Moderation Process",
+        "Occupational therapist",
+        "GRC - Fresher"
+      ],
+      "fingerprint": "905343b283f79ff0b94b568026ee9dc3283b5fa1d72aae5260d3a0a96cfbc503"
     }
   ],
   "processedJobIds": [
@@ -3605,11 +3654,31 @@
     "240626502790",
     "240626008887",
     "240323004147",
-    "231026503889"
+    "231026503889",
+    "231026502510",
+    "231026500914",
+    "231026026039",
+    "230926501506",
+    "230926013331",
+    "230626506926",
+    "230626504101",
+    "221026028609",
+    "221026027326",
+    "221026018135",
+    "220126041973",
+    "211126016147",
+    "211126016038",
+    "211126013406",
+    "211126010503",
+    "211126009870",
+    "211026015576",
+    "211026014334",
+    "210726500406",
+    "201126026729"
   ],
-  "totalUniqueJobs": 1058,
-  "lastSuccessfulAt": "2026-11-29T09:50:47.873Z",
+  "totalUniqueJobs": 1078,
+  "lastSuccessfulAt": "2026-11-29T09:51:00.167Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-53?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-54?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
