@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 75,
-  "lastPageFingerprint": "8f0c4b79fe9af910514b800deb742b59adcf01f5680fdb795d8723072eec58a0",
+  "lastProcessedPage": 76,
+  "lastPageFingerprint": "674961adef1605e86b25c559590650bab7ac594a1e1ed3a16767b82eaf20e982",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3609,6 +3609,54 @@
         "Fresher Clinical Research executive"
       ],
       "fingerprint": "8f0c4b79fe9af910514b800deb742b59adcf01f5680fdb795d8723072eec58a0"
+    },
+    {
+      "pageNumber": 76,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-76?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "301025506931",
+        "301025503077",
+        "300926030439",
+        "300926008325",
+        "300625500837",
+        "300616501160",
+        "291225018534",
+        "291026502086",
+        "291026036460",
+        "291026035907",
+        "291026034044",
+        "291026012107",
+        "291019500382",
+        "290926040534",
+        "290926029843",
+        "290825501982",
+        "290526502383",
+        "290526500708",
+        "290525504711",
+        "290324501005"
+      ],
+      "jobTitles": [
+        "Lab assistant(Fresher)",
+        "Interns / Freshers",
+        "Hiring Freshers For R2R role | Location- Hyderabad | F2F Interview",
+        "Marketing Executive",
+        "Chartered Accountants",
+        "Network Engineer L1 ( Trained Freshers )",
+        "Invigilator/Procter",
+        "Customer Service Executive",
+        "Customer Support Representative",
+        "Customer Support Executive",
+        "Urgent Requirement For Warehouse Department",
+        "iOS Development",
+        "International Voice Process | Foundever",
+        "International Voice Process Executive | Foundever",
+        "Script Writer Editor (Hindi Content)",
+        "Executive - Non Voice",
+        "Service engineer",
+        "Program Success Manager (Freshers)",
+        "Inside Sales Executives"
+      ],
+      "fingerprint": "674961adef1605e86b25c559590650bab7ac594a1e1ed3a16767b82eaf20e982"
     }
   ],
   "processedJobIds": [
@@ -5108,11 +5156,31 @@
     "301026016414",
     "301026014183",
     "301026008279",
-    "301025508050"
+    "301025508050",
+    "301025506931",
+    "301025503077",
+    "300926030439",
+    "300926008325",
+    "300625500837",
+    "300616501160",
+    "291225018534",
+    "291026502086",
+    "291026036460",
+    "291026035907",
+    "291026034044",
+    "291026012107",
+    "291019500382",
+    "290926040534",
+    "290926029843",
+    "290825501982",
+    "290526502383",
+    "290526500708",
+    "290525504711",
+    "290324501005"
   ],
-  "totalUniqueJobs": 1497,
-  "lastSuccessfulAt": "2026-11-29T09:57:36.083Z",
+  "totalUniqueJobs": 1517,
+  "lastSuccessfulAt": "2026-11-29T09:57:49.202Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-75?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-76?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
