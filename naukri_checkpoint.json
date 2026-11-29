@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 81,
-  "lastPageFingerprint": "c307a758c2219773cfd964df5efbdd8fcc0bc6363b0299991be08e848826cfb8",
+  "lastProcessedPage": 82,
+  "lastPageFingerprint": "79913e2167bfaec8d1ea47bf1b5c161ec769d5f45d96b06648bac7a2a731f850",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3901,6 +3901,55 @@
         "Intern: Software Engineering"
       ],
       "fingerprint": "c307a758c2219773cfd964df5efbdd8fcc0bc6363b0299991be08e848826cfb8"
+    },
+    {
+      "pageNumber": 82,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-82?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "210926028494",
+        "210926023954",
+        "210826501786",
+        "210625501434",
+        "210525505733",
+        "200826500697",
+        "200526504500",
+        "200524501951",
+        "200520500046",
+        "200325504601",
+        "200226505626",
+        "191225501824",
+        "191218500254",
+        "191218500253",
+        "191218500249",
+        "191217500602",
+        "191126032152",
+        "191126016794",
+        "191026019491",
+        "190826504790"
+      ],
+      "jobTitles": [
+        "Mechanical Engineer Fresher , Mechanical Engineer Trainee",
+        "Dealer / Field Sales Executive (Small Commercial Vehicles)",
+        "SITE ENGINEER - HVAC",
+        "Tele-caller",
+        "Business Development Associate Fleckor",
+        "Customer Support - Intern",
+        "Trainees (Bakery & Confectionary)",
+        "Canva Graphics Designer",
+        "Fresher",
+        "VLSI Trained Fresher",
+        "Technical Intern 6 -month summer internship",
+        "Customer Service Representative (Kukatpally)",
+        "PHP - Fresher",
+        "Dot NET - Fresher",
+        "Java Developer - Fresher",
+        "Software Engineer Freshers, Hyderabad",
+        "Mega Hiring- Tele sales Executive -Hindi & English",
+        "Tele Sales Executive || Malayalam",
+        "Data Analyst Fresher , Data Analytics",
+        "Business Development Officer"
+      ],
+      "fingerprint": "79913e2167bfaec8d1ea47bf1b5c161ec769d5f45d96b06648bac7a2a731f850"
     }
   ],
   "processedJobIds": [
@@ -5520,11 +5569,31 @@
     "211126009758",
     "211126008323",
     "211124503481",
-    "211118500010"
+    "211118500010",
+    "210926028494",
+    "210926023954",
+    "210826501786",
+    "210625501434",
+    "210525505733",
+    "200826500697",
+    "200526504500",
+    "200524501951",
+    "200520500046",
+    "200325504601",
+    "200226505626",
+    "191225501824",
+    "191218500254",
+    "191218500253",
+    "191218500249",
+    "191217500602",
+    "191126032152",
+    "191126016794",
+    "191026019491",
+    "190826504790"
   ],
-  "totalUniqueJobs": 1617,
-  "lastSuccessfulAt": "2026-11-29T09:58:52.236Z",
+  "totalUniqueJobs": 1637,
+  "lastSuccessfulAt": "2026-11-29T09:59:04.456Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-81?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-82?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
