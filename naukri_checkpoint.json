@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 33,
-  "lastPageFingerprint": "6ec59c20bf8f56ff5b7c7fd76dd49d6d9707bc779f13f3b2aae113b565223375",
+  "lastProcessedPage": 34,
+  "lastPageFingerprint": "664a8044db7b41cbbc692f642894c21070b43457f14a77e6f3ab7a5d2eb6ce20",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1573,6 +1573,54 @@
         "MNC BPO Hiring | Call now For quick interview. !!"
       ],
       "fingerprint": "6ec59c20bf8f56ff5b7c7fd76dd49d6d9707bc779f13f3b2aae113b565223375"
+    },
+    {
+      "pageNumber": 34,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-34?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "201126012614",
+        "201126012368",
+        "201126011879",
+        "201126011619",
+        "201126011030",
+        "201126010464",
+        "201126010111",
+        "200526025208",
+        "191126036701",
+        "191126036009",
+        "191126035479",
+        "191126034113",
+        "191126033488",
+        "191126032497",
+        "191126031937",
+        "191126031241",
+        "191126031078",
+        "191126030982",
+        "191126030778",
+        "191126029539"
+      ],
+      "jobTitles": [
+        "Hiring For American MNCs!! 45K",
+        "Accounts Executive (Fresher)",
+        "International voice process || Tamil & Gujarati || Freshers || 3.4 LPA",
+        "content moderation | Gujarati and Tamil | freshers | Hyderabad",
+        "Data Entry Operator",
+        "Fresher Technical Support ( Non Voice ) For MNC's Hiring",
+        "Online Interview For Kotak Mahindra Bank-Permanent Job",
+        "Sales Executive | US Shift",
+        "Business Development Executive",
+        "US Taxation Associate",
+        "Fresher - US IT Recruiter",
+        "Hiring For International Semi - Voice Process Executive",
+        "Credit Executive - Freshers",
+        "International Voice & Non Voice Process || Upto 6.5LPA ||",
+        "Apprenticeship Program | Production & Assembly | Ashok Leyland",
+        "Urgent Hiring  International BPO Domestic BPO HR Recruiters",
+        "Walk-in || Tele Sales Executive",
+        "International Non Voice || Fresher-3.2 LPA || Chat Support || CAB",
+        "Urgent Hiring || HR Recruiter (Female) || Day Shift || Early Logout ||"
+      ],
+      "fingerprint": "664a8044db7b41cbbc692f642894c21070b43457f14a77e6f3ab7a5d2eb6ce20"
     }
   ],
   "processedJobIds": [
@@ -2233,11 +2281,31 @@
     "201126014610",
     "201126013080",
     "201126012826",
-    "201126012720"
+    "201126012720",
+    "201126012614",
+    "201126012368",
+    "201126011879",
+    "201126011619",
+    "201126011030",
+    "201126010464",
+    "201126010111",
+    "200526025208",
+    "191126036701",
+    "191126036009",
+    "191126035479",
+    "191126034113",
+    "191126033488",
+    "191126032497",
+    "191126031937",
+    "191126031241",
+    "191126031078",
+    "191126030982",
+    "191126030778",
+    "191126029539"
   ],
-  "totalUniqueJobs": 658,
-  "lastSuccessfulAt": "2026-11-29T09:46:43.279Z",
+  "totalUniqueJobs": 678,
+  "lastSuccessfulAt": "2026-11-29T09:46:55.851Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-33?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-34?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
