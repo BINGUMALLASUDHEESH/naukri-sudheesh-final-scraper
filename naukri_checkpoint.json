@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 59,
-  "lastPageFingerprint": "e4d25418f5cb9513a736dbc5afe2f7b7cf3056ad95612ee803d2b83e2d9c9952",
+  "lastProcessedPage": 60,
+  "lastPageFingerprint": "4cb6f53d48adb552f98dab5a7baeb4f3ffbf5c2cb06289db83dbd0c5c133e043",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2838,6 +2838,52 @@
         "Hr recruiter || Day shifts || Upto 20 k in Hand"
       ],
       "fingerprint": "e4d25418f5cb9513a736dbc5afe2f7b7cf3056ad95612ee803d2b83e2d9c9952"
+    },
+    {
+      "pageNumber": 60,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-60?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "121126012817",
+        "121126011158",
+        "121126010294",
+        "121126010167",
+        "121126009782",
+        "121126008278",
+        "121126007867",
+        "121126007357",
+        "121126007250",
+        "121126007017",
+        "121126006994",
+        "121126004998",
+        "120926013712",
+        "111126923200",
+        "111126922632",
+        "111126921233",
+        "111126920192",
+        "111126504447",
+        "111126503715"
+      ],
+      "jobTitles": [
+        "Tax Consultant",
+        "Tax Analyst",
+        "RCM - AR (Associate, TL, Trainer) & Freshers - Upto 10 LPA",
+        "Office Assistant",
+        "International Voice Process Executive",
+        "Jobs For Bpharm, Mpharm, Pharmacist,DPharm,Pharm D For Medical Coding",
+        "Gujarati Language|| Customer Service|| GGN/HYD",
+        "Opening For BDS/MDS,BAMS,BHMS,BNYS,BSMS Grad For Medical Coding Jobs",
+        "Banking Chat process Hyderbad location salary 4.5lks",
+        "Patient Support Associate | Healthcare RCM (PE)",
+        "PE - Voice Senior AR Associate",
+        "Client Relationship Executive",
+        "Customer Support Executive | Gaming - Counter strike",
+        "IT Recruitment Intern",
+        "IT Recruiter Fresher",
+        "Contracts and Compliance Associate",
+        "Inside Sales Intern",
+        "Junior Interior Designer"
+      ],
+      "fingerprint": "4cb6f53d48adb552f98dab5a7baeb4f3ffbf5c2cb06289db83dbd0c5c133e043"
     }
   ],
   "processedJobIds": [
@@ -4018,11 +4064,30 @@
     "121126020545",
     "121126018447",
     "121126017201",
-    "121126016904"
+    "121126016904",
+    "121126012817",
+    "121126011158",
+    "121126010294",
+    "121126010167",
+    "121126009782",
+    "121126008278",
+    "121126007867",
+    "121126007357",
+    "121126007250",
+    "121126007017",
+    "121126006994",
+    "121126004998",
+    "120926013712",
+    "111126923200",
+    "111126922632",
+    "111126921233",
+    "111126920192",
+    "111126504447",
+    "111126503715"
   ],
-  "totalUniqueJobs": 1178,
-  "lastSuccessfulAt": "2026-11-30T04:09:16.607Z",
+  "totalUniqueJobs": 1197,
+  "lastSuccessfulAt": "2026-11-30T04:09:29.764Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-59?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-60?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
