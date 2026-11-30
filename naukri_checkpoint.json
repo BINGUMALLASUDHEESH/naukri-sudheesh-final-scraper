@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 2,
-  "lastPageFingerprint": "41f94bafc4326946b5d04f9115c0d8da50837156cdcbea577fb21e6cf17540f7",
+  "lastProcessedPage": 3,
+  "lastPageFingerprint": "16ebe9fff4956e7ce216b6b2e81612ea9da16aa70fb049be03cebb451b3550cd",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -100,6 +100,55 @@
         "Walk-in || Sales & Business Development"
       ],
       "fingerprint": "41f94bafc4326946b5d04f9115c0d8da50837156cdcbea577fb21e6cf17540f7"
+    },
+    {
+      "pageNumber": 3,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-3?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "281126011179",
+        "281126011152",
+        "281126010662",
+        "281126010632",
+        "281126010349",
+        "281126009826",
+        "281126009358",
+        "281126009310",
+        "281126008939",
+        "281126008790",
+        "281126008500",
+        "281126008272",
+        "281126008163",
+        "281126008114",
+        "281126000084",
+        "190925036356",
+        "121026004349",
+        "261126913348",
+        "261126501646",
+        "301126001539"
+      ],
+      "jobTitles": [
+        "Social Media Content Creator - Real Estate",
+        "International Voice Process | | Min 6 Months | CTC Upto 4LPA +Cab |",
+        "Human Resource Recruiter",
+        "Walk Interview - Fresh Civil Candidates For RMC Sales - Hyderabad",
+        "International Voice Process Executive",
+        "International VOICE& NON VOICE",
+        "Trainee or Management Trainee For FR&D & FAR&D",
+        "Data Entry Executive",
+        "Freshers, Sal 18k To 30k net - US Voice Process",
+        "Electrical Engineer",
+        "International Voice Process || Exp Upto 4.2LPA || Freshers 3LPA || Cab",
+        "Walk-in || Fresher Field Sales Engineer (Male)",
+        "Walk-in || Human Resource Recruiter",
+        "Fullstack Developer",
+        "Site Engineer /Civil Engineer Trainee",
+        "Chat Support Executive",
+        "Semi Voice Process Night Shift (Preferably Females)",
+        "Business Development Trainee - MBA freshers",
+        "Apprentice",
+        "Work From Home /Fresher/ Whatsapp Chat Non Voice Process /Remote / WFH"
+      ],
+      "fingerprint": "16ebe9fff4956e7ce216b6b2e81612ea9da16aa70fb049be03cebb451b3550cd"
     }
   ],
   "processedJobIds": [
@@ -142,11 +191,31 @@
     "281126011414",
     "281126011357",
     "281126011347",
-    "281126011249"
+    "281126011249",
+    "281126011179",
+    "281126011152",
+    "281126010662",
+    "281126010632",
+    "281126010349",
+    "281126009826",
+    "281126009358",
+    "281126009310",
+    "281126008939",
+    "281126008790",
+    "281126008500",
+    "281126008272",
+    "281126008163",
+    "281126008114",
+    "281126000084",
+    "190925036356",
+    "121026004349",
+    "261126913348",
+    "261126501646",
+    "301126001539"
   ],
-  "totalUniqueJobs": 40,
-  "lastSuccessfulAt": "2026-11-30T03:54:43.027Z",
+  "totalUniqueJobs": 60,
+  "lastSuccessfulAt": "2026-11-30T03:54:55.753Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-2?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-3?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
