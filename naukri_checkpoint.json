@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 73,
-  "lastPageFingerprint": "d209f7f7d1596e74c90dd2a28185204490a14ac888528d77a0b7c18daa581a1b",
+  "lastProcessedPage": 74,
+  "lastPageFingerprint": "4d97a15a9da67d5340b9630dfea718b9a76a85891e14a2b3a35780531ac91718",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3514,6 +3514,55 @@
         "Marketing Executive"
       ],
       "fingerprint": "d209f7f7d1596e74c90dd2a28185204490a14ac888528d77a0b7c18daa581a1b"
+    },
+    {
+      "pageNumber": 74,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-74?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "300616501160",
+        "291225018534",
+        "291026502086",
+        "291026036460",
+        "291026035907",
+        "291026034044",
+        "291026012107",
+        "291019500382",
+        "290825501982",
+        "290526502383",
+        "290526500708",
+        "290525504711",
+        "290324501005",
+        "281026023451",
+        "281026022555",
+        "281026016184",
+        "281024502680",
+        "281024502668",
+        "281024502286",
+        "281024502281"
+      ],
+      "jobTitles": [
+        "Chartered Accountants",
+        "Network Engineer L1 ( Trained Freshers )",
+        "Invigilator/Procter",
+        "Customer Service Executive",
+        "Customer Support Representative",
+        "Customer Support Executive",
+        "Urgent Requirement For Warehouse Department",
+        "iOS Development",
+        "Script Writer Editor (Hindi Content)",
+        "Executive - Non Voice",
+        "Service engineer",
+        "Program Success Manager (Freshers)",
+        "Inside Sales Executives",
+        "Mechanic Industrial Electronics",
+        "Mechanic cum Operator Electronic communication system",
+        "Sales Executive",
+        "Associate Engineer Digital Marketing (Trainee)",
+        "Associate Salesforce Developer - Trainee",
+        "Process Associate",
+        "Associate Systems Engineer - Trainee"
+      ],
+      "fingerprint": "4d97a15a9da67d5340b9630dfea718b9a76a85891e14a2b3a35780531ac91718"
     }
   ],
   "processedJobIds": [
@@ -4973,11 +5022,31 @@
     "301025508050",
     "301025506931",
     "301025503077",
-    "300625500837"
+    "300625500837",
+    "300616501160",
+    "291225018534",
+    "291026502086",
+    "291026036460",
+    "291026035907",
+    "291026034044",
+    "291026012107",
+    "291019500382",
+    "290825501982",
+    "290526502383",
+    "290526500708",
+    "290525504711",
+    "290324501005",
+    "281026023451",
+    "281026022555",
+    "281026016184",
+    "281024502680",
+    "281024502668",
+    "281024502286",
+    "281024502281"
   ],
-  "totalUniqueJobs": 1457,
-  "lastSuccessfulAt": "2026-11-30T04:12:29.646Z",
+  "totalUniqueJobs": 1477,
+  "lastSuccessfulAt": "2026-11-30T04:12:43.077Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-74?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
