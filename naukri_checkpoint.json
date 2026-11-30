@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 15,
-  "lastPageFingerprint": "24256f93767a0c6d4e4668cddcf3a8a3a2d457b610c4da084f8e8ec1e4ddf481",
+  "lastProcessedPage": 16,
+  "lastPageFingerprint": "07fd426de82fb328c7f6d364d513dd20a270c25ac95056a7c81c39b2cf0ee5db",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -708,6 +708,55 @@
         "IT Fresher"
       ],
       "fingerprint": "24256f93767a0c6d4e4668cddcf3a8a3a2d457b610c4da084f8e8ec1e4ddf481"
+    },
+    {
+      "pageNumber": 16,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-16?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126023110",
+        "261126022563",
+        "261126020499",
+        "261126019682",
+        "261126019307",
+        "261126018254",
+        "261126016216",
+        "261126015630",
+        "261126015397",
+        "261126015194",
+        "261126014811",
+        "261126014773",
+        "261126014729",
+        "261126014354",
+        "261126012675",
+        "261126012176",
+        "261126012008",
+        "261126011865",
+        "261126011004",
+        "261126010889"
+      ],
+      "jobTitles": [
+        "BPO Tamil, Kannada, Tamil, Malayalam, Hindi voice Process",
+        "Bench Sales Recruiter",
+        "Executive  Platform Adoption & Academics",
+        "Non Voice Customer Support Executive",
+        "Phlebotomist",
+        "Project Coordination & Inside Sales Executive",
+        "International Voice Process || UPTO 21kTH || 2 way Cab || Fresher Only",
+        "Content Moderator  (Arabic / Gujarati) | Freshers Only",
+        "US Banking Voice Process, Excellent comm req, Sal 4.5 lpa, US Shift",
+        "Fresher Graduate",
+        "Graduate Executive Trainee (IT)",
+        "Walk-in || Trainee Banking Operations",
+        "International Non-Voice Process || Freshers || 18K + Shift Allowance",
+        "HR Recruiter | Female Candidates | DAY SHIFT",
+        "Sales Executive",
+        "Business Process Associate",
+        "Content Writer",
+        "Content Moderator upto 3.1 lpa -",
+        "Hiring For International voice process Max upto 5 lpa |Hyderabad||",
+        "Business Analyst / Data Analyst & Data Science"
+      ],
+      "fingerprint": "07fd426de82fb328c7f6d364d513dd20a270c25ac95056a7c81c39b2cf0ee5db"
     }
   ],
   "processedJobIds": [
@@ -1010,11 +1059,31 @@
     "261126024215",
     "261126024071",
     "261126023946",
-    "261126023315"
+    "261126023315",
+    "261126023110",
+    "261126022563",
+    "261126020499",
+    "261126019682",
+    "261126019307",
+    "261126018254",
+    "261126016216",
+    "261126015630",
+    "261126015397",
+    "261126015194",
+    "261126014811",
+    "261126014773",
+    "261126014729",
+    "261126014354",
+    "261126012675",
+    "261126012176",
+    "261126012008",
+    "261126011865",
+    "261126011004",
+    "261126010889"
   ],
-  "totalUniqueJobs": 300,
-  "lastSuccessfulAt": "2026-11-30T03:57:24.020Z",
+  "totalUniqueJobs": 320,
+  "lastSuccessfulAt": "2026-11-30T03:57:36.320Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-16?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
