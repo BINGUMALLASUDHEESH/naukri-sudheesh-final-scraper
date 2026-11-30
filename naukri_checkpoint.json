@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 37,
-  "lastPageFingerprint": "883994bb271363c42b9c159ee1bde4efd514c3373a3d5ef418f775a21b7c5db0",
+  "lastProcessedPage": 38,
+  "lastPageFingerprint": "74a98855d25c839d90a0724fb6d4621bc6870d0eb4e8cefc16b0458e360352a0",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1769,6 +1769,55 @@
         "International voice process || Fresher || Up To 5 LPA || CAB || HYD"
       ],
       "fingerprint": "883994bb271363c42b9c159ee1bde4efd514c3373a3d5ef418f775a21b7c5db0"
+    },
+    {
+      "pageNumber": 38,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "181126021057",
+        "181126019016",
+        "181126017714",
+        "181126017250",
+        "181126016667",
+        "181126016334",
+        "181126016094",
+        "181126014031",
+        "181126013658",
+        "181126012257",
+        "181126012070",
+        "180926023585",
+        "180326017936",
+        "171126925855",
+        "171126914265",
+        "171126913922",
+        "171126503480",
+        "171126502318",
+        "171126032797",
+        "171126032202"
+      ],
+      "jobTitles": [
+        "International VOICE Process//Freshers 3.7 LPA//Experience 6.5 LPA",
+        "Walk-in || Assistant Manager",
+        "International VOICE Process // Freshers -5LPA// Experience - 6.5LPA //",
+        "BPO Jobs ( Tech / Voice / Non Voice ) _ Any Degree _ Freshers",
+        "International voice process || Freshers-5LPA || Expereince-6.5 LPA ||",
+        "Talent Acquisition Associate",
+        "Sales Trainee",
+        "International Voice Process || Fresher 5LPA || Exp || One Way Cab ||",
+        "Non Voice / Voice Process Executive / BPO / Semi voice",
+        "Human Resource Recruiter",
+        "Field Sales Executive",
+        "Optometrist",
+        "HR Recruiter",
+        "ERP Sales Executive",
+        "Senior Analyst - Forensics - National - ASU - Forensics - Discovery",
+        "Senior Analyst - Forensics - National - ASU - Forensics",
+        "Telecalling Executive (US Tax & Night Shits)",
+        "Commis - F&B Production",
+        "Non Voice - Fresher Hiring - Data backend/ Mapping",
+        "Business Development Executive (Fresher)"
+      ],
+      "fingerprint": "74a98855d25c839d90a0724fb6d4621bc6870d0eb4e8cefc16b0458e360352a0"
     }
   ],
   "processedJobIds": [
@@ -2509,11 +2558,31 @@
     "181126023667",
     "181126023157",
     "181126023099",
-    "181126022613"
+    "181126022613",
+    "181126021057",
+    "181126019016",
+    "181126017714",
+    "181126017250",
+    "181126016667",
+    "181126016334",
+    "181126016094",
+    "181126014031",
+    "181126013658",
+    "181126012257",
+    "181126012070",
+    "180926023585",
+    "180326017936",
+    "171126925855",
+    "171126914265",
+    "171126913922",
+    "171126503480",
+    "171126502318",
+    "171126032797",
+    "171126032202"
   ],
-  "totalUniqueJobs": 738,
-  "lastSuccessfulAt": "2026-11-30T04:02:09.207Z",
+  "totalUniqueJobs": 758,
+  "lastSuccessfulAt": "2026-11-30T04:02:22.139Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-37?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
