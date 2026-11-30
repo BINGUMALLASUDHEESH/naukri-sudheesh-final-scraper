@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 35,
-  "lastPageFingerprint": "f90ed66362e6b207bfe58fe3e2263da2961a30ef83930da3b79e0350cc935fe3",
+  "lastProcessedPage": 36,
+  "lastPageFingerprint": "4b9d520eb943727213b27aaa130cb92a7d108bd49aa6ae89496e04920606d553",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1672,6 +1672,55 @@
         "Hiring For All Engineers"
       ],
       "fingerprint": "f90ed66362e6b207bfe58fe3e2263da2961a30ef83930da3b79e0350cc935fe3"
+    },
+    {
+      "pageNumber": 36,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-36?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "191126008364",
+        "191126000786",
+        "191126000634",
+        "191126000501",
+        "190626004934",
+        "181126931853",
+        "181126927338",
+        "181126917565",
+        "181126913452",
+        "181126506215",
+        "181126504218",
+        "181126501954",
+        "181126037268",
+        "181126036294",
+        "181126035488",
+        "181126035219",
+        "181126034873",
+        "181126034872",
+        "181126034358",
+        "181126034326"
+      ],
+      "jobTitles": [
+        "Technical Support Associate",
+        "Customer Support Executive  US Taxation  International Voice Process",
+        "EDI / SAP EDI Consultant (Fresher - Junior / (0 - 3 Years) - Full Time",
+        "Walk-in || Hiring International Voice Chat & Blended Process | Hyderabad",
+        "Urgent Hiring | Domestic Voice Process | 5 days working-2 Way cab",
+        "Digital Marketing Professional (Trained Freshers)",
+        "AI Developer Trainee(Fresher) - Hyd",
+        "Product Intern",
+        "ERP Sales Executive",
+        "Graduate Engineer Trainee (GET) - B.Tech- Mechanical Engineering",
+        "Digital Marketing Intern",
+        "Lead - Finance",
+        "Us Bench Sales Recruiter, US IT Recruiter, OPT Recruiter & Trainer,",
+        "Business Development Executive",
+        "Content Moderation || Gujarathi || Tamil || 3.2L",
+        "Customer Support Executive",
+        "Walk-in || World's No. 1 Social media hiring For BTech Fresher Package 4.5 LPA",
+        "Field Service Engineer",
+        "Human Resource Recruiter",
+        "Customer Service Executive"
+      ],
+      "fingerprint": "4b9d520eb943727213b27aaa130cb92a7d108bd49aa6ae89496e04920606d553"
     }
   ],
   "processedJobIds": [
@@ -2372,11 +2421,31 @@
     "191126013818",
     "191126012910",
     "191126012632",
-    "191126011561"
+    "191126011561",
+    "191126008364",
+    "191126000786",
+    "191126000634",
+    "191126000501",
+    "190626004934",
+    "181126931853",
+    "181126927338",
+    "181126917565",
+    "181126913452",
+    "181126506215",
+    "181126504218",
+    "181126501954",
+    "181126037268",
+    "181126036294",
+    "181126035488",
+    "181126035219",
+    "181126034873",
+    "181126034872",
+    "181126034358",
+    "181126034326"
   ],
-  "totalUniqueJobs": 698,
-  "lastSuccessfulAt": "2026-11-30T04:01:43.518Z",
+  "totalUniqueJobs": 718,
+  "lastSuccessfulAt": "2026-11-30T04:01:56.327Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-35?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-36?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
