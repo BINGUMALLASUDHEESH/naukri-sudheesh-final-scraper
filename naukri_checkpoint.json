@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 80,
-  "lastPageFingerprint": "38525bfd0f071fa4bed067cb56803c25de7cb2e9028de93e932b5ff6d6ccb2ad",
+  "lastProcessedPage": 81,
+  "lastPageFingerprint": "a3a11730b682957d60200c8d4c6d614dece83ac3b92de95dfd13d904ac525c5f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3857,6 +3857,55 @@
         "HR and Accounting Officer"
       ],
       "fingerprint": "38525bfd0f071fa4bed067cb56803c25de7cb2e9028de93e932b5ff6d6ccb2ad"
+    },
+    {
+      "pageNumber": 81,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-81?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161024503260",
+        "160926502903",
+        "160725502683",
+        "160724501059",
+        "160424501479",
+        "160226505124",
+        "151026505015",
+        "151025502249",
+        "150925502876",
+        "150726501244",
+        "150726501238",
+        "150724004467",
+        "150423002647",
+        "141126011431",
+        "141126011200",
+        "141126007947",
+        "140526503849",
+        "140126502177",
+        "131126503658",
+        "131126015583"
+      ],
+      "jobTitles": [
+        "Junior Creative Intern",
+        "Accounts & Implementation Consultant",
+        "Apprentice",
+        "MBA Freshers ( Presales / Sales )",
+        "Operations Executive",
+        "Branch Manager",
+        "Associate Consultant - SAP FICO",
+        "HR Recruiter Fresher",
+        "business-development-executive-freshers",
+        "Oracle Fusion SCM Trainee Consultant - Freshers",
+        "Oracle Fusion HCM Trainee Consultant - Freshers",
+        "Walk-in || Freshers - Scribe (Health Care)",
+        "International BPO - US Process - US Voice Process",
+        "HR Executive (Freshers Only)",
+        "Walk-in || Female Telecallers - Freshers & Experienced",
+        "Walk-in || Sales Associate",
+        "Process Executive (Voice)",
+        "MBA Professional",
+        "Chef de Partie - Indian/ Asain",
+        "Store Assistant"
+      ],
+      "fingerprint": "a3a11730b682957d60200c8d4c6d614dece83ac3b92de95dfd13d904ac525c5f"
     }
   ],
   "processedJobIds": [
@@ -5456,11 +5505,31 @@
     "170625007965",
     "170625007960",
     "170325001259",
-    "161026504771"
+    "161026504771",
+    "161024503260",
+    "160926502903",
+    "160725502683",
+    "160724501059",
+    "160424501479",
+    "160226505124",
+    "151026505015",
+    "151025502249",
+    "150925502876",
+    "150726501244",
+    "150726501238",
+    "150724004467",
+    "150423002647",
+    "141126011431",
+    "141126011200",
+    "141126007947",
+    "140526503849",
+    "140126502177",
+    "131126503658",
+    "131126015583"
   ],
-  "totalUniqueJobs": 1597,
-  "lastSuccessfulAt": "2026-11-30T04:14:00.613Z",
+  "totalUniqueJobs": 1617,
+  "lastSuccessfulAt": "2026-11-30T04:14:14.240Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-80?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-81?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
