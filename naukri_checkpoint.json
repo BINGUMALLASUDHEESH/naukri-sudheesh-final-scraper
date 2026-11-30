@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 45,
-  "lastPageFingerprint": "66b6f293ec191f59c07686dc86616aa0ca0ec0e4900f209604d00842bcf8217b",
+  "lastProcessedPage": 46,
+  "lastPageFingerprint": "5e4078404abb508605dcf559871f263e8f9b395f06a088769a74a038e8ce4130",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2158,6 +2158,54 @@
         "Sales Officer"
       ],
       "fingerprint": "66b6f293ec191f59c07686dc86616aa0ca0ec0e4900f209604d00842bcf8217b"
+    },
+    {
+      "pageNumber": 46,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "030926027336",
+        "121126034599",
+        "270726505605",
+        "241025021342",
+        "231026501444",
+        "230926025286",
+        "111126027476",
+        "111126021070",
+        "111126020062",
+        "110826501175",
+        "070726500152",
+        "311026503350",
+        "311026500273",
+        "311026015204",
+        "311026015175",
+        "311026014544",
+        "311026014503",
+        "311026014314",
+        "311026014126",
+        "311026010365"
+      ],
+      "jobTitles": [
+        "US Bookkeeping",
+        "Job Description International Voice Process Inbound Calls",
+        "Benefits Support Services Analyst",
+        "Marketing Assistant",
+        "Customer Success Executive",
+        "Graduate Business Associate",
+        "Software Engineer / Associate Software Engineer",
+        "Marketing Executive",
+        "Business Development Executive",
+        "Associate Benefits Support Services Analyst",
+        "Intern, Asset Management & Project Coordinator",
+        "Business Development Executive (Hyderabad)",
+        "Business Analyst & Data Analyst",
+        "Sales Trainee -Sales & Business Development",
+        "International non voice process// freshers 3.2 lpa// semi voice 4lpa.",
+        "International Voice Process Executive // 2 way cab // 5 days working",
+        "International voice process freshers.",
+        "International Non-Voice process// freshers upto 3.5lpa.",
+        "Fresher Hiring For Non- Voice Process"
+      ],
+      "fingerprint": "5e4078404abb508605dcf559871f263e8f9b395f06a088769a74a038e8ce4130"
     }
   ],
   "processedJobIds": [
@@ -3058,11 +3106,31 @@
     "161126002991",
     "161126002338",
     "161126001973",
-    "151126002839"
+    "151126002839",
+    "030926027336",
+    "121126034599",
+    "270726505605",
+    "241025021342",
+    "231026501444",
+    "230926025286",
+    "111126027476",
+    "111126021070",
+    "111126020062",
+    "110826501175",
+    "070726500152",
+    "311026503350",
+    "311026500273",
+    "311026015204",
+    "311026015175",
+    "311026014544",
+    "311026014503",
+    "311026014314",
+    "311026014126",
+    "311026010365"
   ],
-  "totalUniqueJobs": 898,
-  "lastSuccessfulAt": "2026-11-30T04:03:54.773Z",
+  "totalUniqueJobs": 918,
+  "lastSuccessfulAt": "2026-11-30T04:04:08.310Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
