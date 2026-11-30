@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 47,
-  "lastPageFingerprint": "acc91fa91feef029d7be4aa2708b6b013ada4c46cc341dff3a6eff9a017724a4",
+  "lastProcessedPage": 48,
+  "lastPageFingerprint": "9dc69422d01ad32fd9f3e04abf70c9ad4662e14f32364d965c71e5e8ea9e1f7b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2253,6 +2253,55 @@
         "Network Engineer Executive"
       ],
       "fingerprint": "acc91fa91feef029d7be4aa2708b6b013ada4c46cc341dff3a6eff9a017724a4"
+    },
+    {
+      "pageNumber": 48,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-48?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "301026011148",
+        "301026010701",
+        "300926026160",
+        "300626037027",
+        "291026917884",
+        "291026916778",
+        "291026911959",
+        "291026501995",
+        "291026038400",
+        "291026038177",
+        "291026036961",
+        "291026036241",
+        "291026036021",
+        "291026035999",
+        "291026035538",
+        "291026034068",
+        "291026033491",
+        "291026028729",
+        "291026019536",
+        "291026018190"
+      ],
+      "jobTitles": [
+        "JOB Openings | US Healthcare RCM",
+        "Customer Care Executive",
+        "Business Development Executive - B-School -  Freshers",
+        "DMO, Duty Doctor",
+        "Walk-in || Staff Nurse",
+        "Sales Engineer",
+        "Junior Research Analyst (Legal)",
+        "Comp intern 3d",
+        "Data Operations Analyst",
+        "Wellness Associate",
+        "Technical Us It Recruiter",
+        "Urgent Hiring For International Voice & Chat Process | Hyderabad",
+        "Web And Software Developer",
+        "Customer Support Executive / Tele sales",
+        "Education Counsellor",
+        "International Semi voice || Freshers 4 LPA || EXP 5 LPA || one way cab",
+        "DRG Appeals Auditor",
+        "International Semi-Voice || Upto 5 LPA || Fresher & Experienced || Cab",
+        "International chat support || freshers 3.2 lpa || experience 4.5lpa ||",
+        "International Voice Process || UPTO 21k Take Home || Freshers || Cab"
+      ],
+      "fingerprint": "9dc69422d01ad32fd9f3e04abf70c9ad4662e14f32364d965c71e5e8ea9e1f7b"
     }
   ],
   "processedJobIds": [
@@ -3193,11 +3242,31 @@
     "301026019996",
     "301026014694",
     "301026013720",
-    "301026011961"
+    "301026011961",
+    "301026011148",
+    "301026010701",
+    "300926026160",
+    "300626037027",
+    "291026917884",
+    "291026916778",
+    "291026911959",
+    "291026501995",
+    "291026038400",
+    "291026038177",
+    "291026036961",
+    "291026036241",
+    "291026036021",
+    "291026035999",
+    "291026035538",
+    "291026034068",
+    "291026033491",
+    "291026028729",
+    "291026019536",
+    "291026018190"
   ],
-  "totalUniqueJobs": 938,
-  "lastSuccessfulAt": "2026-11-30T04:04:21.757Z",
+  "totalUniqueJobs": 958,
+  "lastSuccessfulAt": "2026-11-30T04:04:36.524Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-47?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-48?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
