@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 11,
-  "lastPageFingerprint": "166aa509d0112a999566806afcfc260e2af1d059197c6df5f6c0dc35520f2b08",
+  "lastProcessedPage": 12,
+  "lastPageFingerprint": "2c8cff6ccc3c0cb17afc410d265eb381cdffdb161ae25bd4cf118eda4eb6f76b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -516,6 +516,54 @@
         "HR Intern"
       ],
       "fingerprint": "166aa509d0112a999566806afcfc260e2af1d059197c6df5f6c0dc35520f2b08"
+    },
+    {
+      "pageNumber": 12,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126051447",
+        "271126050604",
+        "271126050377",
+        "271126049273",
+        "271126048820",
+        "271126048343",
+        "271126047580",
+        "271126046962",
+        "271126046705",
+        "271126046556",
+        "271126045550",
+        "271126041318",
+        "271126038039",
+        "271126035795",
+        "271126033673",
+        "271126027136",
+        "271126020107",
+        "271126017389",
+        "271126016395",
+        "271126016162"
+      ],
+      "jobTitles": [
+        "NON VOICE Process | ctc 3.2lpa | kokapet | Freshers",
+        "Command Center Executive",
+        "International Voice Process Executive | 3.7 FIXED CTC | Freshers & EXP",
+        "Client Relationship Specialist",
+        "B.E/B.Tech - EEE/ECE (Freshers)",
+        "Installation Technician",
+        "Walk-in || Mega Walk in Drive @  2nd & 3rd DEC",
+        "International Voice Process | DOJ-Nov 30 | Exp:0-1+ Yrs | Bahadurpally",
+        "Content Creator",
+        "Puma is hiring Customer Support Executive.",
+        "Quality Control (QC)",
+        "Customer Service - Voice - Hyderabad",
+        "Sales Executive - RM (Hyderabad)",
+        "Urgent Hiring For International Customer Support Voice Process||Hyd",
+        "Associate Recruiter / Junior HR Recruiter",
+        "Trainee Process Consultant",
+        "International semi voice|| UPTO 5 LPA|| Freshers & Experience|| Cab",
+        "Business Development Executive",
+        "HR Recruiter | WOMEN | Hyderabad"
+      ],
+      "fingerprint": "2c8cff6ccc3c0cb17afc410d265eb381cdffdb161ae25bd4cf118eda4eb6f76b"
     }
   ],
   "processedJobIds": [
@@ -738,11 +786,31 @@
     "271126054288",
     "271126053978",
     "271126053451",
-    "271126051746"
+    "271126051746",
+    "271126051447",
+    "271126050604",
+    "271126050377",
+    "271126049273",
+    "271126048820",
+    "271126048343",
+    "271126047580",
+    "271126046962",
+    "271126046705",
+    "271126046556",
+    "271126045550",
+    "271126041318",
+    "271126038039",
+    "271126035795",
+    "271126033673",
+    "271126027136",
+    "271126020107",
+    "271126017389",
+    "271126016395",
+    "271126016162"
   ],
-  "totalUniqueJobs": 220,
-  "lastSuccessfulAt": "2026-11-30T03:56:34.853Z",
+  "totalUniqueJobs": 240,
+  "lastSuccessfulAt": "2026-11-30T03:56:47.092Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
