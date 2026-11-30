@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 8,
-  "lastPageFingerprint": "da97302925b14e9bbc037712bbfefffad3e3f26eda47ef8614a688ca1f9e2b3d",
+  "lastProcessedPage": 9,
+  "lastPageFingerprint": "ef82466df3f15a91f7f6ec24db222d75908c727324c68cfd59f4d8df9f12597e",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -379,6 +379,49 @@
         "1st party collection executive"
       ],
       "fingerprint": "da97302925b14e9bbc037712bbfefffad3e3f26eda47ef8614a688ca1f9e2b3d"
+    },
+    {
+      "pageNumber": 9,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126928966",
+        "271126928960",
+        "271126928817",
+        "271126928774",
+        "271126928649",
+        "271126928641",
+        "271126928541",
+        "271126928232",
+        "271126928224",
+        "271126928031",
+        "271126927970",
+        "271126927757",
+        "271126927552",
+        "271126927068",
+        "271126927032",
+        "271126926966",
+        "271126926876",
+        "271126926831",
+        "271126926768",
+        "271126926702"
+      ],
+      "jobTitles": [
+        "Customer Service Executive",
+        "Customer Support Executive",
+        "Domestic BPO Executive",
+        "Amazon Customer Support Executive – Voice Process",
+        "Inbound process V3 communication",
+        "Customer Support & Sales Executive",
+        "Inbound Process Customer Care Executive",
+        "Sales Executive",
+        "Bulk hiring",
+        "Bulk hiring inbound coustomer support",
+        "Non-Voice Process Executive",
+        "Email Support Executive",
+        "Customer Care Executive",
+        "Us non voice"
+      ],
+      "fingerprint": "ef82466df3f15a91f7f6ec24db222d75908c727324c68cfd59f4d8df9f12597e"
     }
   ],
   "processedJobIds": [
@@ -541,11 +584,31 @@
     "271126929213",
     "271126929169",
     "271126929143",
-    "271126929094"
+    "271126929094",
+    "271126928966",
+    "271126928960",
+    "271126928817",
+    "271126928774",
+    "271126928649",
+    "271126928641",
+    "271126928541",
+    "271126928232",
+    "271126928224",
+    "271126928031",
+    "271126927970",
+    "271126927757",
+    "271126927552",
+    "271126927068",
+    "271126927032",
+    "271126926966",
+    "271126926876",
+    "271126926831",
+    "271126926768",
+    "271126926702"
   ],
-  "totalUniqueJobs": 160,
-  "lastSuccessfulAt": "2026-11-30T03:55:58.220Z",
+  "totalUniqueJobs": 180,
+  "lastSuccessfulAt": "2026-11-30T03:56:10.257Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-8?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
