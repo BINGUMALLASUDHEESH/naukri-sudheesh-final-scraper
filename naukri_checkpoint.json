@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 4,
-  "lastPageFingerprint": "43d82950b17faa39922fb02dd01c99fe2a86845c5791dab69e9b671cd6068880",
+  "lastProcessedPage": 5,
+  "lastPageFingerprint": "5a507dca60a0cf3c578def77ac118ed7c054ef69fd43f26c2ecb552d2e589db0",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -198,6 +198,55 @@
         "Management Trainee - MBA Fresher | HR | BFSI"
       ],
       "fingerprint": "43d82950b17faa39922fb02dd01c99fe2a86845c5791dab69e9b671cd6068880"
+    },
+    {
+      "pageNumber": 5,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-5?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126955257",
+        "271126955241",
+        "271126955189",
+        "271126955116",
+        "271126955093",
+        "271126954981",
+        "271126954977",
+        "271126954927",
+        "271126954923",
+        "271126954917",
+        "271126954843",
+        "271126954797",
+        "271126954768",
+        "271126954677",
+        "271126954642",
+        "271126954617",
+        "271126954494",
+        "271126954456",
+        "271126954353",
+        "271126954269"
+      ],
+      "jobTitles": [
+        "Legal Executive | LLB Fresher - Company Law / NCLT Matters",
+        "Legal Executive | LLB Fresher",
+        "IT Fresher",
+        "HR Intern | Freshers",
+        "HR Recruiter Intern | Freshers",
+        "Fresher Dietician | Dietitian",
+        "Fresher | Clinical Nutritionist",
+        "Freshers Dietician | Nutritionist",
+        "Fresher Clinical Nutrition",
+        "Fresher - Field Sales",
+        "Voice Process Executive - Telegu - Kannada - Gujrati",
+        "Trainee Engineer - Electrical - Fresher",
+        "Science Fresher - B.Sc - B.Pharm - D.Pharm",
+        "Production Trainee",
+        "Technical Representative",
+        "SEO Executive",
+        "Physiotherapist - Fresher",
+        "Operations Executive",
+        "Online Sales Intern - Freshers",
+        "Science Fresher 2026 batch"
+      ],
+      "fingerprint": "5a507dca60a0cf3c578def77ac118ed7c054ef69fd43f26c2ecb552d2e589db0"
     }
   ],
   "processedJobIds": [
@@ -280,11 +329,31 @@
     "281026002444",
     "271126955453",
     "271126955403",
-    "271126955262"
+    "271126955262",
+    "271126955257",
+    "271126955241",
+    "271126955189",
+    "271126955116",
+    "271126955093",
+    "271126954981",
+    "271126954977",
+    "271126954927",
+    "271126954923",
+    "271126954917",
+    "271126954843",
+    "271126954797",
+    "271126954768",
+    "271126954677",
+    "271126954642",
+    "271126954617",
+    "271126954494",
+    "271126954456",
+    "271126954353",
+    "271126954269"
   ],
-  "totalUniqueJobs": 80,
-  "lastSuccessfulAt": "2026-11-30T03:55:07.683Z",
+  "totalUniqueJobs": 100,
+  "lastSuccessfulAt": "2026-11-30T03:55:20.030Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-5?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
