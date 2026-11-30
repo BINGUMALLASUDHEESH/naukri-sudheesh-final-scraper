@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 27,
-  "lastPageFingerprint": "c8387eb48aa5790b56b754442c6de4da4ee77f50be112e17cd48b3c62119f67f",
+  "lastProcessedPage": 28,
+  "lastPageFingerprint": "a8ca72c0231430a3836db619c337d002310225e293651d5ae09f5a13bd3218cd",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1288,6 +1288,55 @@
         "International Voice Process Executive | Foundever"
       ],
       "fingerprint": "c8387eb48aa5790b56b754442c6de4da4ee77f50be112e17cd48b3c62119f67f"
+    },
+    {
+      "pageNumber": 28,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-28?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271026028538",
+        "271026026691",
+        "271026013050",
+        "270225008099",
+        "261126044978",
+        "261126044415",
+        "261126034179",
+        "261126027868",
+        "261126025590",
+        "261126021248",
+        "261126018358",
+        "261126010475",
+        "261126009947",
+        "261026922136",
+        "261026011641",
+        "261026005357",
+        "260826009594",
+        "251126035237",
+        "251126034608",
+        "251126029033"
+      ],
+      "jobTitles": [
+        "International Voice Process | Freshers | 3.7 LPA | Cab Facility ||",
+        "Hiring For International Voice Process | Foundever | Hyd",
+        "Hiring || Executive Promoter - Gritzo || Hyderabad",
+        "Human Resource Intern : Recruitments : Females : Work From Home",
+        "Human Resource Recruiter",
+        "Priority Relationship Manager--Banca channel-Bancassurance",
+        "Opportunity For Strategic Business Manager-Call now !!",
+        "Customer Support(VP)| Fresher| Graduate | 2.6LPA |Eng,Hin | Gachibowli",
+        "Customer Support Executive / Customer Service Executive",
+        "Executive/ Senior executive",
+        "Telecaller Executives | Fresher and Experienced",
+        "Chat process / email process / Non Voice - International / Domestic /",
+        "International Voice Process / Freshers / BPO / Graduates",
+        "Medical Coding Professional",
+        "Urgent Opening: HR Recruiter (Female Candidates)",
+        "International Voice Process Executive | Foundever",
+        "Hiring Freshers- Domestic BPO- Customer Support- Bulk Hiring",
+        "Hr Admin",
+        "Bank Relationship Manager--Banca channel-Bancassurance",
+        "Immediate Hiring Voice / Semi- Voice /Non IT -Hyderabad,Chennai,Banglr"
+      ],
+      "fingerprint": "a8ca72c0231430a3836db619c337d002310225e293651d5ae09f5a13bd3218cd"
     }
   ],
   "processedJobIds": [
@@ -1828,11 +1877,31 @@
     "271126015152",
     "271126010804",
     "271126010785",
-    "271026031606"
+    "271026031606",
+    "271026028538",
+    "271026026691",
+    "271026013050",
+    "270225008099",
+    "261126044978",
+    "261126044415",
+    "261126034179",
+    "261126027868",
+    "261126025590",
+    "261126021248",
+    "261126018358",
+    "261126010475",
+    "261126009947",
+    "261026922136",
+    "261026011641",
+    "261026005357",
+    "260826009594",
+    "251126035237",
+    "251126034608",
+    "251126029033"
   ],
-  "totalUniqueJobs": 538,
-  "lastSuccessfulAt": "2026-11-30T04:00:00.827Z",
+  "totalUniqueJobs": 558,
+  "lastSuccessfulAt": "2026-11-30T04:00:13.812Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-27?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-28?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
