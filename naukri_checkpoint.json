@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 40,
-  "lastPageFingerprint": "4afa54a6b9021db20c066ce0122585ef429e2073e11f39bfba41a97dafc2b7df",
+  "lastProcessedPage": 41,
+  "lastPageFingerprint": "a3664b6dee31095c28d01d2813cfa4e37850bc8c4d9995c5d2996da1eefda3ec",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1916,6 +1916,52 @@
         "BE/B.tech Mechanical Fresher ( Maintenance )"
       ],
       "fingerprint": "4afa54a6b9021db20c066ce0122585ef429e2073e11f39bfba41a97dafc2b7df"
+    },
+    {
+      "pageNumber": 41,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-41?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161126501098",
+        "161126500307",
+        "161126025484",
+        "161126024370",
+        "161126023110",
+        "161126023012",
+        "161126023005",
+        "161126022857",
+        "161126022553",
+        "161126022082",
+        "161126021005",
+        "161126020462",
+        "161126018991",
+        "161126018807",
+        "161126017997",
+        "161126014372",
+        "161126013206",
+        "161126011098",
+        "161126010779",
+        "161126009885"
+      ],
+      "jobTitles": [
+        "Business Analyst",
+        "Field Sales Executive",
+        "US IT/Non-IT Recruiter",
+        "International Voice Process-Hindi-Hyderabad",
+        "Sales Development Executive (SDE)",
+        "Customer Service Executive",
+        "Purchase Associate",
+        "Fresher Hiring - Mapping",
+        "Loan Officer",
+        "International Non-voice process// HR Recruiter.",
+        "International Voice Process || Freshers || C1 English || Up To 5 LPA",
+        "Hiring || Promoter || GSM Road Hyderabad",
+        "Contact Center Executive",
+        "Sales & Marketing Executive",
+        "Walk-in || Junior Accountant",
+        "Mechanical Design Engineer (Fresher)",
+        "Business Development Executive"
+      ],
+      "fingerprint": "a3664b6dee31095c28d01d2813cfa4e37850bc8c4d9995c5d2996da1eefda3ec"
     }
   ],
   "processedJobIds": [
@@ -2716,11 +2762,31 @@
     "171126009376",
     "170626011752",
     "170325011275",
-    "161126915721"
+    "161126915721",
+    "161126501098",
+    "161126500307",
+    "161126025484",
+    "161126024370",
+    "161126023110",
+    "161126023012",
+    "161126023005",
+    "161126022857",
+    "161126022553",
+    "161126022082",
+    "161126021005",
+    "161126020462",
+    "161126018991",
+    "161126018807",
+    "161126017997",
+    "161126014372",
+    "161126013206",
+    "161126011098",
+    "161126010779",
+    "161126009885"
   ],
-  "totalUniqueJobs": 798,
-  "lastSuccessfulAt": "2026-11-30T04:02:48.427Z",
+  "totalUniqueJobs": 818,
+  "lastSuccessfulAt": "2026-11-30T04:03:01.460Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-40?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-41?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
