@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 14,
-  "lastPageFingerprint": "16246e15d581b64f55258ab693a629470fa18d62a1048875c681ed02db5b00ad",
+  "lastProcessedPage": 15,
+  "lastPageFingerprint": "24256f93767a0c6d4e4668cddcf3a8a3a2d457b610c4da084f8e8ec1e4ddf481",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -661,6 +661,53 @@
         "Hiring For freshers ( Walkin Interview ONLY )"
       ],
       "fingerprint": "16246e15d581b64f55258ab693a629470fa18d62a1048875c681ed02db5b00ad"
+    },
+    {
+      "pageNumber": 15,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126031631",
+        "261126031577",
+        "261126031005",
+        "261126030972",
+        "261126030215",
+        "261126030197",
+        "261126029517",
+        "261126029338",
+        "261126028613",
+        "261126027905",
+        "261126025133",
+        "261126025074",
+        "261126024940",
+        "261126024861",
+        "261126024337",
+        "261126024217",
+        "261126024215",
+        "261126024071",
+        "261126023946",
+        "261126023315"
+      ],
+      "jobTitles": [
+        "Accounts Executive",
+        "Executive Assistant To Founder",
+        "Technical IT Recruiter",
+        "Kotak Mahindra Bank-Online Interview",
+        "International Voice Process,Customer Support,",
+        "International Voice & Non Voice || Upto 5.5 LPA || Cab Available",
+        "Customer Support -Australian Voice Process | 0-2 yrs | Hyderabad",
+        "Field Sales Executive",
+        "Campus Coordinator",
+        "MNC Giant hiring For - Voice/ Non Voice/ Data Med Billing",
+        "Operation Executive (Fresher)",
+        "Semi Voice Process / Email support /Voice Process/ BPO/ Fresher",
+        "International Voice & Non Voice || 5 LPA || Freshers & Experienced",
+        "Mega Hiring For voice/Chat Process | Earn Up To 4 LPA",
+        "Content Moderator",
+        "Customer Service Associate (voice/ Email/Chat Support )",
+        "IT Intern",
+        "IT Fresher"
+      ],
+      "fingerprint": "24256f93767a0c6d4e4668cddcf3a8a3a2d457b610c4da084f8e8ec1e4ddf481"
     }
   ],
   "processedJobIds": [
@@ -943,11 +990,31 @@
     "261126033170",
     "261126032954",
     "261126031800",
-    "261126031634"
+    "261126031634",
+    "261126031631",
+    "261126031577",
+    "261126031005",
+    "261126030972",
+    "261126030215",
+    "261126030197",
+    "261126029517",
+    "261126029338",
+    "261126028613",
+    "261126027905",
+    "261126025133",
+    "261126025074",
+    "261126024940",
+    "261126024861",
+    "261126024337",
+    "261126024217",
+    "261126024215",
+    "261126024071",
+    "261126023946",
+    "261126023315"
   ],
-  "totalUniqueJobs": 280,
-  "lastSuccessfulAt": "2026-11-30T03:57:11.713Z",
+  "totalUniqueJobs": 300,
+  "lastSuccessfulAt": "2026-11-30T03:57:24.020Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-14?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-15?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
