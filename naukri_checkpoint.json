@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 48,
-  "lastPageFingerprint": "9dc69422d01ad32fd9f3e04abf70c9ad4662e14f32364d965c71e5e8ea9e1f7b",
+  "lastProcessedPage": 49,
+  "lastPageFingerprint": "21ea99aed672d1668809dd5430ddc6c87b4130322270bf40914562676b8cf204",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2302,6 +2302,55 @@
         "International Voice Process || UPTO 21k Take Home || Freshers || Cab"
       ],
       "fingerprint": "9dc69422d01ad32fd9f3e04abf70c9ad4662e14f32364d965c71e5e8ea9e1f7b"
+    },
+    {
+      "pageNumber": 49,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "291026013713",
+        "291026012481",
+        "291026012190",
+        "291026012052",
+        "291026011798",
+        "291026008835",
+        "291026006516",
+        "291026004967",
+        "291026003798",
+        "291026003311",
+        "291026002492",
+        "291026000481",
+        "290926504270",
+        "290926504269",
+        "290926501473",
+        "290626012199",
+        "281026501402",
+        "281026006505",
+        "280926504315",
+        "280926500570"
+      ],
+      "jobTitles": [
+        "Relationship Manager / Sales Executive /Stock Broking",
+        "CRM Executive",
+        "Walk-in || Customer Relationship Executive",
+        "Sr. Executive - Finance & Accounding",
+        "Warehouse Manager, Telecaller/BPO ,Medical Representative.",
+        "International BPO and Domestic BPO",
+        "Customer Care Executive",
+        "Hiring International Voice & Non-Voice Process  Hyd| Immediate Joiners",
+        "Technical Support Associate",
+        "Chat Support Associate",
+        "Medical Representative - Critical Care",
+        "Bench Sales Recruiter",
+        "Junior Software Developer",
+        "Software Development Internship",
+        "Associate Technical Recruiter (Fresher / Trainee)",
+        "Tamil Voice process - Customer Support Executive - Chennai/Hyderabad",
+        "Business Development Executive",
+        "Arabic Language Expert -Fresher",
+        "RF Design Intern",
+        "Unity Game Developer (Fresher)"
+      ],
+      "fingerprint": "21ea99aed672d1668809dd5430ddc6c87b4130322270bf40914562676b8cf204"
     }
   ],
   "processedJobIds": [
@@ -3262,11 +3311,31 @@
     "291026033491",
     "291026028729",
     "291026019536",
-    "291026018190"
+    "291026018190",
+    "291026013713",
+    "291026012481",
+    "291026012190",
+    "291026012052",
+    "291026011798",
+    "291026008835",
+    "291026006516",
+    "291026004967",
+    "291026003798",
+    "291026003311",
+    "291026002492",
+    "291026000481",
+    "290926504270",
+    "290926504269",
+    "290926501473",
+    "290626012199",
+    "281026501402",
+    "281026006505",
+    "280926504315",
+    "280926500570"
   ],
-  "totalUniqueJobs": 958,
-  "lastSuccessfulAt": "2026-11-30T04:04:36.524Z",
+  "totalUniqueJobs": 978,
+  "lastSuccessfulAt": "2026-11-30T04:04:50.485Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-48?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
