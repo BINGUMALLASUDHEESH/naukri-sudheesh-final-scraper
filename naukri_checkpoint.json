@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 13,
-  "lastPageFingerprint": "1dfcd208e318bcf2035f509cd37d853cffe337d2050f32e60aa6b9e262beeebc",
+  "lastProcessedPage": 14,
+  "lastPageFingerprint": "16246e15d581b64f55258ab693a629470fa18d62a1048875c681ed02db5b00ad",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -613,6 +613,54 @@
         "Clinical Physiotherapist"
       ],
       "fingerprint": "1dfcd208e318bcf2035f509cd37d853cffe337d2050f32e60aa6b9e262beeebc"
+    },
+    {
+      "pageNumber": 14,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-14?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "261126044091",
+        "261126043825",
+        "261126043534",
+        "261126042023",
+        "261126041736",
+        "261126041696",
+        "261126041315",
+        "261126041295",
+        "261126040781",
+        "261126038826",
+        "261126037779",
+        "261126037415",
+        "261126037287",
+        "261126036770",
+        "261126034204",
+        "261126034075",
+        "261126033170",
+        "261126032954",
+        "261126031800",
+        "261126031634"
+      ],
+      "jobTitles": [
+        "Client Success Executive @ Hyderabad",
+        "GTM & BD Trainee",
+        "Creative Designer (24 Mantra Organic)",
+        "Myntra Process hiring Customer Care Executive (Voice/Chat Process)",
+        "Walk-in || Sales Executive",
+        "International Voice & Non Voice || Up To 5.5 LPA || Cab Available",
+        "Walk-in || Associate",
+        "Opening For Customer Support Executive in an MNC",
+        "Purchase Executive",
+        "Loan Officer",
+        "International Voice Process || Fresher & Experienced ||Up To 5 LPA",
+        "International Semi-Voice Process | 5 LPA | Freshers- Exp | Hyderabad",
+        "Internship - Sales Operations",
+        "Hiring For HR Recruiter||only Females preferred||Hyderabad||",
+        "Sales Executive (Tele-calling) - Real Estate",
+        "Trainee -pharmacovigilance",
+        "Diploma Engineer Trainee",
+        "Sales And Marketing Executive",
+        "Hiring For freshers ( Walkin Interview ONLY )"
+      ],
+      "fingerprint": "16246e15d581b64f55258ab693a629470fa18d62a1048875c681ed02db5b00ad"
     }
   ],
   "processedJobIds": [
@@ -875,11 +923,31 @@
     "270626007177",
     "261126912017",
     "261126044375",
-    "261126044132"
+    "261126044132",
+    "261126044091",
+    "261126043825",
+    "261126043534",
+    "261126042023",
+    "261126041736",
+    "261126041696",
+    "261126041315",
+    "261126041295",
+    "261126040781",
+    "261126038826",
+    "261126037779",
+    "261126037415",
+    "261126037287",
+    "261126036770",
+    "261126034204",
+    "261126034075",
+    "261126033170",
+    "261126032954",
+    "261126031800",
+    "261126031634"
   ],
-  "totalUniqueJobs": 260,
-  "lastSuccessfulAt": "2026-11-30T03:56:59.109Z",
+  "totalUniqueJobs": 280,
+  "lastSuccessfulAt": "2026-11-30T03:57:11.713Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-13?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-14?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
