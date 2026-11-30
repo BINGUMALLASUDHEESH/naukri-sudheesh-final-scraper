@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 72,
-  "lastPageFingerprint": "b0539e42e83e1332a2b94c2d2b1efb65126e49bfd678074f901bb0450a212211",
+  "lastProcessedPage": 73,
+  "lastPageFingerprint": "d209f7f7d1596e74c90dd2a28185204490a14ac888528d77a0b7c18daa581a1b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3465,6 +3465,55 @@
         "Tax Return Preparation- Night shift"
       ],
       "fingerprint": "b0539e42e83e1332a2b94c2d2b1efb65126e49bfd678074f901bb0450a212211"
+    },
+    {
+      "pageNumber": 73,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "011126002945",
+        "011026503993",
+        "011026503848",
+        "011026502939",
+        "011026015260",
+        "311026009979",
+        "311026007466",
+        "310826502778",
+        "301224500473",
+        "301026037252",
+        "301026028115",
+        "301026019661",
+        "301026016612",
+        "301026016414",
+        "301026014183",
+        "301026008279",
+        "301025508050",
+        "301025506931",
+        "301025503077",
+        "300625500837"
+      ],
+      "jobTitles": [
+        "WE ARE Hiring Internships and FULL TIME Employment Opportunities 2027",
+        "Zoho Developer Intern",
+        "Social Media Marketing Intern",
+        "IMMIGRATION LAWYER",
+        "5 Days working -Exciting Opportunity For Freshers - Pocharam Hyderabad",
+        "Area Sales Executive (Indore I Delhi I Mumbai | Jaipur | Hyderabad)",
+        "Domestic Chat process / Email Support / Freshers / Graduate",
+        "Trainee Test Engineer",
+        "Network Engineer - Fresher",
+        "27 , 28 Passout IT & Non IT Freshers _ For Internship & Jobs",
+        "Fresher with Excel- Hyderabad",
+        "Walkin on 31st October For International Voice Process",
+        "Fresher Hiring",
+        "Academic Content Developer",
+        "Executive - Logistics and Transport (Hyderabad)",
+        "Walk-in Drive Dec 3rd - Dec 4th - Software Engineer - Trainee",
+        "Fresher Clinical Research executive",
+        "Lab assistant(Fresher)",
+        "Interns / Freshers",
+        "Marketing Executive"
+      ],
+      "fingerprint": "d209f7f7d1596e74c90dd2a28185204490a14ac888528d77a0b7c18daa581a1b"
     }
   ],
   "processedJobIds": [
@@ -4904,11 +4953,31 @@
     "021126002718",
     "021126001575",
     "020626501218",
-    "011126004044"
+    "011126004044",
+    "011126002945",
+    "011026503993",
+    "011026503848",
+    "011026502939",
+    "011026015260",
+    "311026009979",
+    "311026007466",
+    "310826502778",
+    "301224500473",
+    "301026037252",
+    "301026028115",
+    "301026019661",
+    "301026016612",
+    "301026016414",
+    "301026014183",
+    "301026008279",
+    "301025508050",
+    "301025506931",
+    "301025503077",
+    "300625500837"
   ],
-  "totalUniqueJobs": 1437,
-  "lastSuccessfulAt": "2026-11-30T04:12:15.957Z",
+  "totalUniqueJobs": 1457,
+  "lastSuccessfulAt": "2026-11-30T04:12:29.646Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-72?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-73?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
