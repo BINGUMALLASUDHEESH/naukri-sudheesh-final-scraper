@@ -7,7 +7,7 @@ const { execFileSync } = require('child_process');
 // ------------------------- CONFIG -------------------------
 const CONFIG = {
   // FIRST_PAGE_URL: 'https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0',
-   FIRST_PAGE_URL: 'www.naukri.com/walkin-jobs',
+   FIRST_PAGE_URL: 'https://www.naukri.com/walkin-jobs',
   JOBS_PER_PAGE_FALLBACK: 20,
   CSV_FILE: path.join(__dirname, 'naukri_jobs_all.csv'),
   LEGACY_CSV_FILE: path.join(__dirname, 'naukri_jobs.csv'),
@@ -25,6 +25,7 @@ const CONFIG = {
   WAIT_AFTER_LOAD_MS: 2000,
   RETRIES_PER_PAGE: 3,
   DELAY_BETWEEN_PAGES_MS: 2000,
+  GIT_BATCH_PAGES: 10,
   RESUME: process.env.RESUME !== 'false',
   MAX_PAGES: process.env.MAX_PAGES ? Number.parseInt(process.env.MAX_PAGES, 10) : null,
   MAX_RUNTIME_MS: Number.parseInt(process.env.MAX_RUNTIME_MINUTES, 10) > 0
@@ -656,7 +657,7 @@ function persistProgressToGit() {
       git(['push', 'origin', `HEAD:${branch}`]);
     } catch (pushError) {
       git(['fetch', 'origin', branch]);
-      git(['rebase', `origin/${branch}`]);
+      git(['rebase', '--autostash', 'FETCH_HEAD']);
       git(['push', 'origin', `HEAD:${branch}`]);
     }
     logLine('[GIT] Checkpoint and CSV progress committed and pushed');
@@ -683,7 +684,6 @@ function savePage(data, rows, pageNumber, checkpoint, knownIds) {
   const newIdentityCount = rows.filter((row) => !idsBefore.has(row._identity)).length;
   logLine(`[CSV] Saved page ${pageNumber}; ${newIdentityCount} new job rows, ${rows.length - newIdentityCount} existing rows updated or reused`);
   logLine(`[CHECKPOINT] Page ${pageNumber} saved with ${snapshot.jobIds.length} identities`);
-  persistProgressToGit();
   return addedCount;
 }
 
@@ -717,6 +717,7 @@ async function runScrape() {
 
   const knownIds = new Set(readCsvJobIds());
   if (checkpoint) for (const id of checkpoint.processedJobIds) knownIds.add(String(id));
+  let lastPublishedPage = checkpoint?.lastProcessedPage || 0;
   logLine(`[START] Starting Naukri scraper; resume=${Boolean(checkpoint)}; existing unique job IDs=${knownIds.size}`);
 
   const browser = await chromium.launch({
@@ -784,7 +785,6 @@ async function runScrape() {
         checkpoint.status = 'completed';
         writeCheckpoint(checkpoint);
         logLine(`[DONE] Reached calculated final page ${totalPages}`);
-        persistProgressToGit();
         break;
       }
       const transition = await goToNextPage(page, currentSnapshot);
@@ -792,8 +792,11 @@ async function runScrape() {
         checkpoint.status = 'completed';
         writeCheckpoint(checkpoint);
         logLine(`[DONE] Next button is disabled or unavailable on page ${currentPage}`);
-        persistProgressToGit();
         break;
+      }
+      if (currentPage - lastPublishedPage >= CONFIG.GIT_BATCH_PAGES) {
+        persistProgressToGit();
+        lastPublishedPage = currentPage;
       }
       currentPage += 1;
       data = transition.data;

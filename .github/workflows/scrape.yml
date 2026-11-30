@@ -53,19 +53,24 @@ jobs:
       - name: Save any remaining progress
         if: always()
         run: |
+          if [ ! -f naukri_checkpoint.json ] || [ ! -f naukri_jobs_all.csv ]; then
+            echo 'No saved CSV and checkpoint pair to publish.'
+            exit 0
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for file in naukri_jobs_all.csv naukri_checkpoint.json scrape_log.txt; do
-            if [ -f "$file" ]; then git add -- "$file"; fi
-          done
-          if [ -d screenshots ]; then git add -A -- screenshots; fi
-          if git diff --cached --quiet; then
-            echo 'No remaining progress files to commit.'
-          else
+          git add -- naukri_jobs_all.csv naukri_checkpoint.json
+          if ! git diff --cached --quiet; then
+            if [ -f scrape_log.txt ]; then git add -- scrape_log.txt; fi
             git commit -m "Save Naukri scraper progress"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+          git fetch origin "${GITHUB_REF_NAME}"
+          if git merge-base --is-ancestor HEAD FETCH_HEAD; then
+            echo 'No remaining progress to push.'
+            exit 0
+          fi
+          git rebase --autostash FETCH_HEAD
+          git push origin "HEAD:${GITHUB_REF_NAME}"
 
       - name: Upload logs, checkpoint, CSV, raw pages, and failure screenshots
         if: always()
