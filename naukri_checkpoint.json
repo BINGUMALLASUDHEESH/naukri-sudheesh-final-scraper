@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 29,
-  "lastPageFingerprint": "a56d96bfaf1c633cadf73896d1f613b101a6ee8843ad0e78f2c3cbac65a735b5",
+  "lastProcessedPage": 30,
+  "lastPageFingerprint": "9bd20b2e91692a9852ae1e71af19080188c05d210d2b3bf8cbfcc37d8edfc396",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1386,6 +1386,54 @@
         "Excellent opportunity - Customer support - Domestic BPO"
       ],
       "fingerprint": "a56d96bfaf1c633cadf73896d1f613b101a6ee8843ad0e78f2c3cbac65a735b5"
+    },
+    {
+      "pageNumber": 30,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-30?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231126006998",
+        "231126006692",
+        "231126004795",
+        "231026912016",
+        "231026019348",
+        "221126002175",
+        "221126001963",
+        "221126001712",
+        "221126001232",
+        "221026034598",
+        "221026034350",
+        "221026032642",
+        "221026019286",
+        "221026017259",
+        "211126504495",
+        "211126504434",
+        "211126502350",
+        "211126016588",
+        "211126016293",
+        "211126016279"
+      ],
+      "jobTitles": [
+        "Digital Marketing Intern",
+        "Content Creation Intern",
+        "Hiring Freshers For BPO  Voice process",
+        "Associate II, Securities Operations",
+        "It Fresher",
+        "Operations Intern",
+        "Telecaller Internship",
+        "Walk-in || Recruiter Specialist",
+        "Hr Assistant",
+        "Mapping Non-Voice process -Fresher",
+        "AR Calling,",
+        "Fresher (BCom/ BA/B.Sc./ BFA/BBA)",
+        "Customer Support Executive",
+        "Domestic voice process-5 Days working-Day shift-2-way cab-Pocharam",
+        "Associate - Communication & Branding",
+        "Design Engineer",
+        "CAE\\/FEA Engineer Trainee",
+        "Hiring For International Semi-voice Process Executive",
+        "Loan Officer"
+      ],
+      "fingerprint": "9bd20b2e91692a9852ae1e71af19080188c05d210d2b3bf8cbfcc37d8edfc396"
     }
   ],
   "processedJobIds": [
@@ -1966,11 +2014,31 @@
     "231126018886",
     "231126017111",
     "231126007294",
-    "231126007201"
+    "231126007201",
+    "231126006998",
+    "231126006692",
+    "231126004795",
+    "231026912016",
+    "231026019348",
+    "221126002175",
+    "221126001963",
+    "221126001712",
+    "221126001232",
+    "221026034598",
+    "221026034350",
+    "221026032642",
+    "221026019286",
+    "221026017259",
+    "211126504495",
+    "211126504434",
+    "211126502350",
+    "211126016588",
+    "211126016293",
+    "211126016279"
   ],
-  "totalUniqueJobs": 578,
-  "lastSuccessfulAt": "2026-11-30T04:00:26.903Z",
+  "totalUniqueJobs": 598,
+  "lastSuccessfulAt": "2026-11-30T04:00:39.622Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-29?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-30?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
