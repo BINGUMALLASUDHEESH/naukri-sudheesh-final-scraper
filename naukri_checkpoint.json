@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 90,
-  "lastPageFingerprint": "6ce9e45072115950af715dc740d8fcf7febcb289fde998ad9854a45d075c188d",
+  "lastProcessedPage": 91,
+  "lastPageFingerprint": "b954cd45baec9003765fe10182bf616dd83c5c0b3c4c6e449309efb24551bbc7",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4346,6 +4346,55 @@
         "Associate - Food & Beverage ( Freshers Can Apply ) Hyderabad & Vizag"
       ],
       "fingerprint": "6ce9e45072115950af715dc740d8fcf7febcb289fde998ad9854a45d075c188d"
+    },
+    {
+      "pageNumber": 91,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-91?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "221026027326",
+        "220726017609",
+        "220525018959",
+        "220323004328",
+        "191026002178",
+        "190626004960",
+        "181123002155",
+        "180626005166",
+        "180625015267",
+        "170826004881",
+        "170726013757",
+        "170626023472",
+        "160726021709",
+        "160726008028",
+        "141224003494",
+        "141126013972",
+        "141126013404",
+        "141126012546",
+        "141126009255",
+        "141126007494"
+      ],
+      "jobTitles": [
+        "Junior Commis Chef Require To Work in Hyderabad and Vizag location",
+        "Bulk Hiring-Domestic voice process -Day shift-Hindi/Malayalam",
+        "Clinical Research Associate- Biotech/ Biochem/Chemistry/ Microbiology",
+        "Domestic BPO- English & Hindi - Customer Support Role",
+        "Non Voice Process, Semi Voice, email Process, Freshers , Graduate",
+        "BTL Marketing Internship",
+        "Walk in interview For English & Hindi - BPO- Customer Service",
+        "Urgent hiring | customer support- Hyderabad |Pocharam | 2 Way cab",
+        "Hiring Clinical Data Analyst - M.Pharmacy - Freshers",
+        "Performance Marketing Intern",
+        "Domestic voice - Tamil / Malayalam /Kannada - BPO - Hyderabad",
+        "Fresher / 12 Pass / Graduate / UnderGraduate - Female Only",
+        "Production Chemist Fresher - B.pharmacy / B.Sc,M.Pharma/M.Sc Chemistry",
+        "Quality Assurance - Q.A/Urgent Requirement /API /Formulation/Freshers",
+        "Hiring For Customer support- English + Hindi - Domestic BPO",
+        "Internship Trainee",
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Customer Service Voice Process - 1year exp",
+        "HR Exec/ Human Resources Executive/ recruiter/HR Fresher",
+        "Content Moderator / Mapping / International Non Voice / Chat process"
+      ],
+      "fingerprint": "b954cd45baec9003765fe10182bf616dd83c5c0b3c4c6e449309efb24551bbc7"
     }
   ],
   "processedJobIds": [
@@ -6145,11 +6194,31 @@
     "231026026039",
     "230626004267",
     "230426035807",
-    "221026028609"
+    "221026028609",
+    "221026027326",
+    "220726017609",
+    "220525018959",
+    "220323004328",
+    "191026002178",
+    "190626004960",
+    "181123002155",
+    "180626005166",
+    "180625015267",
+    "170826004881",
+    "170726013757",
+    "170626023472",
+    "160726021709",
+    "160726008028",
+    "141224003494",
+    "141126013972",
+    "141126013404",
+    "141126012546",
+    "141126009255",
+    "141126007494"
   ],
-  "totalUniqueJobs": 1797,
-  "lastSuccessfulAt": "2026-11-30T04:16:15.609Z",
+  "totalUniqueJobs": 1817,
+  "lastSuccessfulAt": "2026-11-30T04:16:28.720Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-91?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
