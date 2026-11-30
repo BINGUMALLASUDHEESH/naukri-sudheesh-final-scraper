@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 50,
-  "lastPageFingerprint": "6adfd0d9f5899bb345fb0fe28cd9cbb7cff837aefb0e685dcdfa1893b75ab9c1",
+  "lastProcessedPage": 51,
+  "lastPageFingerprint": "d73297428bde3518f5e20094fc90f0b171c113bcaa5dea0a5051bae429faf875",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2400,6 +2400,55 @@
         "Intern"
       ],
       "fingerprint": "6adfd0d9f5899bb345fb0fe28cd9cbb7cff837aefb0e685dcdfa1893b75ab9c1"
+    },
+    {
+      "pageNumber": 51,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-51?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "250926501261",
+        "250826012142",
+        "241026004845",
+        "241025021656",
+        "240726505750",
+        "240626502790",
+        "240626008887",
+        "240323004147",
+        "231026503889",
+        "231026502510",
+        "231026500914",
+        "230926501506",
+        "230926013331",
+        "230626506926",
+        "230626504101",
+        "221126004035",
+        "221126002892",
+        "221126002799",
+        "221026018135",
+        "220126041973"
+      ],
+      "jobTitles": [
+        "Robotics Prototyping Intern",
+        "Walk-in || Freshe/Exp Hiring | Non Voice Process | UpTo 5 LPA",
+        "Us IT Bench Sales Recruiter",
+        "Sales Development Representative",
+        "Tele counsellor",
+        "Software Development Engineer 1 (SDE-1)",
+        "Opportunity For Freshers - Lead Specialist GES Q2C Order Management",
+        "Domestic BPO- English + Hindi - Customer service- Voice Process",
+        "R & D Project Management Trainee",
+        "Field Service Engineer",
+        "R & D Technology Transfer Trainee",
+        "Intern Optometrist - Clinical Research",
+        "Mega Hiring!!!! | International Voice Process executive",
+        "Dotnet Developer",
+        "Junior Scientist Peptide binding assays",
+        "Domestic Voice Process / Easy Selection / Day Shift",
+        "Data Entry | Tamil Voice Process | Fresher (Chennai)",
+        "Only Daily Zoom-International Voice / Semi Voice / Chat process / BP0",
+        "Walk-in || Customer Care Executive",
+        "Jr. US IT Recruiter"
+      ],
+      "fingerprint": "d73297428bde3518f5e20094fc90f0b171c113bcaa5dea0a5051bae429faf875"
     }
   ],
   "processedJobIds": [
@@ -3400,11 +3449,31 @@
     "260826009464",
     "260626004561",
     "260625015393",
-    "250926501640"
+    "250926501640",
+    "250926501261",
+    "250826012142",
+    "241026004845",
+    "241025021656",
+    "240726505750",
+    "240626502790",
+    "240626008887",
+    "240323004147",
+    "231026503889",
+    "231026502510",
+    "231026500914",
+    "230926501506",
+    "230926013331",
+    "230626506926",
+    "230626504101",
+    "221126004035",
+    "221126002892",
+    "221126002799",
+    "221026018135",
+    "220126041973"
   ],
-  "totalUniqueJobs": 998,
-  "lastSuccessfulAt": "2026-11-30T04:05:04.123Z",
+  "totalUniqueJobs": 1018,
+  "lastSuccessfulAt": "2026-11-30T04:05:18.423Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-50?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-51?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
