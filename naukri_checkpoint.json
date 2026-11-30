@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 49,
-  "lastPageFingerprint": "21ea99aed672d1668809dd5430ddc6c87b4130322270bf40914562676b8cf204",
+  "lastProcessedPage": 50,
+  "lastPageFingerprint": "6adfd0d9f5899bb345fb0fe28cd9cbb7cff837aefb0e685dcdfa1893b75ab9c1",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2351,6 +2351,55 @@
         "Unity Game Developer (Fresher)"
       ],
       "fingerprint": "21ea99aed672d1668809dd5430ddc6c87b4130322270bf40914562676b8cf204"
+    },
+    {
+      "pageNumber": 50,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-50?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "280726007610",
+        "280526018923",
+        "280126013058",
+        "280126010654",
+        "271026503650",
+        "271026018106",
+        "270526023509",
+        "261225015177",
+        "261026501957",
+        "261026501919",
+        "261026029366",
+        "261026010669",
+        "260925016323",
+        "260826502312",
+        "260826500607",
+        "260826009733",
+        "260826009464",
+        "260626004561",
+        "260625015393",
+        "250926501640"
+      ],
+      "jobTitles": [
+        "Bulk hiring - BPO / Call center / Day shift / Freshers -Salary 14k-22k",
+        "Immediate openings For Freshers: US IT Recruiter/BPO positions.",
+        "Human Resource Recruiter Intern",
+        "Digital Marketing Intern",
+        "Accounts Receivable Associate",
+        "Walk-in || Fresher Walkin-Drive-ctc 3.2 LPA To 5 LPA | Non Voice | Voice",
+        "Fresher Anaesthetist To Work in Care Hospitals at Hyderabad",
+        "SEO Specialist Intern",
+        "Solar Technician",
+        "Sales Trainee/Officer",
+        "Process Executive",
+        "Maths And Science Teacher",
+        "Technical Recruiter (Work from Office) -26 or 25 Passout Freshers Only",
+        "Motion/Video Graphics & Graphic Designer",
+        "Fellow - Gaming, SportsTech & MediaTech (GSM)",
+        "Customer Support Voice Process -English and Hindi -Bulk Hiring.",
+        "B2B TeleSales",
+        "5 Days working - Domestic Voice Process | Pocharam -2 Way cab",
+        "N.Field Sales Executive",
+        "Intern"
+      ],
+      "fingerprint": "6adfd0d9f5899bb345fb0fe28cd9cbb7cff837aefb0e685dcdfa1893b75ab9c1"
     }
   ],
   "processedJobIds": [
@@ -3331,11 +3380,31 @@
     "281026501402",
     "281026006505",
     "280926504315",
-    "280926500570"
+    "280926500570",
+    "280726007610",
+    "280526018923",
+    "280126013058",
+    "280126010654",
+    "271026503650",
+    "271026018106",
+    "270526023509",
+    "261225015177",
+    "261026501957",
+    "261026501919",
+    "261026029366",
+    "261026010669",
+    "260925016323",
+    "260826502312",
+    "260826500607",
+    "260826009733",
+    "260826009464",
+    "260626004561",
+    "260625015393",
+    "250926501640"
   ],
-  "totalUniqueJobs": 978,
-  "lastSuccessfulAt": "2026-11-30T04:04:50.485Z",
+  "totalUniqueJobs": 998,
+  "lastSuccessfulAt": "2026-11-30T04:05:04.123Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-49?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-50?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
