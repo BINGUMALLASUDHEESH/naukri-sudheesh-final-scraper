@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 42,
-  "lastPageFingerprint": "8c39fd2b71b2b5966c9586dcd9614a1dd6000c1ad440fd3c98e28fa3d1dbed8f",
+  "lastProcessedPage": 43,
+  "lastPageFingerprint": "b72e68eaba8b5d05baf60a8d8862da232448f3b0697aa1f90acdf99ab8bffffb",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2011,6 +2011,55 @@
         "Bengali/ Marathi /Oriya/ Hindi/Tamil, Assamese Voice process"
       ],
       "fingerprint": "8c39fd2b71b2b5966c9586dcd9614a1dd6000c1ad440fd3c98e28fa3d1dbed8f"
+    },
+    {
+      "pageNumber": 43,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "151126002547",
+        "151126002535",
+        "151126002481",
+        "151126002468",
+        "141126008902",
+        "131026037000",
+        "131026013582",
+        "130826024579",
+        "121026015424",
+        "120826022100",
+        "111126011051",
+        "101126015988",
+        "101126012624",
+        "100726018810",
+        "100426019614",
+        "080826008326",
+        "080826007955",
+        "080525000184",
+        "071126005416",
+        "070726024553"
+      ],
+      "jobTitles": [
+        "Chat Support Executive",
+        "Technical Support Specialist",
+        "Chat Support Executive || International BPO",
+        "Non Voice Customer Service Executive",
+        "Freshers Alert ||Hyd || Vizag || Coim || Upto 36k  Take home||",
+        "International Recruiter - Hyderabad (Somajiguda)",
+        "ITI & Diploma Trainees 2026 Freshers | Technical Operations",
+        "Process Associate Non-Tech Fresher (Hyderabad Location)",
+        "Customer Service Executive",
+        "Fresher Anaesthetist To Work in Rainbow Hospitals at Hyderabad",
+        "HR Recruiter || UPTO 20K Take Home || Day Shift || Incentives",
+        "Mba Fresher",
+        "International Chat Process || Cab || UPTO 3.5 LPA || Freshers",
+        "Tamil voice Process- Customer support- BPO-Chennai/Hyderabad",
+        "International Voice Process Executive",
+        "Pharmacist Trainee(Male)",
+        "Pharmacist",
+        "Business Development Associate (Fresher)",
+        "International Semi Voice process",
+        "Recruiter"
+      ],
+      "fingerprint": "b72e68eaba8b5d05baf60a8d8862da232448f3b0697aa1f90acdf99ab8bffffb"
     }
   ],
   "processedJobIds": [
@@ -2851,11 +2900,31 @@
     "161026004437",
     "160326011539",
     "151126003605",
-    "151126002989"
+    "151126002989",
+    "151126002547",
+    "151126002535",
+    "151126002481",
+    "151126002468",
+    "141126008902",
+    "131026037000",
+    "131026013582",
+    "130826024579",
+    "121026015424",
+    "120826022100",
+    "111126011051",
+    "101126015988",
+    "101126012624",
+    "100726018810",
+    "100426019614",
+    "080826008326",
+    "080826007955",
+    "080525000184",
+    "071126005416",
+    "070726024553"
   ],
-  "totalUniqueJobs": 838,
-  "lastSuccessfulAt": "2026-11-30T04:03:14.326Z",
+  "totalUniqueJobs": 858,
+  "lastSuccessfulAt": "2026-11-30T04:03:27.800Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-42?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
