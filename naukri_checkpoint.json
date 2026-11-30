@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 43,
-  "lastPageFingerprint": "b72e68eaba8b5d05baf60a8d8862da232448f3b0697aa1f90acdf99ab8bffffb",
+  "lastProcessedPage": 44,
+  "lastPageFingerprint": "eccc3fdc972d6fa47e7b7e326fe33b75875a2479716786293e1f84b3299ed593",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2060,6 +2060,55 @@
         "Recruiter"
       ],
       "fingerprint": "b72e68eaba8b5d05baf60a8d8862da232448f3b0697aa1f90acdf99ab8bffffb"
+    },
+    {
+      "pageNumber": 44,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "070726002581",
+        "061126000115",
+        "061026008772",
+        "060125012736",
+        "051026016293",
+        "051026012385",
+        "051026005093",
+        "050326011341",
+        "040826030081",
+        "031026008598",
+        "020926010961",
+        "020926010864",
+        "020226007235",
+        "011026038539",
+        "011026034866",
+        "271126014827",
+        "241126023995",
+        "231026028614",
+        "221126004176",
+        "211126009041"
+      ],
+      "jobTitles": [
+        "Mega Walkin Urgent Hiring -Immediate joiners | Freshers-Voice process",
+        "Executive - HIM",
+        "Us It Recruiter",
+        "Diploma Engineer Trainee (Freshers)",
+        "US Taxation (Voice Process)",
+        "Customer Support Executive",
+        "Walk-in || Freshers (Mechanical/Electrical)",
+        "It Recruiter",
+        "International Voice Process Executive",
+        "International Voice Process Executive -(Hyderabad)",
+        "Urgent Hiring - Domectic voice process - Chennai/Hyderabad/Bangalore",
+        "Domestic BPO- Customer Support-- Bulk Hiring- Hiring Freshers",
+        "Business Development Executive - Urgent Hiring - CTC 6.5-7.5",
+        "International Blended Process (Hyderabad)",
+        "International Non-Voice (Hyderabad)",
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Telesales Executives -Freshers & Experienced",
+        "Network Engineer L3",
+        "Customer Support Executive || International BPO",
+        "International Email & Chat Support || Freshers & Exp || HYD || 4.5 LPA"
+      ],
+      "fingerprint": "eccc3fdc972d6fa47e7b7e326fe33b75875a2479716786293e1f84b3299ed593"
     }
   ],
   "processedJobIds": [
@@ -2920,11 +2969,31 @@
     "080826007955",
     "080525000184",
     "071126005416",
-    "070726024553"
+    "070726024553",
+    "070726002581",
+    "061126000115",
+    "061026008772",
+    "060125012736",
+    "051026016293",
+    "051026012385",
+    "051026005093",
+    "050326011341",
+    "040826030081",
+    "031026008598",
+    "020926010961",
+    "020926010864",
+    "020226007235",
+    "011026038539",
+    "011026034866",
+    "271126014827",
+    "241126023995",
+    "231026028614",
+    "221126004176",
+    "211126009041"
   ],
-  "totalUniqueJobs": 858,
-  "lastSuccessfulAt": "2026-11-30T04:03:27.800Z",
+  "totalUniqueJobs": 878,
+  "lastSuccessfulAt": "2026-11-30T04:03:41.525Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-43?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
