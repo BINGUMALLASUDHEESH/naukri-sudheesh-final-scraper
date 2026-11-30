@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 68,
-  "lastPageFingerprint": "974b5f132d3fbcc3f5608af9a5e5f6fc73b57f8cb2d55a8915e4725db798f999",
+  "lastProcessedPage": 69,
+  "lastPageFingerprint": "f07ade1fc02be1189ee691168fd3d43286ae5a6c231b38344ad0cc760f2b0a10",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3271,6 +3271,55 @@
         "Industrial Engineer"
       ],
       "fingerprint": "974b5f132d3fbcc3f5608af9a5e5f6fc73b57f8cb2d55a8915e4725db798f999"
+    },
+    {
+      "pageNumber": 69,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-69?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "051126033193",
+        "051126032218",
+        "051126028507",
+        "051126019849",
+        "051126015976",
+        "051126014942",
+        "051126010318",
+        "051126010153",
+        "051126009851",
+        "051026504008",
+        "041126501981",
+        "041126500929",
+        "041126500789",
+        "041126028020",
+        "041126027869",
+        "041126027301",
+        "041126027259",
+        "041126026860",
+        "041126025691",
+        "041126025478"
+      ],
+      "jobTitles": [
+        "Business Development Trainee",
+        "Customer Support",
+        "HR Recruiter Role || Only Female || Day Shifts || Up To 40k In hand",
+        "BDE  & Outreach Executive",
+        "Hiring For International voice process",
+        "International Voice process",
+        "Wanted Lab technician, Radiology technician, MLT, Bsc MLT, DMLT",
+        "Customer Service Executive_ Hyderabad",
+        "Walk-in || Immediate job opportunities For fresher/Experinced",
+        "Software Engineer Intern",
+        "Sr Analyst - National - ASU - Forensics - Discovery",
+        "Marketing Executive",
+        "Mechanical Engineering Professional",
+        "Relationship Manager",
+        "Customer Service Executive @Hyderabad",
+        "Customer Service Executive",
+        "Zomato Process hiring Customer Service Executive.",
+        "Urgent Hiring For International Voice & Chat Process | Hyderabad",
+        "International Voice Process Customer || fresher || Upto 3.7LPA || CAB",
+        "International voice process || 3.7 LPA FIXED || CAB || Freshers"
+      ],
+      "fingerprint": "f07ade1fc02be1189ee691168fd3d43286ae5a6c231b38344ad0cc760f2b0a10"
     }
   ],
   "processedJobIds": [
@@ -4630,11 +4679,31 @@
     "051126037117",
     "051126035778",
     "051126035692",
-    "051126035274"
+    "051126035274",
+    "051126033193",
+    "051126032218",
+    "051126028507",
+    "051126019849",
+    "051126015976",
+    "051126014942",
+    "051126010318",
+    "051126010153",
+    "051126009851",
+    "051026504008",
+    "041126501981",
+    "041126500929",
+    "041126500789",
+    "041126028020",
+    "041126027869",
+    "041126027301",
+    "041126027259",
+    "041126026860",
+    "041126025691",
+    "041126025478"
   ],
-  "totalUniqueJobs": 1357,
-  "lastSuccessfulAt": "2026-11-30T04:11:19.864Z",
+  "totalUniqueJobs": 1377,
+  "lastSuccessfulAt": "2026-11-30T04:11:34.012Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-68?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-69?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
