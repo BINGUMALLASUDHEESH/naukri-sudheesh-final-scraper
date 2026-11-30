@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 18,
-  "lastPageFingerprint": "85ee978b683e7b569e284967ff1374b72bf2b7587cfbcd190a8b7e2a2305b306",
+  "lastProcessedPage": 19,
+  "lastPageFingerprint": "3a2319d41d312b84ec21ba7b9a58d6bf02eb1c67e3a3708898ad589429394eec",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -855,6 +855,55 @@
         "HR Recruiter | Female Candidates | DAY SHIFT"
       ],
       "fingerprint": "85ee978b683e7b569e284967ff1374b72bf2b7587cfbcd190a8b7e2a2305b306"
+    },
+    {
+      "pageNumber": 19,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "251126011975",
+        "251126011927",
+        "251126011730",
+        "251126011621",
+        "251126011587",
+        "251126011063",
+        "251126009716",
+        "251126000043",
+        "241126030156",
+        "241126029106",
+        "241126028068",
+        "241126027909",
+        "241126027863",
+        "241126027252",
+        "241126027149",
+        "241126027112",
+        "241126027032",
+        "241126025974",
+        "241126025733",
+        "241126025577"
+      ],
+      "jobTitles": [
+        "Production Associate(male)",
+        "Business Development Executive",
+        "EV Vehicle Sales",
+        "Fresher / Graduate / Customer Support Chat / Voice / International BPO",
+        "Hiring Freshers/ BCom/ B.Sc/ MBA/ MSc/ Chennai/ Immediate",
+        "Hiring Freshers # International Non-Voice Process , Google # MNCs",
+        "Jobs For Bsc Nursing, Msc Nursing, GNM, DGNM & ANM  For Medical Coding",
+        "Walk-in || Fresher Graduate",
+        "Customer Support Executive",
+        "Bench Sales Recruiter",
+        "Walk-in || Mega Walkin Drive For International Chat Blended Voice Process  | HYD",
+        "Sales Executive- EV Commercial Vehicle",
+        "Medical Representative - Dermatology Cosmetics",
+        "Patient Counsellor",
+        "Walk-in || Online Education Counsellor  IT Courses",
+        "Content Moderator|| Gujarati and Arabic || 3.2LPA || Freshers || HYD",
+        "Mis Executive",
+        "Domestic IT Recruiter",
+        "Hiring For HR recruiter",
+        "Fresher Graduate (BRE)sales in office"
+      ],
+      "fingerprint": "3a2319d41d312b84ec21ba7b9a58d6bf02eb1c67e3a3708898ad589429394eec"
     }
   ],
   "processedJobIds": [
@@ -1217,11 +1266,31 @@
     "251126013626",
     "251126013384",
     "251126012889",
-    "251126012015"
+    "251126012015",
+    "251126011975",
+    "251126011927",
+    "251126011730",
+    "251126011621",
+    "251126011587",
+    "251126011063",
+    "251126009716",
+    "251126000043",
+    "241126030156",
+    "241126029106",
+    "241126028068",
+    "241126027909",
+    "241126027863",
+    "241126027252",
+    "241126027149",
+    "241126027112",
+    "241126027032",
+    "241126025974",
+    "241126025733",
+    "241126025577"
   ],
-  "totalUniqueJobs": 360,
-  "lastSuccessfulAt": "2026-11-30T03:58:01.357Z",
+  "totalUniqueJobs": 380,
+  "lastSuccessfulAt": "2026-11-30T03:58:13.753Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
