@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 41,
-  "lastPageFingerprint": "a3664b6dee31095c28d01d2813cfa4e37850bc8c4d9995c5d2996da1eefda3ec",
+  "lastProcessedPage": 42,
+  "lastPageFingerprint": "8c39fd2b71b2b5966c9586dcd9614a1dd6000c1ad440fd3c98e28fa3d1dbed8f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1962,6 +1962,55 @@
         "Business Development Executive"
       ],
       "fingerprint": "a3664b6dee31095c28d01d2813cfa4e37850bc8c4d9995c5d2996da1eefda3ec"
+    },
+    {
+      "pageNumber": 42,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-42?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "161126009020",
+        "161126008681",
+        "161126008387",
+        "161126007489",
+        "161126006452",
+        "161126005860",
+        "161126005617",
+        "161126005459",
+        "161126004546",
+        "161126004144",
+        "161126002801",
+        "161126002683",
+        "161126002655",
+        "161126002118",
+        "161126001424",
+        "161126001422",
+        "161026004437",
+        "160326011539",
+        "151126003605",
+        "151126002989"
+      ],
+      "jobTitles": [
+        "Hiring Freshers : International Voice Process || Multiple Locations ||",
+        "Non voice- Content Review(Gujarati speaking skills)//3.2lpa//Freshers",
+        "Field Sales Executive",
+        "Inside Sales Associate",
+        "Customer Support Executive",
+        "US Healthcare Junior Revenue Cycle Representative",
+        "Talent Acquisition Executive",
+        "Urgent Hiring | Customer Support Executive",
+        "Business Development Associate",
+        "Walk-in || Mechanical Trainee - Subros Limited",
+        "US Banking Voice Process, Excellent comm req, Sal 4.5 lpa, US Shift",
+        "Walk-in || Sales Executive And Telecaller",
+        "Domestic voice Process|| Freshers and Exp|| Hyd ||Day Shift||",
+        "Jobs For Nutrition & Dietetics,Food Technology Grad For Medical Coding",
+        "Chartered Accountant R2R Operations",
+        "Semi Qualified Chartered Accountant",
+        "Freshers Hiring For International Process (Hyderabad)",
+        "International Voice Process",
+        "Java Full Stack Developer (React) | 0-1 Years",
+        "Bengali/ Marathi /Oriya/ Hindi/Tamil, Assamese Voice process"
+      ],
+      "fingerprint": "8c39fd2b71b2b5966c9586dcd9614a1dd6000c1ad440fd3c98e28fa3d1dbed8f"
     }
   ],
   "processedJobIds": [
@@ -2782,11 +2831,31 @@
     "161126013206",
     "161126011098",
     "161126010779",
-    "161126009885"
+    "161126009885",
+    "161126009020",
+    "161126008681",
+    "161126008387",
+    "161126007489",
+    "161126006452",
+    "161126005860",
+    "161126005617",
+    "161126005459",
+    "161126004546",
+    "161126004144",
+    "161126002801",
+    "161126002683",
+    "161126002655",
+    "161126002118",
+    "161126001424",
+    "161126001422",
+    "161026004437",
+    "160326011539",
+    "151126003605",
+    "151126002989"
   ],
-  "totalUniqueJobs": 818,
-  "lastSuccessfulAt": "2026-11-30T04:03:01.460Z",
+  "totalUniqueJobs": 838,
+  "lastSuccessfulAt": "2026-11-30T04:03:14.326Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-41?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-42?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
