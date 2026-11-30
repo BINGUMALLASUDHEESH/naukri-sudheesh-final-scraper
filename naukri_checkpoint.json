@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 66,
-  "lastPageFingerprint": "5dac410d87a4e1586ffa75d048ecc604d2126d0e917400cc82fd9b14fbadfdb0",
+  "lastProcessedPage": 67,
+  "lastPageFingerprint": "8bedce6637993ed50a9273eb73f67203676aae6657a98439276e266a4194bbed",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3174,6 +3174,55 @@
         "Customer Support - International Non Voice Process (Hybrid)"
       ],
       "fingerprint": "5dac410d87a4e1586ffa75d048ecc604d2126d0e917400cc82fd9b14fbadfdb0"
+    },
+    {
+      "pageNumber": 67,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-67?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "061126023719",
+        "061126021382",
+        "061126013159",
+        "061126013012",
+        "061126012447",
+        "061126012305",
+        "061126012278",
+        "061126011838",
+        "061126011800",
+        "061126011740",
+        "061126009274",
+        "061126009130",
+        "061126009059",
+        "061026501821",
+        "061026022611",
+        "061026015924",
+        "061026012933",
+        "061026012579",
+        "061026008751",
+        "061026004876"
+      ],
+      "jobTitles": [
+        "International Non-Voice Process (Hybrid)",
+        "Program Registration Expert",
+        "Business Development Executive",
+        "Domestic (Voice Process) || Freshers || 2 way cab || Day shift",
+        "Robotic Trainer",
+        "Sales Executive",
+        "Voice Process Executive",
+        "Walkin drive - Hiring Mapping Freshers(Non B.Tech)",
+        "Phone Banking Officer",
+        "Invoice Executive Manufacturing",
+        "Medical Coding Jobs For Anesthesiologist,Perfusionist,Cardiac Tech",
+        "Opening For Biotechnology Engineer & Biomedical Engineer",
+        "Hindi Voice Process | Fresher| 16k | 5Days Work |2 Way Cab  | Pocharam",
+        "Recruiter Intern",
+        "Walk-in || Mega Hiring For Freshers",
+        "Sales Apprentice- Home Loan-Freshers only",
+        "International Voice Process Executive",
+        "Hiring Alert- 5 Days working - Pocharam, Hyderabad - 2 Way cab",
+        "Customer Support Executive international process",
+        "Nonvoice/Chat process Hyderbad location salary 5lks"
+      ],
+      "fingerprint": "8bedce6637993ed50a9273eb73f67203676aae6657a98439276e266a4194bbed"
     }
   ],
   "processedJobIds": [
@@ -4493,11 +4542,31 @@
     "070126008794",
     "061126501009",
     "061126024761",
-    "061126024623"
+    "061126024623",
+    "061126023719",
+    "061126021382",
+    "061126013159",
+    "061126013012",
+    "061126012447",
+    "061126012305",
+    "061126012278",
+    "061126011838",
+    "061126011800",
+    "061126011740",
+    "061126009274",
+    "061126009130",
+    "061126009059",
+    "061026501821",
+    "061026022611",
+    "061026015924",
+    "061026012933",
+    "061026012579",
+    "061026008751",
+    "061026004876"
   ],
-  "totalUniqueJobs": 1317,
-  "lastSuccessfulAt": "2026-11-30T04:10:53.253Z",
+  "totalUniqueJobs": 1337,
+  "lastSuccessfulAt": "2026-11-30T04:11:06.491Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-66?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-67?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
