@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 17,
-  "lastPageFingerprint": "a4d024c00fa88aaf722c6ee8d36edd73be14ce37f17b156fb52bf22d3c41f630",
+  "lastProcessedPage": 18,
+  "lastPageFingerprint": "85ee978b683e7b569e284967ff1374b72bf2b7587cfbcd190a8b7e2a2305b306",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -806,6 +806,55 @@
         "Regulatory Affairs Associate"
       ],
       "fingerprint": "a4d024c00fa88aaf722c6ee8d36edd73be14ce37f17b156fb52bf22d3c41f630"
+    },
+    {
+      "pageNumber": 18,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "251126029880",
+        "251126029067",
+        "251126028658",
+        "251126026786",
+        "251126026683",
+        "251126026305",
+        "251126024456",
+        "251126024188",
+        "251126023736",
+        "251126023655",
+        "251126022763",
+        "251126021739",
+        "251126016196",
+        "251126015882",
+        "251126014546",
+        "251126014351",
+        "251126013626",
+        "251126013384",
+        "251126012889",
+        "251126012015"
+      ],
+      "jobTitles": [
+        "Hiring Customer Care Executive - Ameerpet",
+        "International Semi Voice",
+        "Walk-in || US Tax Trainee",
+        "FP&A Intern",
+        "HR Recruiter || Day Shift || UPTO 20k TH || Incentives UPTO 10k",
+        "Steward",
+        "Inside Sales Executive - Males- Night shifts",
+        "Immediate Hiring | HR Recruiter / Talent Acquisition Executive",
+        "HR Recruiter || Day Shift | Up To 30K TH || weekly 4 days working",
+        "Educational Researcher  Pedagogy",
+        "Voice Process | Freshers | UG/G | Hin,Eng | 5Days |2Way Cab | Pocharam",
+        "Female HR Recruiter | Freshers & Graduates | Salary 13K 15K  Incent",
+        "International non voice// semi voice",
+        "Business Development Associate(BDA) - MBA Marketing",
+        "Female HR Recruiters | Freshers/Experienced | Hyderabad | upto 20K",
+        "Hiring For international Voice and Non Voice",
+        "Collection Executive",
+        "Field Sales Executive  EV Commercial Vehicle",
+        "Technical Service Engineer",
+        "HR Recruiter | Female Candidates | DAY SHIFT"
+      ],
+      "fingerprint": "85ee978b683e7b569e284967ff1374b72bf2b7587cfbcd190a8b7e2a2305b306"
     }
   ],
   "processedJobIds": [
@@ -1148,11 +1197,31 @@
     "251126032349",
     "251126031579",
     "251126031423",
-    "251126030037"
+    "251126030037",
+    "251126029880",
+    "251126029067",
+    "251126028658",
+    "251126026786",
+    "251126026683",
+    "251126026305",
+    "251126024456",
+    "251126024188",
+    "251126023736",
+    "251126023655",
+    "251126022763",
+    "251126021739",
+    "251126016196",
+    "251126015882",
+    "251126014546",
+    "251126014351",
+    "251126013626",
+    "251126013384",
+    "251126012889",
+    "251126012015"
   ],
-  "totalUniqueJobs": 340,
-  "lastSuccessfulAt": "2026-11-30T03:57:48.901Z",
+  "totalUniqueJobs": 360,
+  "lastSuccessfulAt": "2026-11-30T03:58:01.357Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-17?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-18?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
