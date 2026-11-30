@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 3,
-  "lastPageFingerprint": "16ebe9fff4956e7ce216b6b2e81612ea9da16aa70fb049be03cebb451b3550cd",
+  "lastProcessedPage": 4,
+  "lastPageFingerprint": "43d82950b17faa39922fb02dd01c99fe2a86845c5791dab69e9b671cd6068880",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -149,6 +149,55 @@
         "Work From Home /Fresher/ Whatsapp Chat Non Voice Process /Remote / WFH"
       ],
       "fingerprint": "16ebe9fff4956e7ce216b6b2e81612ea9da16aa70fb049be03cebb451b3550cd"
+    },
+    {
+      "pageNumber": 4,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "300626008584",
+        "291126002184",
+        "291126001691",
+        "291026920476",
+        "291026032530",
+        "291026009589",
+        "290926035417",
+        "290426019009",
+        "281126015624",
+        "281126015078",
+        "281126014009",
+        "281126012711",
+        "281126010369",
+        "281126008186",
+        "281126008074",
+        "281026009790",
+        "281026002444",
+        "271126955453",
+        "271126955403",
+        "271126955262"
+      ],
+      "jobTitles": [
+        "Pharmacist Trainee",
+        "BPO Voice Process Executives | Fresher and Experience",
+        "Customer Service - Good English Mandatory Voice -Upto 47K",
+        "Apprentice - HR Shared Services (Non-Tech Fresher)",
+        "French Auditor",
+        "US Client Services-Taxation",
+        "Customer Support - Chat | 0-2 yrs | Hyderabad",
+        "Banking Operations Analyst | Freshers |",
+        "Bank Relationship Manager-Branch Banking-Banca channel-Bancassurance",
+        "accounts executive fresher",
+        "Customer support/BPO Voice process - Freshers - Chennai and Hyderabad",
+        "Chat Support Executive-international Process MNC - Ahmedabad",
+        "Mega walkin- Tamil voice process-Day shift - Chennai/Hyderabad",
+        "Hiring - Senior Telugu Telecalling Candidates",
+        "Voice, Semi voice, Blended process and sales hiring, Realestate hiring",
+        "Hiring For an international voice process || Foundever",
+        "PE - Fresher Mapping Role",
+        "Nurse | Fresher | Leading Healthcare Co.",
+        "MBBS Fresher",
+        "Management Trainee - MBA Fresher | HR | BFSI"
+      ],
+      "fingerprint": "43d82950b17faa39922fb02dd01c99fe2a86845c5791dab69e9b671cd6068880"
     }
   ],
   "processedJobIds": [
@@ -211,11 +260,31 @@
     "121026004349",
     "261126913348",
     "261126501646",
-    "301126001539"
+    "301126001539",
+    "300626008584",
+    "291126002184",
+    "291126001691",
+    "291026920476",
+    "291026032530",
+    "291026009589",
+    "290926035417",
+    "290426019009",
+    "281126015624",
+    "281126015078",
+    "281126014009",
+    "281126012711",
+    "281126010369",
+    "281126008186",
+    "281126008074",
+    "281026009790",
+    "281026002444",
+    "271126955453",
+    "271126955403",
+    "271126955262"
   ],
-  "totalUniqueJobs": 60,
-  "lastSuccessfulAt": "2026-11-30T03:54:55.753Z",
+  "totalUniqueJobs": 80,
+  "lastSuccessfulAt": "2026-11-30T03:55:07.683Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-3?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-4?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
