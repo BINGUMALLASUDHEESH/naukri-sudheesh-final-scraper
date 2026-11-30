@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 5,
-  "lastPageFingerprint": "5a507dca60a0cf3c578def77ac118ed7c054ef69fd43f26c2ecb552d2e589db0",
+  "lastProcessedPage": 6,
+  "lastPageFingerprint": "d9e94617623a2b26aea23b74bb1fe308c121adb71e5324e9987a2ff50295d33e",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -247,6 +247,54 @@
         "Science Fresher 2026 batch"
       ],
       "fingerprint": "5a507dca60a0cf3c578def77ac118ed7c054ef69fd43f26c2ecb552d2e589db0"
+    },
+    {
+      "pageNumber": 6,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-6?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126954249",
+        "271126954149",
+        "271126954085",
+        "271126954037",
+        "271126954005",
+        "271126953974",
+        "271126953936",
+        "271126953917",
+        "271126953912",
+        "271126953853",
+        "271126953815",
+        "271126953793",
+        "271126953754",
+        "271126953710",
+        "271126953653",
+        "271126938552",
+        "271126934466",
+        "271126934386",
+        "271126934329",
+        "271126934305"
+      ],
+      "jobTitles": [
+        "SEO Intern",
+        "Bsc - Fresher",
+        "Digital Marketing Intern",
+        "CA, Chartered Accountant Fresher | FMCG MNC",
+        "CA, Chartered Accountant Fresher",
+        "Bsc Nursing Fresher",
+        "Engineering Fresher",
+        "D. Pharm Fresher - Pharmacist",
+        "Commerce Fresher 2026 batch",
+        "Commerce Fresher",
+        "Back Office Executive",
+        "Data Entry Operator",
+        "B.Pharm / M.Pharm Fresher | Leading Healthcare Co.",
+        "Any Fresher",
+        "Back Office Executive | Leading Digital Marketing Co.",
+        "Collection Executive",
+        "Sales Executive",
+        "International Sales Executive",
+        "International Sales Coordinator"
+      ],
+      "fingerprint": "d9e94617623a2b26aea23b74bb1fe308c121adb71e5324e9987a2ff50295d33e"
     }
   ],
   "processedJobIds": [
@@ -349,11 +397,31 @@
     "271126954494",
     "271126954456",
     "271126954353",
-    "271126954269"
+    "271126954269",
+    "271126954249",
+    "271126954149",
+    "271126954085",
+    "271126954037",
+    "271126954005",
+    "271126953974",
+    "271126953936",
+    "271126953917",
+    "271126953912",
+    "271126953853",
+    "271126953815",
+    "271126953793",
+    "271126953754",
+    "271126953710",
+    "271126953653",
+    "271126938552",
+    "271126934466",
+    "271126934386",
+    "271126934329",
+    "271126934305"
   ],
-  "totalUniqueJobs": 100,
-  "lastSuccessfulAt": "2026-11-30T03:55:20.030Z",
+  "totalUniqueJobs": 120,
+  "lastSuccessfulAt": "2026-11-30T03:55:33.041Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-5?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-6?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
