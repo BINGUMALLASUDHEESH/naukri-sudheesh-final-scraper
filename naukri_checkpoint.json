@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 19,
-  "lastPageFingerprint": "3a2319d41d312b84ec21ba7b9a58d6bf02eb1c67e3a3708898ad589429394eec",
+  "lastProcessedPage": 20,
+  "lastPageFingerprint": "ab4ac94f9b80990129508d7d4098cbb13903f64f008f2fca8c2dcda098c0b00f",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -904,6 +904,54 @@
         "Fresher Graduate (BRE)sales in office"
       ],
       "fingerprint": "3a2319d41d312b84ec21ba7b9a58d6bf02eb1c67e3a3708898ad589429394eec"
+    },
+    {
+      "pageNumber": 20,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-20?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "241126025173",
+        "241126024980",
+        "241126024668",
+        "241126024564",
+        "241126024511",
+        "241126023872",
+        "241126023812",
+        "241126023784",
+        "241126023729",
+        "241126023573",
+        "241126023539",
+        "241126023118",
+        "241126021900",
+        "241126021179",
+        "241126020686",
+        "241126020369",
+        "241126020222",
+        "241126019283",
+        "241126017920",
+        "241126017762"
+      ],
+      "jobTitles": [
+        "US Business Tax Associate -CPA OR EA",
+        "Hiring For HR Recruiter || Hyderabad || Female ||",
+        "Hiring - International voice Process // UPTO 3.5 LPA // CAB Facility",
+        "Clinical Research Associate",
+        "Sales Executive",
+        "International VOICE Process",
+        "Walk-in || Telecalling Executive",
+        "Techno Sales Executive",
+        "Amazon US Process hiring Customer Support Executive.",
+        "Medical Representative",
+        "Hdfc Bank hiring Home Loan Officer / Mortgage loan.",
+        "Sales Executive- EV Commercial Vehicle",
+        "Medical Coding Jobs For Nutrition & Dietetics,Food Technology Grad",
+        "System Administrator",
+        "Hiring For HR Recruiter Junior & Senior HR Non IT Recruiter||Hyd||",
+        "Medical Coding Analyst",
+        "Human Resource Recruiter",
+        "Field Sales Executive",
+        "Customer Support Executive - Gujarati"
+      ],
+      "fingerprint": "ab4ac94f9b80990129508d7d4098cbb13903f64f008f2fca8c2dcda098c0b00f"
     }
   ],
   "processedJobIds": [
@@ -1286,11 +1334,31 @@
     "241126027032",
     "241126025974",
     "241126025733",
-    "241126025577"
+    "241126025577",
+    "241126025173",
+    "241126024980",
+    "241126024668",
+    "241126024564",
+    "241126024511",
+    "241126023872",
+    "241126023812",
+    "241126023784",
+    "241126023729",
+    "241126023573",
+    "241126023539",
+    "241126023118",
+    "241126021900",
+    "241126021179",
+    "241126020686",
+    "241126020369",
+    "241126020222",
+    "241126019283",
+    "241126017920",
+    "241126017762"
   ],
-  "totalUniqueJobs": 380,
-  "lastSuccessfulAt": "2026-11-30T03:58:13.753Z",
+  "totalUniqueJobs": 400,
+  "lastSuccessfulAt": "2026-11-30T03:58:26.187Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-19?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-20?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
