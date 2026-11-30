@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 46,
-  "lastPageFingerprint": "5e4078404abb508605dcf559871f263e8f9b395f06a088769a74a038e8ce4130",
+  "lastProcessedPage": 47,
+  "lastPageFingerprint": "acc91fa91feef029d7be4aa2708b6b013ada4c46cc341dff3a6eff9a017724a4",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2206,6 +2206,53 @@
         "Fresher Hiring For Non- Voice Process"
       ],
       "fingerprint": "5e4078404abb508605dcf559871f263e8f9b395f06a088769a74a038e8ce4130"
+    },
+    {
+      "pageNumber": 47,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-47?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "311026009635",
+        "311026005250",
+        "301026929841",
+        "301026927109",
+        "301026927083",
+        "301026505983",
+        "301026504800",
+        "301026030715",
+        "301026030545",
+        "301026030344",
+        "301026030062",
+        "301026029933",
+        "301026027699",
+        "301026025973",
+        "301026025387",
+        "301026021019",
+        "301026019996",
+        "301026014694",
+        "301026013720",
+        "301026011961"
+      ],
+      "jobTitles": [
+        "Accounts & Finance Executive, Freshers, 2026 Can als apply",
+        "Nonvoice/Chat process Hyderbad location salary 5lks",
+        "Sales Executive Medical / Healthcare / Dental",
+        "Sales Executive",
+        "Online Pearls Jewellery Sales Executive (Fresher)",
+        "GRAPHIC DESIGNER",
+        "Customer Support Executive / Inside Sales Executive",
+        "Customer Service Executive",
+        "Customer Support Executive",
+        "Zomato process is hiring Customer Support Executive.",
+        "Zomato is hiring Customer Support Executive.",
+        "Hiring For HR Recruiter || Day Shifts ||",
+        "Fresher openings For Hyderabad",
+        "Walk-in || Sales And Marketing Executive",
+        "HR Recruiter  Female Candidates Preferred||Hyd||Immediate joiners||",
+        "Video Editor",
+        "Graphic Designer",
+        "Network Engineer Executive"
+      ],
+      "fingerprint": "acc91fa91feef029d7be4aa2708b6b013ada4c46cc341dff3a6eff9a017724a4"
     }
   ],
   "processedJobIds": [
@@ -3126,11 +3173,31 @@
     "311026014503",
     "311026014314",
     "311026014126",
-    "311026010365"
+    "311026010365",
+    "311026009635",
+    "311026005250",
+    "301026929841",
+    "301026927109",
+    "301026927083",
+    "301026505983",
+    "301026504800",
+    "301026030715",
+    "301026030545",
+    "301026030344",
+    "301026030062",
+    "301026029933",
+    "301026027699",
+    "301026025973",
+    "301026025387",
+    "301026021019",
+    "301026019996",
+    "301026014694",
+    "301026013720",
+    "301026011961"
   ],
-  "totalUniqueJobs": 918,
-  "lastSuccessfulAt": "2026-11-30T04:04:08.310Z",
+  "totalUniqueJobs": 938,
+  "lastSuccessfulAt": "2026-11-30T04:04:21.757Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-46?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-47?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
