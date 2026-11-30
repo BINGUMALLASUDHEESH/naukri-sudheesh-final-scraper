@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 55,
-  "lastPageFingerprint": "45e788d2152c378ec7f3648bfd4a22c69801806194f567a263fa915b830c9212",
+  "lastProcessedPage": 56,
+  "lastPageFingerprint": "ccee2420c04249ff520bfcdfccd8613e59e5b648acee19b060247227170e15ac",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2643,6 +2643,55 @@
         "Medical Coding Jobs For Pharmacy,Physiotherapy,Nursing,Staff Nurse gra"
       ],
       "fingerprint": "45e788d2152c378ec7f3648bfd4a22c69801806194f567a263fa915b830c9212"
+    },
+    {
+      "pageNumber": 56,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-56?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "141126010508",
+        "141126009647",
+        "141126009082",
+        "141126008808",
+        "141126007974",
+        "141126007637",
+        "141126006459",
+        "141026507063",
+        "141026504232",
+        "141026504145",
+        "141026504137",
+        "141026037486",
+        "141026026380",
+        "141026023679",
+        "141026020334",
+        "140826503166",
+        "140726503692",
+        "140726500159",
+        "140726500158",
+        "140726017446"
+      ],
+      "jobTitles": [
+        "Hiring  International Voice Process | Hyderabad||Max 3lpa- 6.5 lpa||",
+        "Physics Tutor and chemistry",
+        "International voice process ||  upto 6.5 lpa -EXP || 5 LPA- Freshers",
+        "Walkin || International Voice",
+        "Walk In Drive | International Non Voice || Upto 3 LPA | CAB |",
+        "Travel Airline Consultant Fresher",
+        "Medical Representative (BDE)- hyderabad  Hq",
+        "Associate AI Engineer (Fresher)",
+        "SOC Analyst (Fresher)",
+        "Associate Cloud Engineer (Fresher) - AWS / Azure",
+        "Associate QA Automation Engineer (Fresher)",
+        "International Customer Care Executive",
+        "GTM Trainee",
+        "Tamil Voice process - (Customer support) - Hyderabad location",
+        "International Voice Process Executive | Foundever",
+        "Marketing Executive",
+        "PHP Developer Fresher",
+        "Digital Marketing Executive",
+        "Digital Marketing Fresher",
+        "B.com/BA Fresher/PE/International Voice Process (Hindi + English)"
+      ],
+      "fingerprint": "ccee2420c04249ff520bfcdfccd8613e59e5b648acee19b060247227170e15ac"
     }
   ],
   "processedJobIds": [
@@ -3743,11 +3792,31 @@
     "141126012150",
     "141126011908",
     "141126011649",
-    "141126011559"
+    "141126011559",
+    "141126010508",
+    "141126009647",
+    "141126009082",
+    "141126008808",
+    "141126007974",
+    "141126007637",
+    "141126006459",
+    "141026507063",
+    "141026504232",
+    "141026504145",
+    "141026504137",
+    "141026037486",
+    "141026026380",
+    "141026023679",
+    "141026020334",
+    "140826503166",
+    "140726503692",
+    "140726500159",
+    "140726500158",
+    "140726017446"
   ],
-  "totalUniqueJobs": 1098,
-  "lastSuccessfulAt": "2026-11-30T04:08:22.977Z",
+  "totalUniqueJobs": 1118,
+  "lastSuccessfulAt": "2026-11-30T04:08:36.138Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-55?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-56?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
