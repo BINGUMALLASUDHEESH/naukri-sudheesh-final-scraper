@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 10,
-  "lastPageFingerprint": "58153e60e03b1dd3c34fc98b1f9bafa2e3108ec8f8bbc68df7437d5a685c55d9",
+  "lastProcessedPage": 11,
+  "lastPageFingerprint": "166aa509d0112a999566806afcfc260e2af1d059197c6df5f6c0dc35520f2b08",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -467,6 +467,55 @@
         "Customer Support Executive For MakeMyTrip Voice Process"
       ],
       "fingerprint": "58153e60e03b1dd3c34fc98b1f9bafa2e3108ec8f8bbc68df7437d5a685c55d9"
+    },
+    {
+      "pageNumber": 11,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126924006",
+        "271126923771",
+        "271126923651",
+        "271126923287",
+        "271126923189",
+        "271126923145",
+        "271126923100",
+        "271126923059",
+        "271126922888",
+        "271126922188",
+        "271126920786",
+        "271126506910",
+        "271126506862",
+        "271126505132",
+        "271126056852",
+        "271126056649",
+        "271126054288",
+        "271126053978",
+        "271126053451",
+        "271126051746"
+      ],
+      "jobTitles": [
+        "Graduate Trainee",
+        "Debt Settlement Executive",
+        "US SALES Executive",
+        "Urgent Hiring For Telemarketing(VOICE Process)",
+        "Call Center Urgent Opening In Life Insurance -50 Count",
+        "Urgent Hiring For IDFC  Bank Versant 4  Fresher candidates",
+        "Outbound Sales Executive with Attractive Incentives",
+        "Phone Banking Officer (Customer Service & Sales)",
+        "Hiring Customer Support Executives  Traya Process",
+        "Bpo Executive",
+        "Business Executive Associate - Fresher",
+        "Bank Officer Business Account",
+        "Relationship Officer Branch Banking",
+        "GSA - Housekeeping Professional",
+        "Walk-in || Mega Walk-in Drive For International Chat process",
+        "Walk-in International Non - Voice Process",
+        "Walk-in || Mega walk-in interview-1-Dec-26-Hyderabad-Only female -BTech and MCA",
+        "Walk-in || Mega walk-in Interview-1-Dec-26-Hyderabad-Only female BTech & MCA",
+        "International Voice Process Executive",
+        "HR Intern"
+      ],
+      "fingerprint": "166aa509d0112a999566806afcfc260e2af1d059197c6df5f6c0dc35520f2b08"
     }
   ],
   "processedJobIds": [
@@ -669,11 +718,31 @@
     "271126924316",
     "271126924271",
     "271126924189",
-    "271126924140"
+    "271126924140",
+    "271126924006",
+    "271126923771",
+    "271126923651",
+    "271126923287",
+    "271126923189",
+    "271126923145",
+    "271126923100",
+    "271126923059",
+    "271126922888",
+    "271126922188",
+    "271126920786",
+    "271126506910",
+    "271126506862",
+    "271126505132",
+    "271126056852",
+    "271126056649",
+    "271126054288",
+    "271126053978",
+    "271126053451",
+    "271126051746"
   ],
-  "totalUniqueJobs": 200,
-  "lastSuccessfulAt": "2026-11-30T03:56:22.503Z",
+  "totalUniqueJobs": 220,
+  "lastSuccessfulAt": "2026-11-30T03:56:34.853Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-11?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
