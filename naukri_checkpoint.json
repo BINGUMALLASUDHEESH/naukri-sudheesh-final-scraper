@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 94,
-  "lastPageFingerprint": "71895ef06372a41a6c4caf01f7f5168ee9e4f3d1339a8ad754e6e9f7ee870b7d",
+  "lastProcessedPage": 95,
+  "lastPageFingerprint": "6b0448439a9f12a6601f981f6560e9a8af8b0a664d6ceae3c95514943b6ef05c",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4540,6 +4540,55 @@
         "Human Resource Operations Intern"
       ],
       "fingerprint": "71895ef06372a41a6c4caf01f7f5168ee9e4f3d1339a8ad754e6e9f7ee870b7d"
+    },
+    {
+      "pageNumber": 95,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-95?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "021126002309",
+        "021126001556",
+        "020826005075",
+        "020526005101",
+        "011126003452",
+        "011126002943",
+        "311026009675",
+        "311026000287",
+        "301026017329",
+        "301026016676",
+        "291026026798",
+        "291026014723",
+        "291026001539",
+        "251025004447",
+        "251025004443",
+        "251025004347",
+        "131126018886",
+        "130326006008",
+        "130326006005",
+        "130326005995"
+      ],
+      "jobTitles": [
+        "Walk-in || Tele collections and Tele sales/ Field sales/ Voice semi voice process",
+        "Work From Home - Fresher -Remote-Whatsapp Chat Support -Non Voice(WFH)",
+        "Customer Support Executive",
+        "MBA_BBA_B.COM_M.COM_B-TECH-APPLY NOW For Business Associate ROLE!!",
+        "Tele collections and Tele sales/ Field sales/ Voice semi voice process",
+        "Only Daily Zoom - International Non-Voice, Mapping, Content Moderator",
+        "Hiring Alert! Tamil & Malayalam Voice Process | Freshers -Indore",
+        "WALK IN Interview - HINDI,Telugu, English - Telemarketing / Telesales",
+        "Management Trainee",
+        "MLOps Engineer Trainee",
+        "Software Engineer Intern",
+        "Urgent Hiring-HINDI- Telemarketing / Tele sales",
+        "International Non-voice / Mapping / Content -  Attend Zoom Interview",
+        "Fresher / Graduate / Customer Support Chat / Voice / International BPO",
+        "Fresher / Graduate / Customer Service Chat / Voice / International BPO",
+        "Fresher / Graduate / Customer Care Chat / Voice / International BPO",
+        "Online interview-Tamil voice - Indore -Flight tickets will Be provided",
+        "International BPO - Customer Service Executive - Voice / chat /Blended",
+        "International BPO - Customer Support Executive - Voice Process",
+        "International BPO / Call Center / Customer Support - Voice Process"
+      ],
+      "fingerprint": "6b0448439a9f12a6601f981f6560e9a8af8b0a664d6ceae3c95514943b6ef05c"
     }
   ],
   "processedJobIds": [
@@ -6418,11 +6467,31 @@
     "030523006125",
     "030123008764",
     "021126021357",
-    "021126010205"
+    "021126010205",
+    "021126002309",
+    "021126001556",
+    "020826005075",
+    "020526005101",
+    "011126003452",
+    "011126002943",
+    "311026009675",
+    "311026000287",
+    "301026017329",
+    "301026016676",
+    "291026026798",
+    "291026014723",
+    "291026001539",
+    "251025004447",
+    "251025004443",
+    "251025004347",
+    "131126018886",
+    "130326006008",
+    "130326006005",
+    "130326005995"
   ],
-  "totalUniqueJobs": 1876,
-  "lastSuccessfulAt": "2026-11-30T04:17:08.711Z",
+  "totalUniqueJobs": 1896,
+  "lastSuccessfulAt": "2026-11-30T04:17:22.496Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-94?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-95?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
