@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 38,
-  "lastPageFingerprint": "74a98855d25c839d90a0724fb6d4621bc6870d0eb4e8cefc16b0458e360352a0",
+  "lastProcessedPage": 39,
+  "lastPageFingerprint": "9abc3a01e75d10d5f570e18f46aafca457f986e5d5b760d40f66776808512647",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1818,6 +1818,55 @@
         "Business Development Executive (Fresher)"
       ],
       "fingerprint": "74a98855d25c839d90a0724fb6d4621bc6870d0eb4e8cefc16b0458e360352a0"
+    },
+    {
+      "pageNumber": 39,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-39?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "171126032005",
+        "171126031621",
+        "171126031540",
+        "171126030894",
+        "171126030563",
+        "171126029614",
+        "171126029398",
+        "171126029360",
+        "171126029329",
+        "171126028656",
+        "171126028548",
+        "171126027375",
+        "171126024316",
+        "171126023532",
+        "171126020482",
+        "171126019378",
+        "171126019315",
+        "171126019095",
+        "171126018685",
+        "171126017785"
+      ],
+      "jobTitles": [
+        "Maintenance Technician(QSR)",
+        "Customer Support Executive",
+        "Customer Care Executive ( International process)",
+        "Java and J2Ee Developer & Fullstack Developer",
+        "Vizag and Hyd Freshers Alert || Openings For AR Callers || 21k TH",
+        "Accountant",
+        "Customer Care Executive",
+        "Annotator",
+        "Sales Officer-Fresher(Apprenticeship )",
+        "Bid Desk Associate",
+        "International voice process | Fresher | Hyderabad | night shifts",
+        "Human Resource Recruiter",
+        "Hiring For International Voice Process || Upto 3.7 LPA || Hyderabad",
+        "Fresher - Account Executive (Night Shift)",
+        "Customer Care Executive / Voice & Non-Voice / Fresher & Experienced",
+        "Business Development Executive",
+        "Commercial Executive",
+        "PMO Consultant (Fresher - Junior / 0 - 2 Years) - Full Time",
+        "Talent Acquisition Specialist",
+        "Accounts Finance HR and Admin"
+      ],
+      "fingerprint": "9abc3a01e75d10d5f570e18f46aafca457f986e5d5b760d40f66776808512647"
     }
   ],
   "processedJobIds": [
@@ -2578,11 +2627,31 @@
     "171126503480",
     "171126502318",
     "171126032797",
-    "171126032202"
+    "171126032202",
+    "171126032005",
+    "171126031621",
+    "171126031540",
+    "171126030894",
+    "171126030563",
+    "171126029614",
+    "171126029398",
+    "171126029360",
+    "171126029329",
+    "171126028656",
+    "171126028548",
+    "171126027375",
+    "171126024316",
+    "171126023532",
+    "171126020482",
+    "171126019378",
+    "171126019315",
+    "171126019095",
+    "171126018685",
+    "171126017785"
   ],
-  "totalUniqueJobs": 758,
-  "lastSuccessfulAt": "2026-11-30T04:02:22.139Z",
+  "totalUniqueJobs": 778,
+  "lastSuccessfulAt": "2026-11-30T04:02:35.147Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-38?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-39?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
