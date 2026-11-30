@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 32,
-  "lastPageFingerprint": "7ec9f1c7e3b93302e7e7750862a082c7aa0acd1b3f31b7869216e37334f1b0c3",
+  "lastProcessedPage": 33,
+  "lastPageFingerprint": "01d9668b6f71817791f1375f5c632598a58e9831019e115ebb8fb71323043449",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1527,6 +1527,54 @@
         "Associate Trainee"
       ],
       "fingerprint": "7ec9f1c7e3b93302e7e7750862a082c7aa0acd1b3f31b7869216e37334f1b0c3"
+    },
+    {
+      "pageNumber": 33,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-33?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "201126025553",
+        "201126025482",
+        "201126024785",
+        "201126023583",
+        "201126023317",
+        "201126023219",
+        "201126020345",
+        "201126019574",
+        "201126017263",
+        "201126015892",
+        "201126015249",
+        "201126014756",
+        "201126014610",
+        "201126013080",
+        "201126012826",
+        "201126012720",
+        "201126012614",
+        "201126012368",
+        "201126011879",
+        "201126011619"
+      ],
+      "jobTitles": [
+        "Loan Officer",
+        "MBA Fresher Hire - 2026",
+        "Customer Service - Voice - Hyderabad",
+        "Process Consultant Trainee",
+        "Financial Reporting Analyst - CA Freshers",
+        "EdTech Content Developer",
+        "Curriculum Developer",
+        "International non voice process",
+        "Associate / Senior Associate Voice Process",
+        "Content Review & Moderation Associate Non-Voice Process",
+        "BPO- Hindi - Customer service- Domestic BPO- Day Shift",
+        "Customer Support Executive / HR Recruiter",
+        "Bhms Doctor, BDS",
+        "Graphic Designer",
+        "MNC BPO Hiring | Call now For quick interview. !!",
+        "Hiring For American MNCs!! 45K",
+        "Accounts Executive (Fresher)",
+        "International voice process || Tamil & Gujarati || Freshers || 3.4 LPA",
+        "content moderation | Gujarati and Tamil | freshers | Hyderabad"
+      ],
+      "fingerprint": "01d9668b6f71817791f1375f5c632598a58e9831019e115ebb8fb71323043449"
     }
   ],
   "processedJobIds": [
@@ -2167,11 +2215,31 @@
     "201126027875",
     "201126026125",
     "201126025786",
-    "201126025747"
+    "201126025747",
+    "201126025553",
+    "201126025482",
+    "201126024785",
+    "201126023583",
+    "201126023317",
+    "201126023219",
+    "201126020345",
+    "201126019574",
+    "201126017263",
+    "201126015892",
+    "201126015249",
+    "201126014756",
+    "201126014610",
+    "201126013080",
+    "201126012826",
+    "201126012720",
+    "201126012614",
+    "201126012368",
+    "201126011879",
+    "201126011619"
   ],
-  "totalUniqueJobs": 638,
-  "lastSuccessfulAt": "2026-11-30T04:01:04.712Z",
+  "totalUniqueJobs": 658,
+  "lastSuccessfulAt": "2026-11-30T04:01:17.913Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-32?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-33?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
