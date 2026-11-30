@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 44,
-  "lastPageFingerprint": "eccc3fdc972d6fa47e7b7e326fe33b75875a2479716786293e1f84b3299ed593",
+  "lastProcessedPage": 45,
+  "lastPageFingerprint": "66b6f293ec191f59c07686dc86616aa0ca0ec0e4900f209604d00842bcf8217b",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -2109,6 +2109,55 @@
         "International Email & Chat Support || Freshers & Exp || HYD || 4.5 LPA"
       ],
       "fingerprint": "eccc3fdc972d6fa47e7b7e326fe33b75875a2479716786293e1f84b3299ed593"
+    },
+    {
+      "pageNumber": 45,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "211026021172",
+        "201126017605",
+        "201026009694",
+        "191126035405",
+        "191126025784",
+        "191126021797",
+        "191126020954",
+        "191126018006",
+        "191126015546",
+        "181126024515",
+        "181126018528",
+        "181126013609",
+        "171126024254",
+        "161126024713",
+        "161126010421",
+        "161126010419",
+        "161126002991",
+        "161126002338",
+        "161126001973",
+        "151126002839"
+      ],
+      "jobTitles": [
+        "Automobile Service Advisor",
+        "Walk In Drive",
+        "Executive / Sr. Executive Talent Acquisition (HR)-Freshers Can apply",
+        "Collection Associate",
+        "Hiring: Chef",
+        "Client Success & Operations Executive (Female Candidates)",
+        "Customer Support Executive",
+        "GSOC Operator",
+        "Recruiting -Freshers & Experienced - Automotive Plant",
+        "Sales Executive",
+        "Physical Education Teacher",
+        "Domestic voice process, Hindi, Malayalam,kannada",
+        "Robotics Teacher",
+        "Walk-in || Process Associate",
+        "Field Sales Associate",
+        "Retail Operations Executive",
+        "Night shift (International voice), Freshers, Good communication",
+        "Chat Process / Email Process / Non voice / Freshers / BPO / Semi voice",
+        "Multiple Roles Open For Freshers and Experienced Talent",
+        "Sales Officer"
+      ],
+      "fingerprint": "66b6f293ec191f59c07686dc86616aa0ca0ec0e4900f209604d00842bcf8217b"
     }
   ],
   "processedJobIds": [
@@ -2989,11 +3038,31 @@
     "241126023995",
     "231026028614",
     "221126004176",
-    "211126009041"
+    "211126009041",
+    "211026021172",
+    "201126017605",
+    "201026009694",
+    "191126035405",
+    "191126025784",
+    "191126021797",
+    "191126020954",
+    "191126018006",
+    "191126015546",
+    "181126024515",
+    "181126018528",
+    "181126013609",
+    "171126024254",
+    "161126024713",
+    "161126010421",
+    "161126010419",
+    "161126002991",
+    "161126002338",
+    "161126001973",
+    "151126002839"
   ],
-  "totalUniqueJobs": 878,
-  "lastSuccessfulAt": "2026-11-30T04:03:41.525Z",
+  "totalUniqueJobs": 898,
+  "lastSuccessfulAt": "2026-11-30T04:03:54.773Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-44?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-45?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
