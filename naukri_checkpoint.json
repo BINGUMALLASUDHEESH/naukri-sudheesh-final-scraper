@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 9,
-  "lastPageFingerprint": "ef82466df3f15a91f7f6ec24db222d75908c727324c68cfd59f4d8df9f12597e",
+  "lastProcessedPage": 10,
+  "lastPageFingerprint": "58153e60e03b1dd3c34fc98b1f9bafa2e3108ec8f8bbc68df7437d5a685c55d9",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -422,6 +422,51 @@
         "Us non voice"
       ],
       "fingerprint": "ef82466df3f15a91f7f6ec24db222d75908c727324c68cfd59f4d8df9f12597e"
+    },
+    {
+      "pageNumber": 10,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126926691",
+        "271126926635",
+        "271126926565",
+        "271126926444",
+        "271126926438",
+        "271126926318",
+        "271126926242",
+        "271126926077",
+        "271126925978",
+        "271126925751",
+        "271126925304",
+        "271126925062",
+        "271126925047",
+        "271126924619",
+        "271126924496",
+        "271126924427",
+        "271126924316",
+        "271126924271",
+        "271126924189",
+        "271126924140"
+      ],
+      "jobTitles": [
+        "International Voice / Blended Process Executive",
+        "Customer Support Executive",
+        "Customer Service Executive",
+        "International Sales Executive",
+        "Domestic Executive",
+        "Life Insurance Sales Executive",
+        "Customer Support Executive-Only voice process",
+        "Customer Care Executive",
+        "International Voice / Blended Process Professional",
+        "Travel Sales Consultant",
+        "Portuguese Voice Process Executive",
+        "International Voice / Domestic Sales Professional",
+        "Portuguese Travel Sales Executive",
+        "Virtual Interview For CSE with Malayalam and Telugu Languages",
+        "Trainee",
+        "Customer Support Executive For MakeMyTrip Voice Process"
+      ],
+      "fingerprint": "58153e60e03b1dd3c34fc98b1f9bafa2e3108ec8f8bbc68df7437d5a685c55d9"
     }
   ],
   "processedJobIds": [
@@ -604,11 +649,31 @@
     "271126926876",
     "271126926831",
     "271126926768",
-    "271126926702"
+    "271126926702",
+    "271126926691",
+    "271126926635",
+    "271126926565",
+    "271126926444",
+    "271126926438",
+    "271126926318",
+    "271126926242",
+    "271126926077",
+    "271126925978",
+    "271126925751",
+    "271126925304",
+    "271126925062",
+    "271126925047",
+    "271126924619",
+    "271126924496",
+    "271126924427",
+    "271126924316",
+    "271126924271",
+    "271126924189",
+    "271126924140"
   ],
-  "totalUniqueJobs": 180,
-  "lastSuccessfulAt": "2026-11-30T03:56:10.257Z",
+  "totalUniqueJobs": 200,
+  "lastSuccessfulAt": "2026-11-30T03:56:22.503Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-9?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-10?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
