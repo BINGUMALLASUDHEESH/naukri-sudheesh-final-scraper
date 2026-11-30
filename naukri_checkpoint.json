@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 7,
-  "lastPageFingerprint": "489583df4012aa252bc9b78ff297d29a3f7a4632884746053eee6e69a60fd6ce",
+  "lastProcessedPage": 8,
+  "lastPageFingerprint": "da97302925b14e9bbc037712bbfefffad3e3f26eda47ef8614a688ca1f9e2b3d",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -336,6 +336,49 @@
         "Logistics Sales & Operations Executive"
       ],
       "fingerprint": "489583df4012aa252bc9b78ff297d29a3f7a4632884746053eee6e69a60fd6ce"
+    },
+    {
+      "pageNumber": 8,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-8?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126931024",
+        "271126930872",
+        "271126930827",
+        "271126930738",
+        "271126930638",
+        "271126930594",
+        "271126930546",
+        "271126930500",
+        "271126930403",
+        "271126930352",
+        "271126929862",
+        "271126929804",
+        "271126929619",
+        "271126929527",
+        "271126929418",
+        "271126929309",
+        "271126929213",
+        "271126929169",
+        "271126929143",
+        "271126929094"
+      ],
+      "jobTitles": [
+        "US Travel SALES PPC CALLS OR META CALLS OR Customer Services",
+        "Telesales Marketing Executive",
+        "Chat Process Executive",
+        "Business Development Executive / Team Leader / Recruiter",
+        "International Sales Executive",
+        "International Voice Process Executive",
+        "International BPO Sales Executive",
+        "Customer Support Executive",
+        "Customer Support Representative",
+        "Bpo Executive",
+        "Customer Service Executive",
+        "Sales Manager",
+        "Order taking/ equity advicer",
+        "1st party collection executive"
+      ],
+      "fingerprint": "da97302925b14e9bbc037712bbfefffad3e3f26eda47ef8614a688ca1f9e2b3d"
     }
   ],
   "processedJobIds": [
@@ -478,11 +521,31 @@
     "271126931217",
     "271126931138",
     "271126931068",
-    "271126931025"
+    "271126931025",
+    "271126931024",
+    "271126930872",
+    "271126930827",
+    "271126930738",
+    "271126930638",
+    "271126930594",
+    "271126930546",
+    "271126930500",
+    "271126930403",
+    "271126930352",
+    "271126929862",
+    "271126929804",
+    "271126929619",
+    "271126929527",
+    "271126929418",
+    "271126929309",
+    "271126929213",
+    "271126929169",
+    "271126929143",
+    "271126929094"
   ],
-  "totalUniqueJobs": 140,
-  "lastSuccessfulAt": "2026-11-30T03:55:46.027Z",
+  "totalUniqueJobs": 160,
+  "lastSuccessfulAt": "2026-11-30T03:55:58.220Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-7?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-8?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
