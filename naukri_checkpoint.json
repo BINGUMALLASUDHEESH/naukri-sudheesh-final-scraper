@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 89,
-  "lastPageFingerprint": "04ce09cbf25d81a5ba65e8c82f60c827dae7388f7b3a3560383635c303208702",
+  "lastProcessedPage": 90,
+  "lastPageFingerprint": "6ce9e45072115950af715dc740d8fcf7febcb289fde998ad9854a45d075c188d",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -4297,6 +4297,55 @@
         "Huge Opening For Freshers - Immediate Joiners"
       ],
       "fingerprint": "04ce09cbf25d81a5ba65e8c82f60c827dae7388f7b3a3560383635c303208702"
+    },
+    {
+      "pageNumber": 90,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "301026016347",
+        "301026012091",
+        "301026008666",
+        "300926031041",
+        "300123009270",
+        "291026008932",
+        "291026007959",
+        "290926017485",
+        "290926013958",
+        "290726013305",
+        "260926002592",
+        "260926002345",
+        "260423006148",
+        "241125015023",
+        "240725018857",
+        "240725018652",
+        "231026026039",
+        "230626004267",
+        "230426035807",
+        "221026028609"
+      ],
+      "jobTitles": [
+        "Relationship Manager -Bancassurance | Yes Bank | Freshers Only | 3.5 L",
+        "Fresher",
+        "Fresher Whatsapp Chat Support (Work From Home) Non Voice Wfh Remote",
+        "Customer Service Associate - UK Voice Process",
+        "Hiring Freshers- Domestic BPO- Customer Support- Tamil- Bulk Hiring",
+        "Business Development Executive",
+        "MBA Finance Intern",
+        "Voice Process Associate - Hindi & English | 2-Way Cab - Walkin",
+        "Domestic BPO- Customer Support- Voice Process -Hindi - English.",
+        "5 Days working - 2-way cab - Pocharam - Hindi voice",
+        "Freshers Hiring | Customer Support-Voice | 17K In-Hand | 2-Way cab",
+        "Excellent opportunity-Tamil Voice-Virtual interview-Hyderabad",
+        "Urgently Hiring For BPO - Customer Support- Hindi- Fresher & Experienc",
+        "Customer Support Executive- English + Hindi / Domestic BPO",
+        "Clinical Research Internship - B. Sc/ M.Sc - Life Sciences - Fresher",
+        "Internship Opportunity For B.Pharm/ M.Pharm / Pharm D- Freshers",
+        "F&B Trainee",
+        "Freelancers - Work From Your City - Earn upto 50K per month",
+        "Graduates, PG, UG, Freshers, Apply NOW!!",
+        "Associate - Food & Beverage ( Freshers Can Apply ) Hyderabad & Vizag"
+      ],
+      "fingerprint": "6ce9e45072115950af715dc740d8fcf7febcb289fde998ad9854a45d075c188d"
     }
   ],
   "processedJobIds": [
@@ -6076,11 +6125,31 @@
     "301026037170",
     "301026029431",
     "301026017981",
-    "301026017955"
+    "301026017955",
+    "301026016347",
+    "301026012091",
+    "301026008666",
+    "300926031041",
+    "300123009270",
+    "291026008932",
+    "291026007959",
+    "290926017485",
+    "290926013958",
+    "290726013305",
+    "260926002592",
+    "260926002345",
+    "260423006148",
+    "241125015023",
+    "240725018857",
+    "240725018652",
+    "231026026039",
+    "230626004267",
+    "230426035807",
+    "221026028609"
   ],
-  "totalUniqueJobs": 1777,
-  "lastSuccessfulAt": "2026-11-30T04:16:01.825Z",
+  "totalUniqueJobs": 1797,
+  "lastSuccessfulAt": "2026-11-30T04:16:15.609Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-89?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-90?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
