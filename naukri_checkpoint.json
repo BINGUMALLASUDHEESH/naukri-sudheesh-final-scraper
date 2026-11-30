@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 12,
-  "lastPageFingerprint": "2c8cff6ccc3c0cb17afc410d265eb381cdffdb161ae25bd4cf118eda4eb6f76b",
+  "lastProcessedPage": 13,
+  "lastPageFingerprint": "1dfcd208e318bcf2035f509cd37d853cffe337d2050f32e60aa6b9e262beeebc",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -564,6 +564,55 @@
         "HR Recruiter | WOMEN | Hyderabad"
       ],
       "fingerprint": "2c8cff6ccc3c0cb17afc410d265eb381cdffdb161ae25bd4cf118eda4eb6f76b"
+    },
+    {
+      "pageNumber": 13,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-13?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "271126015972",
+        "271126014349",
+        "271126014019",
+        "271126012069",
+        "271126012002",
+        "271126011970",
+        "271126011403",
+        "271126010682",
+        "271126010670",
+        "271126010458",
+        "271126010445",
+        "271126010266",
+        "271126010237",
+        "271126010141",
+        "271126010121",
+        "271126000540",
+        "270626007177",
+        "261126912017",
+        "261126044375",
+        "261126044132"
+      ],
+      "jobTitles": [
+        "Field Officer - Collection (FOS)",
+        "Data Entry Operator",
+        "Walk-in || Agency Development Executive",
+        "Data Entry Executive",
+        "Chat Support Executive-Freshers welcome",
+        "Customer Support Associate",
+        "Opening For Optometry & Genetic engineering For Medical Coding Jobs",
+        "Opening For Biotechnology Engineer & Biomedical Engineer",
+        "Job Offer Fresher's grad or UG/Sal Up To 4 LPA",
+        "Process Associate L1",
+        "Invoice Processing Freshers",
+        "BPO (Chat Process) /Non-Voice/ Blended Process|| Indian MNC",
+        "Walk-in || Immediate job opportunities For fresher/Experinced",
+        "Data Analytic | Fresher | Business Analytics",
+        "Web Developer",
+        "Mega Walkin Drive For Freshers International Voice Process | Hyderabad",
+        "Trainee Research Associate",
+        "Project Coordinator Associate",
+        "Hiring For international voice process fresher and Experience",
+        "Clinical Physiotherapist"
+      ],
+      "fingerprint": "1dfcd208e318bcf2035f509cd37d853cffe337d2050f32e60aa6b9e262beeebc"
     }
   ],
   "processedJobIds": [
@@ -806,11 +855,31 @@
     "271126020107",
     "271126017389",
     "271126016395",
-    "271126016162"
+    "271126016162",
+    "271126015972",
+    "271126014349",
+    "271126014019",
+    "271126012069",
+    "271126012002",
+    "271126011970",
+    "271126011403",
+    "271126010682",
+    "271126010670",
+    "271126010458",
+    "271126010445",
+    "271126010266",
+    "271126010237",
+    "271126010141",
+    "271126010121",
+    "271126000540",
+    "270626007177",
+    "261126912017",
+    "261126044375",
+    "261126044132"
   ],
-  "totalUniqueJobs": 240,
-  "lastSuccessfulAt": "2026-11-30T03:56:47.092Z",
+  "totalUniqueJobs": 260,
+  "lastSuccessfulAt": "2026-11-30T03:56:59.109Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-12?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-13?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
