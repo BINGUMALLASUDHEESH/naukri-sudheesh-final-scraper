@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 79,
-  "lastPageFingerprint": "8b832805749cfc834787cd000ee5a05ffdf3eb21d4b51fee3e424eb058b40168",
+  "lastProcessedPage": 80,
+  "lastPageFingerprint": "38525bfd0f071fa4bed067cb56803c25de7cb2e9028de93e932b5ff6d6ccb2ad",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3808,6 +3808,55 @@
         "JOIN MIIGO AS OFFICE EXECUTIVE"
       ],
       "fingerprint": "8b832805749cfc834787cd000ee5a05ffdf3eb21d4b51fee3e424eb058b40168"
+    },
+    {
+      "pageNumber": 80,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-80?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "190526502731",
+        "190326505222",
+        "190325512308",
+        "181224502948",
+        "181126014197",
+        "180926500040",
+        "180926027253",
+        "180626505184",
+        "180626028862",
+        "180326504230",
+        "171224500905",
+        "171224500466",
+        "171125503605",
+        "171125500928",
+        "170926502420",
+        "170724502004",
+        "170625007965",
+        "170625007960",
+        "170325001259",
+        "161026504771"
+      ],
+      "jobTitles": [
+        "Associate Admission Counselor",
+        "Python Developer Intern",
+        "Inside Sales Manager",
+        "Sales executive",
+        "Customer Support/ Data Entry/Fresher/Experience",
+        "CCTV Technician - Trainee",
+        "Apprentice - Sales Associate (Eye Care)",
+        "AI Prompt Engineer - Fresher",
+        "Hiring For International BPO - US - Voice Process",
+        "Post Production Intern",
+        "SEO Analyst (Fresher/Intern)",
+        "AngularJS Professional",
+        "BDE Professionals",
+        "Lumion Trainer / Faculty",
+        "Field Sales Executive - Miyapur (Hyderabad West)",
+        "Entry Level Developer",
+        "Customer Support Executive - International BPO - US Voice Process",
+        "International BPO Customer Support -US Voice Process",
+        "Technical Support / Service Desk Specialist || -CALL -- Tanukska",
+        "HR and Accounting Officer"
+      ],
+      "fingerprint": "38525bfd0f071fa4bed067cb56803c25de7cb2e9028de93e932b5ff6d6ccb2ad"
     }
   ],
   "processedJobIds": [
@@ -5387,11 +5436,31 @@
     "191026019491",
     "190826504790",
     "190819500450",
-    "190724501318"
+    "190724501318",
+    "190526502731",
+    "190326505222",
+    "190325512308",
+    "181224502948",
+    "181126014197",
+    "180926500040",
+    "180926027253",
+    "180626505184",
+    "180626028862",
+    "180326504230",
+    "171224500905",
+    "171224500466",
+    "171125503605",
+    "171125500928",
+    "170926502420",
+    "170724502004",
+    "170625007965",
+    "170625007960",
+    "170325001259",
+    "161026504771"
   ],
-  "totalUniqueJobs": 1577,
-  "lastSuccessfulAt": "2026-11-30T04:13:47.742Z",
+  "totalUniqueJobs": 1597,
+  "lastSuccessfulAt": "2026-11-30T04:14:00.613Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-79?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-80?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
