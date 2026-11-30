@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 74,
-  "lastPageFingerprint": "4d97a15a9da67d5340b9630dfea718b9a76a85891e14a2b3a35780531ac91718",
+  "lastProcessedPage": 75,
+  "lastPageFingerprint": "ac0e87a1028d6543ae4aa9ad91c883ada2f9e67cc56838bebb964ea3f2ba0f89",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -3563,6 +3563,55 @@
         "Associate Systems Engineer - Trainee"
       ],
       "fingerprint": "4d97a15a9da67d5340b9630dfea718b9a76a85891e14a2b3a35780531ac91718"
+    },
+    {
+      "pageNumber": 75,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-75?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "281024502280",
+        "281024502277",
+        "281024502276",
+        "281024502274",
+        "280926502954",
+        "280726500470",
+        "280723500380",
+        "271224501576",
+        "271026500086",
+        "270726502899",
+        "270726502566",
+        "270726500932",
+        "270619501450",
+        "270526503374",
+        "270426503192",
+        "270220501569",
+        "270220501555",
+        "270220500216",
+        "270220500092",
+        "261225502590"
+      ],
+      "jobTitles": [
+        "Associate Software Engineer - Trainee",
+        "Associate HR Executive ( Trainee )",
+        "Associate Engineer - Testing ( Trainee )",
+        "Associate Application Support Engineer(Trainee)",
+        "Talent Acquisition Fresher- IT Recruitment",
+        "CCE",
+        "Customer Service Representative",
+        "Digital Marketing Fresher",
+        "Pre Primary Teacher",
+        "Fresher",
+        "Business Analyst (Entry-level Engineering Graduates)",
+        "Career Counsellor",
+        "Marketing Executives",
+        "Junior Systems Administrator",
+        "Sales Account Manager - CSD",
+        "E - commerce Executive",
+        "Data Entry Operators / SEO Trainee / Junior SEO",
+        "PHP CMS Developer",
+        "Sales Executive",
+        "Intern - AI Engineer Vibe Coder"
+      ],
+      "fingerprint": "ac0e87a1028d6543ae4aa9ad91c883ada2f9e67cc56838bebb964ea3f2ba0f89"
     }
   ],
   "processedJobIds": [
@@ -5042,11 +5091,31 @@
     "281024502680",
     "281024502668",
     "281024502286",
-    "281024502281"
+    "281024502281",
+    "281024502280",
+    "281024502277",
+    "281024502276",
+    "281024502274",
+    "280926502954",
+    "280726500470",
+    "280723500380",
+    "271224501576",
+    "271026500086",
+    "270726502899",
+    "270726502566",
+    "270726500932",
+    "270619501450",
+    "270526503374",
+    "270426503192",
+    "270220501569",
+    "270220501555",
+    "270220500216",
+    "270220500092",
+    "261225502590"
   ],
-  "totalUniqueJobs": 1477,
-  "lastSuccessfulAt": "2026-11-30T04:12:43.077Z",
+  "totalUniqueJobs": 1497,
+  "lastSuccessfulAt": "2026-11-30T04:12:55.911Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-74?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-75?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
