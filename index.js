@@ -6,7 +6,8 @@ const { execFileSync } = require('child_process');
 
 // ------------------------- CONFIG -------------------------
 const CONFIG = {
-  FIRST_PAGE_URL: 'https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0',
+  // FIRST_PAGE_URL: 'https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0',
+   FIRST_PAGE_URL: 'www.naukri.com/walkin-jobs',
   JOBS_PER_PAGE_FALLBACK: 20,
   CSV_FILE: path.join(__dirname, 'naukri_jobs_all.csv'),
   LEGACY_CSV_FILE: path.join(__dirname, 'naukri_jobs.csv'),
