@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "searchUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad?k=fresher%2C%20entry%20level&l=hyderabad&experience=0",
-  "lastProcessedPage": 24,
-  "lastPageFingerprint": "6858e169bb8cdaaa195adc74097f18177bac8cc093adca95a6f41e63ff599013",
+  "lastProcessedPage": 25,
+  "lastPageFingerprint": "aef87464ed98d5393143e9e4a46d5f6df5a99719d3130771ecc52d399dd9f87d",
   "pageHistory": [
     {
       "pageNumber": 1,
@@ -1146,6 +1146,52 @@
         "5 Days working - Domestic Voice Process | Hindi"
       ],
       "fingerprint": "6858e169bb8cdaaa195adc74097f18177bac8cc093adca95a6f41e63ff599013"
+    },
+    {
+      "pageNumber": 25,
+      "url": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-25?k=fresher%2C+entry+level&l=hyderabad&experience=0",
+      "jobIds": [
+        "231126004354",
+        "231126004306",
+        "231126003735",
+        "231126002798",
+        "231126002677",
+        "231126002301",
+        "231126001391",
+        "231126001360",
+        "221026011887",
+        "220626007214",
+        "211026016738",
+        "201026010523",
+        "180826047292",
+        "171126015022",
+        "161126022343",
+        "160426036057",
+        "131126009838",
+        "131026047883",
+        "130926004692"
+      ],
+      "jobTitles": [
+        "Customer Support Fresher's Voice",
+        "Walk-in || Telecalling Executive",
+        "Oracle Fusion CLOUD Freshers-Trained Candidates only",
+        "Counsellor",
+        "Walk-in || Freshers wanted Non-voice/ Voice Bpo Banking Process",
+        "Walk-in || Spot Offer For - Non Voice Process ( Day / Night Shift )!!",
+        "Swiggy Process hiring Customer Support Executive.",
+        "CA Fresher - Risk Advisory - Bangalore & Hyderabad",
+        "Urgent Hiring - Spot selection -Voice process -Freshers are welcome",
+        "Full Stack .Net Developer",
+        "Guest Relationship Officer",
+        "Campus Coordinator",
+        "Sales Manager, Commercial Vehicle Finance",
+        "Sales Counsellor",
+        "SOX Controls CA Fresher",
+        "Sales Executive- Fresher",
+        "International Chat Process UK Process",
+        "Walk-in || Accountant & Administration"
+      ],
+      "fingerprint": "aef87464ed98d5393143e9e4a46d5f6df5a99719d3130771ecc52d399dd9f87d"
     }
   ],
   "processedJobIds": [
@@ -1628,11 +1674,30 @@
     "231126005393",
     "231126004924",
     "231126004570",
-    "231126004540"
+    "231126004540",
+    "231126004354",
+    "231126004306",
+    "231126003735",
+    "231126002798",
+    "231126002677",
+    "231126002301",
+    "231126001391",
+    "231126001360",
+    "221026011887",
+    "220626007214",
+    "211026016738",
+    "201026010523",
+    "180826047292",
+    "171126015022",
+    "161126022343",
+    "160426036057",
+    "131126009838",
+    "131026047883",
+    "130926004692"
   ],
-  "totalUniqueJobs": 480,
-  "lastSuccessfulAt": "2026-11-30T03:59:22.606Z",
+  "totalUniqueJobs": 499,
+  "lastSuccessfulAt": "2026-11-30T03:59:35.234Z",
   "status": "in_progress",
   "csvFile": "naukri_jobs_all.csv",
-  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-24?k=fresher%2C+entry+level&l=hyderabad&experience=0"
+  "currentUrl": "https://www.naukri.com/fresher-entry-level-jobs-in-hyderabad-secunderabad-25?k=fresher%2C+entry+level&l=hyderabad&experience=0"
 }
